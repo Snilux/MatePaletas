@@ -73,5 +73,5 @@ def lesson_view(app, run: ModuleRun, reminder: bool = False) -> ft.View:
             pass
 
     render()
-    content = ui.with_scene(area["scene"], ui.body([column], footer=[footer]), 330)
+    content = ui.with_scene(area["scene"], ui.body([column], footer=[footer]), 330, ui.is_wide(app.page))
     return app.view(f"/modulo/{module['id']}/explicacion", content)

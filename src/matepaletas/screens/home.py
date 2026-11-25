@@ -39,7 +39,7 @@ def home_view(app) -> ft.View:
                       ui.secondary_button("Mis paletas", lambda e: app.push(popsicles_view(app)), expand=True)],
                      spacing=12)
     content = ui.body([top, hello], footer=[ui.continue_button(_continue_detail(app), app.safe(app.continue_)), actions])
-    v = app.view("/", ui.with_scene("plaza", content, 400))
+    v = app.view("/", ui.with_scene("plaza", content, 400, ui.is_wide(app.page)))
     v.data = lambda: home_view(app)
     return v
 

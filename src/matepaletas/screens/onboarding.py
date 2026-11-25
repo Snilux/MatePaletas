@@ -45,7 +45,7 @@ def welcome_view(app) -> ft.View:
         bgcolor=C["surface"], border_radius=28, padding=24, shadow=ui.soft_shadow())
     content = ui.body([ft.Container(expand=True), ft.Row([ui.mascot("greeting", 190)], alignment=ft.MainAxisAlignment.CENTER),
                        ft.Container(height=40), card])
-    return app.view("/bienvenida", ui.with_scene("plaza", content, 520), can_pop=False)
+    return app.view("/bienvenida", ui.with_scene("plaza", content, 520, ui.is_wide(app.page)), can_pop=False)
 
 
 def notice_view(app, first_run: bool) -> ft.View:

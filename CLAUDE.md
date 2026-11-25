@@ -23,7 +23,8 @@ Todo corre igual en local o en Docker (`docker compose run --rm <servicio>`; ver
 | APK de prueba | `flet build apk` | `docker compose run --rm apk` |
 | Nuevo módulo | `python tools/new_module.py g1_addition_01` | igual, dentro de `test` |
 | Guion de audio | `python tools/audio_script.py > guion_audio.csv` | igual |
-| Ilustraciones provisionales | `python tools/make_placeholder_assets.py` | igual |
+| Exportar ilustración a `src/assets` | `node tools/export_art.js` | — (requiere Node) |
+| Regenerar y probar el plugin de Figma | `python design/figma-plugin/build.py && node design/figma-plugin/test/run.js` | — |
 
 ## Arquitectura (no romper estas fronteras)
 
@@ -81,3 +82,14 @@ El código viejo de Flet (≤ 0.28) no sirve. En este proyecto:
 - Skills del proyecto: `/nuevo-modulo`, `/nuevo-visual`, `/verificar`, `/compilar-apk`.
   Agentes: `revisor-pedagogico` (contenido vs. SEP y reglas §5) y `revisor-privacidad` (antes de publicar).
 - Commits pequeños, en español, con prueba incluida cuando cambia lógica.
+- Ilustración: una sola fuente, `design/figma-plugin/src/05_art.js` (estilo §3: contorno #2B3A55, un tono de sombra).
+  Un dibujo nuevo se agrega ahí, se exporta con `tools/export_art.js` y se agrega al plugin; nunca un SVG suelto.
+
+## Pendiente de avisar al usuario
+
+Cuando termine la programación de la app (los 48 módulos y los 9 diseños de ejercicio funcionando, hitos M2–M6 del
+plan), **recuérdale al usuario las decisiones que dejó para el final**, antes de pasar a pruebas con niños y publicación:
+
+1. Responsable y medio de contacto del aviso a las familias (hoy son marcadores en `screens/onboarding.py`).
+2. Quiénes forman el equipo: docente asesor, ilustración y voz.
+3. Fecha de inicio para convertir las semanas del plan en fechas reales.

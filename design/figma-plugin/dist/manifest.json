@@ -1,0 +1,15 @@
+{
+  "name": "MatePaletas · Generador de diseño v2",
+  "id": "matepaletas-design-generator",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

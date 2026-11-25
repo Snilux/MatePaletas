@@ -18,10 +18,17 @@ GRADES = ("p3", "g1", "g2", "g3", "g4")
 SCENES = {"plaza", "park", "market", "ice_cream_shop", "garden", "picnic", "bakery"}
 LAYOUTS = {"ten_frame", "groups", "remove", "share_between"}
 STAGES = ["warmup"] * 2 + ["guided"] * 3 + ["practice"] * 3 + ["apply"] * 2
-OBJECTS = {
-    "orange": ("naranja", "naranjas"), "strawberry": ("fresa", "fresas"),
-    "apple": ("manzana", "manzanas"), "cookie": ("galleta", "galletas"),
-    "popsicle": ("paleta", "paletas"),
+OBJECTS = {  # 30 objetos contables; arte en src/assets/objects (tools/export_art.js)
+    "orange": ("naranja", "naranjas"), "strawberry": ("fresa", "fresas"), "apple": ("manzana", "manzanas"),
+    "cookie": ("galleta", "galletas"), "popsicle": ("paleta", "paletas"), "concha": ("concha", "conchas"),
+    "corn": ("elote", "elotes"), "mango": ("mango", "mangos"), "banana": ("plátano", "plátanos"),
+    "watermelon": ("sandía", "sandías"), "lemon": ("limón", "limones"), "avocado": ("aguacate", "aguacates"),
+    "carrot": ("zanahoria", "zanahorias"), "tomato": ("jitomate", "jitomates"), "flower": ("flor de cempasúchil", "flores de cempasúchil"),
+    "balloon": ("globo", "globos"), "marble": ("canica", "canicas"), "ball": ("pelota", "pelotas"),
+    "pencil": ("lápiz", "lápices"), "crayon": ("crayola", "crayolas"), "book": ("libro", "libros"),
+    "star": ("estrella", "estrellas"), "chick": ("pollito", "pollitos"), "fish": ("pez", "peces"),
+    "butterfly": ("mariposa", "mariposas"), "leaf": ("hoja", "hojas"), "egg": ("huevo", "huevos"),
+    "tortilla": ("tortilla", "tortillas"), "tamal": ("tamal", "tamales"), "toy_car": ("carrito", "carritos"),
 }
 OPS = {"+": ("+", "word/mas"), "-": ("−", "word/menos"), "−": ("−", "word/menos"),
        "×": ("×", "word/por"), "÷": ("÷", "word/entre")}

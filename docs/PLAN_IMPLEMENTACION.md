@@ -8,6 +8,7 @@
 
 | Hecho | Falta |
 |---|---|
+| Diseño en Figma v2: ilustración final base (Paletín, 5 amigos, 30 objetos, 6 escenarios, paletas, dinero, bloques), 9 dibujos de ejercicio en 3 estados, 33 pantallas de teléfono y tableta con prototipo, icono y recursos de tienda | Revisión de estilo por una persona ilustradora |
 | Navegación completa (P-01 a P-16), progreso en SQLite, Continuar, pausa, repaso, resumen y 6 paletas | Probar en un Android real (permisos, arranque, tamaño, audio) |
 | Motor de contenido: manifiesto, plantillas, validación y audio por composición | 9 dibujos de ejercicio y 8 tipos de ejercicio nuevos |
 | 4 layouts: `ten_frame`, `groups`, `remove`, `share_between` | 44 de 48 módulos, revisión docente de todos |
@@ -37,7 +38,7 @@ Las duraciones son estimaciones para el equipo de arriba trabajando en paralelo.
 | **M4. Ola B1 de contenido** | 4–7 | 18 módulos | Igual que M2 | M3 |
 | **M5. Motor visual B2** | 5–6 | `compare`, `plain`, `column`, `number_grid`, `coins`, `ordinal_row` + tipos restantes | Igual que M3 | M3 |
 | **M6. Ola B2 de contenido** | 6–8 | 10 módulos | Igual que M2 | M5 |
-| **M7. Ilustración final** | 1–8 | Paletín (poses), 6 escenarios, ~28 objetos, 5 amigos, 6 paletas, icono | Estilo aprobado y archivos con los nombres de `src/assets` | Dirección de arte (Fase 2) |
+| **M7. Ilustración final** ✅ base lista | 1–8 | Paletín (poses), 6 escenarios, ~28 objetos, 5 amigos, 6 paletas, icono | Estilo aprobado y archivos con los nombres de `src/assets` | Dirección de arte (Fase 2) |
 | **M8. Audio** | 5–9 | Clips del guion completo, normalizados | `MP_REQUIRE_AUDIO=1 pytest` en verde | Guion congelado de cada ola |
 | **M9. Pruebas con niños** | 9–10 | 6–10 niños de 5–8 años, con permiso de sus familias | Hallazgos críticos corregidos | M2–M8 |
 | **M10. Publicación 1.0** | 10–11 | AAB firmado, política de privacidad en URL, ficha, *Data safety*, Familias | Checklist de §7 completo | M9 |
@@ -119,6 +120,14 @@ ni datos del niño, migración si cambió la base, nota en este plan si cambió 
 | La ilustración no llega a tiempo | M7 en semana 6 sin escenarios | Publicar con ilustración provisional pulida solo en objetos; escenarios después |
 | Cambios de API de Flet | Actualización mayor | Fijar `flet==1.1.3`; actualizar solo entre entregas y con todas las pruebas |
 | APK grande | > 100 MB por ABI | WebP para escenarios, revisar fuentes y excluir lo que no se usa |
+
+## 8b. Decisiones pendientes (se revisan al terminar de programar)
+
+El usuario pidió revisarlas al final. Claude Code las recuerda al cerrar M6 (ver `CLAUDE.md`):
+
+1. Responsable y medio de contacto del aviso a las familias.
+2. Equipo: docente asesor, ilustración y voz.
+3. Fecha de inicio del plan.
 
 ## 9. Después de 1.0
 

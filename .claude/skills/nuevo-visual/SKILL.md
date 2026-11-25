@@ -16,5 +16,6 @@ Implementa el layout o tipo `$ARGUMENTS`.
 4. Pruebas: casos válidos e inválidos en `tests/test_content.py` y un render en `tests/test_ui_smoke.py`.
 5. Míralo en el navegador (`docker compose up web` o `flet run --web --port 8550 src/main.py`) en teléfono y
    tableta, con un módulo de ejemplo que lo use, en las tres fases.
-6. Si el layout necesita ilustraciones nuevas, agrégalas como provisionales en `tools/make_placeholder_assets.py`
-   y anótalas en la lista de pendientes de diseño del resumen final.
+6. El diseño de referencia está en Figma (componente «Dibujo de ejercicio», sus 3 estados) y en
+   `design/figma-plugin/src/15_visuals.js`. Si necesita ilustraciones nuevas, agrégalas a
+   `design/figma-plugin/src/05_art.js` y ejecuta `node tools/export_art.js`.

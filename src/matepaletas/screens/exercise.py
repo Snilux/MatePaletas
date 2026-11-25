@@ -82,7 +82,7 @@ class ExerciseScreen:
         top.append(text(f"Parte {run.part} · {run.position_in_part} de 5", "label", "text2"))
         is_op = self.ex["type"] == "operation_result" and not self.ex.get("story")
         phase_name = {Phase.SHOWN: "shown", Phase.HINT: "hint", Phase.GUIDED: "guided", Phase.SOLVED: "solved"}[a.phase]
-        wide = (getattr(self.app.page, "width", 0) or 0) >= 700
+        wide = ui.is_wide(self.app.page)
         vis = visual.render(self.ex["visual"], r.values, phase_name, r.hint_key, wide=wide)
         help_items: list[ft.Control] = [ui.mascot(POSE[a.phase], 80)]
         msg = {Phase.HINT: (r.hint, r.hint_audio), Phase.GUIDED: (f"{r.solution} Toca el {a.answer}.", r.solution_audio),

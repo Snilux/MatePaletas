@@ -164,8 +164,13 @@ def mascot(pose: str = "greeting", height: int = 150) -> ft.Image:
     return ft.Image(src=f"mascot/{pose}.svg", height=height, width=height * 0.8, semantics_label="Paletín")
 
 
-def scene(name: str, height: int, width: int | None = None) -> ft.Image:
-    return ft.Image(src=f"scenes/{name}.svg", height=height, width=width, fit=ft.BoxFit.COVER,
+def is_wide(page) -> bool:
+    """Tableta u otra pantalla ancha (≥ 700 dp)."""
+    return (getattr(page, "width", 0) or 0) >= 700
+
+
+def scene(name: str, height: int, width: int | None = None, wide: bool = False) -> ft.Image:
+    return ft.Image(src=f"scenes/{name}{'_tablet' if wide else ''}.svg", height=height, width=width, fit=ft.BoxFit.COVER,
                     exclude_from_semantics=True)
 
 
@@ -203,7 +208,7 @@ def header(on_back: Click, title: str | None = None, trailing: ft.Control | None
     return ft.Row(items, spacing=12, vertical_alignment=ft.CrossAxisAlignment.CENTER)
 
 
-def with_scene(name: str, content: ft.Control, height: int) -> ft.Stack:
-    """Escenario estático detrás del contenido (parte superior)."""
-    return ft.Stack([ft.Container(scene(name, height), left=0, right=0, top=0, height=height),
+def with_scene(name: str, content: ft.Control, height: int, wide: bool = False) -> ft.Stack:
+    """Escenario estático detrás del contenido (parte superior). En pantallas anchas usa la versión de tableta."""
+    return ft.Stack([ft.Container(scene(name, height, wide=wide), left=0, right=0, top=0, height=height),
                      ft.Container(content, left=0, right=0, top=0, bottom=0)], expand=True)

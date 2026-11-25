@@ -66,7 +66,8 @@ tests/                           pytest
 docs/                            especificación y plan de implementación
 .claude/                         skills, agentes, hook y permisos de Claude Code
 .devcontainer/, Dockerfile, docker-compose.yml   entorno reproducible
-tools/                           ilustraciones provisionales, guion de audio, esqueleto de módulo
+tools/                           exportar ilustración, guion de audio, esqueleto de módulo
+design/figma-plugin/             plugin de Figma v2 y fuente única de la ilustración (src/05_art.js)
 ```
 
 ## Contenido
@@ -79,8 +80,9 @@ tools/                           ilustraciones provisionales, guion de audio, es
 - Guion de grabación: `python tools/audio_script.py > guion_audio.csv`. Los clips van en
   `src/assets/audio/<clave>.mp3`. Mientras falten, el botón 🔊 no hace nada (sin errores).
   Para exigir que estén todos: `MP_REQUIRE_AUDIO=1 pytest`.
-- Ilustraciones provisionales: `python tools/make_placeholder_assets.py`. La ilustración final se coloca
-  con los mismos nombres de archivo.
+- Ilustración: la fuente única es `design/figma-plugin/src/05_art.js` (la usa el plugin de Figma y la app).
+  Tras cambiarla: `node tools/export_art.js` regenera los SVG de `src/assets`, y `python design/figma-plugin/build.py`
+  regenera el plugin. Probar el plugin sin Figma: `node design/figma-plugin/test/run.js`.
 
 ## Datos y privacidad
 
