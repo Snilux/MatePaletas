@@ -1,0 +1,242 @@
+{
+  "id": "p3_numbers_01",
+  "grade": "p3",
+  "area": "numbers",
+  "order": 1,
+  "title": "Contamos hasta 10",
+  "sep_reference": "Fase 2 · Estudio de los números · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Contamos tocando cada fruta una sola vez. El último número dice cuántas hay.",
+    "audio": "modules/p3_numbers_01_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "orange",
+      "groups": [
+        5
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "strawberry",
+      "groups": [
+        6
+      ]
+    },
+    "steps": [
+      {
+        "text": "Toca cada fresa y di un número.",
+        "audio": "modules/p3_numbers_01_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Uno, dos, tres, cuatro, cinco, seis.",
+        "audio": "modules/p3_numbers_01_ex_2",
+        "highlight": "count_all"
+      },
+      {
+        "text": "¡Son 6 fresas!",
+        "audio": "modules/p3_numbers_01_ex_3",
+        "highlight": "count_all"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_numbers_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_numbers_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "apple"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_numbers_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "strawberry"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_numbers_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        6
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "cookie"
+      },
+      "options": [
+        5,
+        6,
+        7
+      ],
+      "answer": 6
+    },
+    {
+      "id": "p3_numbers_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        7
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7
+    },
+    {
+      "id": "p3_numbers_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        8
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "apple"
+      },
+      "options": [
+        7,
+        8,
+        9
+      ],
+      "answer": 8
+    },
+    {
+      "id": "p3_numbers_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        6
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "popsicle"
+      },
+      "options": [
+        6,
+        7,
+        9
+      ],
+      "answer": 6
+    },
+    {
+      "id": "p3_numbers_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        9
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "strawberry"
+      },
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9
+    },
+    {
+      "id": "p3_numbers_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        9,
+        10,
+        8
+      ],
+      "answer": 10,
+      "story": "market_count"
+    },
+    {
+      "id": "p3_numbers_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        7
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "apple"
+      },
+      "options": [
+        5,
+        7,
+        8
+      ],
+      "answer": 7,
+      "story": "market_count"
+    }
+  ]
+}

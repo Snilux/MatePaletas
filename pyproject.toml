@@ -1,0 +1,41 @@
+[project]
+name = "matepaletas"
+version = "0.1.0"
+description = "MatePaletas: matemáticas para niñas y niños de preescolar a 2.º de primaria, 100 % offline."
+requires-python = ">=3.12"
+dependencies = [
+    "flet==1.1.3",
+    "flet-audio==1.1.3",
+]
+
+[dependency-groups]
+dev = [
+    "flet[all]==1.1.3",
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# ---- flet build (Android) ----
+[tool.flet]
+org = "mx.matepaletas"
+product = "MatePaletas"
+company = "MatePaletas"
+copyright = "© 2026 MatePaletas"
+
+[tool.flet.app]
+path = "src"
+module = "main"
+
+[tool.flet.android]
+split_per_abi = true
+
+# Sin permiso de internet (Python y Flutter comparten proceso desde Flet 0.86).
+[tool.flet.android.permission]
+"android.permission.INTERNET" = false
+
+# Sin respaldo automático en la nube del progreso (RNF-PRI-05).
+[tool.flet.android.manifest_application]
+allowBackup = false
+fullBackupContent = false

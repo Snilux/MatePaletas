@@ -1,0 +1,392 @@
+{
+  "content_version": 1,
+  "grades": [
+    {
+      "id": "p3",
+      "title": "Preescolar 3.º",
+      "ages": "5 a 6 años",
+      "sep_phase": 2,
+      "available": true,
+      "areas": [
+        {
+          "id": "numbers",
+          "title": "Números",
+          "scene": "park",
+          "modules": [
+            {
+              "id": "p3_numbers_01",
+              "title": "Contamos hasta 10"
+            },
+            {
+              "id": "p3_numbers_02",
+              "title": "¿Dónde hay más? ¿Dónde hay menos?"
+            },
+            {
+              "id": "p3_numbers_03",
+              "title": "¿Quién va primero?"
+            },
+            {
+              "id": "p3_numbers_04",
+              "title": "Monedas: ¿me alcanza?"
+            }
+          ]
+        },
+        {
+          "id": "addition",
+          "title": "Sumas",
+          "scene": "market",
+          "modules": [
+            {
+              "id": "p3_addition_01",
+              "title": "Juntamos y agregamos hasta 5"
+            },
+            {
+              "id": "p3_addition_02",
+              "title": "Juntamos hasta 10"
+            },
+            {
+              "id": "p3_addition_03",
+              "title": "¿Cuántos faltan para que sean iguales?"
+            },
+            {
+              "id": "p3_addition_04",
+              "title": "Problemas de juntar"
+            }
+          ]
+        },
+        {
+          "id": "subtraction",
+          "title": "Restas",
+          "scene": "ice_cream_shop",
+          "modules": [
+            {
+              "id": "p3_subtraction_01",
+              "title": "Quitamos hasta 5"
+            },
+            {
+              "id": "p3_subtraction_02",
+              "title": "Quitamos hasta 10"
+            },
+            {
+              "id": "p3_subtraction_03",
+              "title": "Separamos y repartimos",
+              "tags": [
+                "sharing"
+              ]
+            },
+            {
+              "id": "p3_subtraction_04",
+              "title": "Problemas de quitar"
+            }
+          ]
+        }
+      ],
+      "recommended_path": [
+        "p3_numbers_01",
+        "p3_addition_01",
+        "p3_subtraction_01",
+        "p3_numbers_02",
+        "p3_addition_02",
+        "p3_subtraction_02",
+        "p3_numbers_03",
+        "p3_addition_03",
+        "p3_subtraction_03",
+        "p3_numbers_04",
+        "p3_addition_04",
+        "p3_subtraction_04"
+      ]
+    },
+    {
+      "id": "g1",
+      "title": "1.º de primaria",
+      "ages": "6 a 7 años",
+      "sep_phase": 3,
+      "available": true,
+      "areas": [
+        {
+          "id": "numbers",
+          "title": "Números",
+          "scene": "park",
+          "modules": [
+            {
+              "id": "g1_numbers_01",
+              "title": "Contamos hasta 20"
+            },
+            {
+              "id": "g1_numbers_02",
+              "title": "Grupos de 10"
+            },
+            {
+              "id": "g1_numbers_03",
+              "title": "Números hasta 100"
+            },
+            {
+              "id": "g1_numbers_04",
+              "title": "Antes, después y en medio"
+            }
+          ]
+        },
+        {
+          "id": "addition",
+          "title": "Sumas",
+          "scene": "market",
+          "modules": [
+            {
+              "id": "g1_addition_01",
+              "title": "El signo +"
+            },
+            {
+              "id": "g1_addition_02",
+              "title": "Sumamos hasta 20"
+            },
+            {
+              "id": "g1_addition_03",
+              "title": "El número que falta"
+            },
+            {
+              "id": "g1_addition_04",
+              "title": "Sumamos decenas"
+            }
+          ]
+        },
+        {
+          "id": "subtraction",
+          "title": "Restas",
+          "scene": "ice_cream_shop",
+          "modules": [
+            {
+              "id": "g1_subtraction_01",
+              "title": "El signo −"
+            },
+            {
+              "id": "g1_subtraction_02",
+              "title": "Restamos hasta 20"
+            },
+            {
+              "id": "g1_subtraction_03",
+              "title": "¿Cuántos más hay?"
+            },
+            {
+              "id": "g1_subtraction_04",
+              "title": "¿Cuánto falta?"
+            }
+          ]
+        },
+        {
+          "id": "multiplication",
+          "title": "Multiplicación",
+          "scene": "garden",
+          "modules": [
+            {
+              "id": "g1_multiplication_01",
+              "title": "Grupos iguales para compartir",
+              "tags": [
+                "sharing"
+              ]
+            },
+            {
+              "id": "g1_multiplication_02",
+              "title": "Sumamos lo mismo varias veces"
+            },
+            {
+              "id": "g1_multiplication_03",
+              "title": "Filas y columnas"
+            },
+            {
+              "id": "g1_multiplication_04",
+              "title": "El signo ×"
+            }
+          ]
+        }
+      ],
+      "recommended_path": [
+        "g1_numbers_01",
+        "g1_addition_01",
+        "g1_subtraction_01",
+        "g1_multiplication_01",
+        "g1_numbers_02",
+        "g1_addition_02",
+        "g1_subtraction_02",
+        "g1_multiplication_02",
+        "g1_numbers_03",
+        "g1_addition_03",
+        "g1_subtraction_03",
+        "g1_multiplication_03",
+        "g1_numbers_04",
+        "g1_addition_04",
+        "g1_subtraction_04",
+        "g1_multiplication_04"
+      ]
+    },
+    {
+      "id": "g2",
+      "title": "2.º de primaria",
+      "ages": "7 a 8 años",
+      "sep_phase": 3,
+      "available": true,
+      "areas": [
+        {
+          "id": "numbers",
+          "title": "Números",
+          "scene": "park",
+          "modules": [
+            {
+              "id": "g2_numbers_01",
+              "title": "Unidades, decenas y centenas"
+            },
+            {
+              "id": "g2_numbers_02",
+              "title": "Números hasta 1000"
+            },
+            {
+              "id": "g2_numbers_03",
+              "title": "Mayor, menor o igual"
+            },
+            {
+              "id": "g2_numbers_04",
+              "title": "De 10 en 10 y de 100 en 100"
+            }
+          ]
+        },
+        {
+          "id": "addition",
+          "title": "Sumas",
+          "scene": "market",
+          "modules": [
+            {
+              "id": "g2_addition_01",
+              "title": "Sumamos en la recta numérica"
+            },
+            {
+              "id": "g2_addition_02",
+              "title": "Sumas de dos cifras"
+            },
+            {
+              "id": "g2_addition_03",
+              "title": "Sumas con reagrupación"
+            },
+            {
+              "id": "g2_addition_04",
+              "title": "Cálculo mental de sumas"
+            }
+          ]
+        },
+        {
+          "id": "subtraction",
+          "title": "Restas",
+          "scene": "ice_cream_shop",
+          "modules": [
+            {
+              "id": "g2_subtraction_01",
+              "title": "Restamos en la recta numérica"
+            },
+            {
+              "id": "g2_subtraction_02",
+              "title": "Restas de dos cifras"
+            },
+            {
+              "id": "g2_subtraction_03",
+              "title": "Restas con decenas y unidades"
+            },
+            {
+              "id": "g2_subtraction_04",
+              "title": "Cálculo mental de restas"
+            }
+          ]
+        },
+        {
+          "id": "multiplication",
+          "title": "Multiplicación",
+          "scene": "garden",
+          "modules": [
+            {
+              "id": "g2_multiplication_01",
+              "title": "Del 2 y del 5"
+            },
+            {
+              "id": "g2_multiplication_02",
+              "title": "Del 10 y del 3"
+            },
+            {
+              "id": "g2_multiplication_03",
+              "title": "Dobles y cálculo mental"
+            },
+            {
+              "id": "g2_multiplication_04",
+              "title": "Problemas de multiplicación"
+            }
+          ]
+        },
+        {
+          "id": "division",
+          "title": "División",
+          "scene": "picnic",
+          "modules": [
+            {
+              "id": "g2_division_01",
+              "title": "Repartimos entre 2",
+              "tags": [
+                "sharing"
+              ]
+            },
+            {
+              "id": "g2_division_02",
+              "title": "Repartimos entre 3, 4 y 5",
+              "tags": [
+                "sharing"
+              ]
+            },
+            {
+              "id": "g2_division_03",
+              "title": "Repartimos cantidades de dos cifras"
+            },
+            {
+              "id": "g2_division_04",
+              "title": "¿Cuántos grupos salen?"
+            }
+          ]
+        }
+      ],
+      "recommended_path": [
+        "g2_numbers_01",
+        "g2_addition_01",
+        "g2_subtraction_01",
+        "g2_multiplication_01",
+        "g2_division_01",
+        "g2_numbers_02",
+        "g2_addition_02",
+        "g2_subtraction_02",
+        "g2_multiplication_02",
+        "g2_division_02",
+        "g2_numbers_03",
+        "g2_addition_03",
+        "g2_subtraction_03",
+        "g2_multiplication_03",
+        "g2_division_03",
+        "g2_numbers_04",
+        "g2_addition_04",
+        "g2_subtraction_04",
+        "g2_multiplication_04",
+        "g2_division_04"
+      ]
+    },
+    {
+      "id": "g3",
+      "title": "3.º de primaria",
+      "ages": "8 a 9 años",
+      "sep_phase": 4,
+      "available": false,
+      "areas": [],
+      "recommended_path": []
+    },
+    {
+      "id": "g4",
+      "title": "4.º de primaria",
+      "ages": "9 a 10 años",
+      "sep_phase": 4,
+      "available": false,
+      "areas": [],
+      "recommended_path": []
+    }
+  ]
+}

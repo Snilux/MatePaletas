@@ -1,0 +1,274 @@
+{
+  "id": "g1_addition_02",
+  "grade": "g1",
+  "area": "addition",
+  "order": 2,
+  "title": "Sumamos hasta 20",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Primero completamos 10 y luego sumamos lo que sobra.",
+    "audio": "modules/g1_addition_02_explanation",
+    "visual": {
+      "layout": "ten_frame",
+      "object": "orange",
+      "groups": [
+        8,
+        5
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "ten_frame",
+      "object": "strawberry",
+      "groups": [
+        7,
+        6
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 7. Faltan 3 para llegar a 10.",
+        "audio": "modules/g1_addition_02_ex_1",
+        "highlight": "fill_ten"
+      },
+      {
+        "text": "Pasamos 3 al marco: ya son 10.",
+        "audio": "modules/g1_addition_02_ex_2",
+        "highlight": "fill_ten"
+      },
+      {
+        "text": "10 y 3 más son 13.",
+        "audio": "modules/g1_addition_02_ex_3",
+        "highlight": "count_on"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_addition_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        9,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "orange"
+      },
+      "options": [
+        10,
+        11,
+        12
+      ],
+      "answer": 11,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        8,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "orange"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        8,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "orange"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        7,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "strawberry"
+      },
+      "options": [
+        10,
+        11,
+        12
+      ],
+      "answer": 11,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        9,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "strawberry"
+      },
+      "options": [
+        13,
+        14,
+        15
+      ],
+      "answer": 14,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "apple"
+      },
+      "options": [
+        10,
+        11,
+        12
+      ],
+      "answer": 11,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        7,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "apple"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        8,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "cookie"
+      },
+      "options": [
+        13,
+        14,
+        15
+      ],
+      "answer": 14,
+      "hint": "fill_ten"
+    },
+    {
+      "id": "g1_addition_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        9,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "orange"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "fill_ten",
+      "story": "market_buy_more"
+    },
+    {
+      "id": "g1_addition_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        7,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "apple"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "hint": "fill_ten",
+      "story": "market_buy_more"
+    }
+  ]
+}

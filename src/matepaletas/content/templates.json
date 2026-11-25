@@ -1,0 +1,248 @@
+{
+  "prompts": {
+    "count_objects": {
+      "text": "¿Cuántas {obj} hay?",
+      "audio": [
+        "tpl/cuantas",
+        "{obj}",
+        "tpl/hay"
+      ]
+    },
+    "operation_result": {
+      "text": "{op_text} =",
+      "audio": [
+        "{op}",
+        "word/igual_a"
+      ]
+    },
+    "share_equally": {
+      "text": "{a} {obj} entre {b}. ¿Cuántas a cada uno?",
+      "audio": [
+        "{a}",
+        "{obj}",
+        "word/entre",
+        "{b}",
+        "tpl/cuantas_a_cada_uno"
+      ]
+    },
+    "take_away": {
+      "text": "Había {a} {obj}. Se fueron {b}. ¿Cuántas quedan?",
+      "audio": [
+        "tpl/habia",
+        "{a}",
+        "{obj}",
+        "tpl/se_fueron",
+        "{b}",
+        "tpl/cuantas_quedan"
+      ]
+    }
+  },
+  "hints": {
+    "count_all": {
+      "text": "Vamos a contarlas juntos.",
+      "audio": [
+        "tpl/hint_count_all"
+      ]
+    },
+    "fill_ten": {
+      "text": "Primero llena el 10.",
+      "audio": [
+        "tpl/hint_fill_ten"
+      ]
+    },
+    "count_on": {
+      "text": "Empieza en {a} y sigue contando.",
+      "audio": [
+        "tpl/empieza_en",
+        "{a}",
+        "tpl/y_sigue_contando"
+      ]
+    },
+    "remove": {
+      "text": "Quita una por una y cuenta las que quedan.",
+      "audio": [
+        "tpl/hint_remove"
+      ]
+    },
+    "share_one_by_one": {
+      "text": "Dale una a cada uno, por turnos.",
+      "audio": [
+        "tpl/hint_share"
+      ]
+    }
+  },
+  "solutions": {
+    "count_all": {
+      "text": "Contamos todas: son {ans}.",
+      "audio": [
+        "tpl/contamos_todas",
+        "word/son",
+        "{ans}"
+      ]
+    },
+    "fill_ten": {
+      "text": "{a} y {f} son 10. 10 y {r} son {ans}.",
+      "audio": [
+        "{a}",
+        "word/y",
+        "{f}",
+        "word/son",
+        "num/10",
+        "word/pausa",
+        "num/10",
+        "word/y",
+        "{r}",
+        "word/son",
+        "{ans}"
+      ]
+    },
+    "count_on": {
+      "text": "{a} y {b} más son {ans}.",
+      "audio": [
+        "{a}",
+        "word/y",
+        "{b}",
+        "word/mas",
+        "word/son",
+        "{ans}"
+      ]
+    },
+    "remove": {
+      "text": "Había {a}, se fueron {b} y quedan {ans}.",
+      "audio": [
+        "tpl/habia",
+        "{a}",
+        "tpl/se_fueron",
+        "{b}",
+        "tpl/y_quedan",
+        "{ans}"
+      ]
+    },
+    "share_one_by_one": {
+      "text": "Repartimos una a una: a cada uno le tocan {ans}.",
+      "audio": [
+        "tpl/repartimos_una_a_una",
+        "tpl/le_tocan",
+        "{ans}"
+      ]
+    }
+  },
+  "stories": {
+    "market_count": {
+      "text": "En el mercado hay {obj}. ¿Cuántas hay?",
+      "audio": [
+        "tpl/en_el_mercado_hay",
+        "{obj}",
+        "tpl/cuantas_hay"
+      ]
+    },
+    "market_buy_more": {
+      "text": "Hay {a} {obj}. Llegan {b} más. ¿Cuántas hay?",
+      "audio": [
+        "tpl/hay",
+        "{a}",
+        "{obj}",
+        "tpl/llegan",
+        "{b}",
+        "word/mas",
+        "tpl/cuantas_hay"
+      ]
+    },
+    "ice_cream_eat": {
+      "text": "Había {a} {obj}. Se comieron {b}. ¿Cuántas quedan?",
+      "audio": [
+        "tpl/habia",
+        "{a}",
+        "{obj}",
+        "tpl/se_comieron",
+        "{b}",
+        "tpl/cuantas_quedan"
+      ]
+    },
+    "picnic_share": {
+      "text": "Hay {a} {obj} para {b} amigos. ¿Cuántas a cada uno?",
+      "audio": [
+        "tpl/hay",
+        "{a}",
+        "{obj}",
+        "tpl/para",
+        "{b}",
+        "tpl/amigos",
+        "tpl/cuantas_a_cada_uno"
+      ]
+    }
+  },
+  "praise": [
+    {
+      "text": "¡Eso es!",
+      "audio": [
+        "tpl/praise_1"
+      ]
+    },
+    {
+      "text": "¡Muy bien!",
+      "audio": [
+        "tpl/praise_2"
+      ]
+    },
+    {
+      "text": "¡Lo lograste!",
+      "audio": [
+        "tpl/praise_3"
+      ]
+    }
+  ],
+  "results": {
+    "count_objects": {
+      "text": "Son {ans}.",
+      "audio": [
+        "word/son",
+        "{ans}"
+      ]
+    },
+    "operation_result": {
+      "text": "Son {ans}.",
+      "audio": [
+        "word/son",
+        "{ans}"
+      ]
+    },
+    "share_equally": {
+      "text": "Le tocan {ans} a cada uno.",
+      "audio": [
+        "tpl/le_tocan",
+        "{ans}",
+        "tpl/a_cada_uno"
+      ]
+    },
+    "take_away": {
+      "text": "Quedan {ans}.",
+      "audio": [
+        "tpl/quedan",
+        "{ans}"
+      ]
+    }
+  },
+  "fragments": {
+    "tpl/a_cada_uno": "a cada uno",
+    "tpl/amigos": "amigos",
+    "tpl/cuantas": "¿Cuántas",
+    "tpl/cuantas_hay": "¿Cuántas hay?",
+    "tpl/cuantas_quedan": "¿Cuántas quedan?",
+    "tpl/cuantas_a_cada_uno": "¿Cuántas a cada uno?",
+    "tpl/en_el_mercado_hay": "En el mercado hay",
+    "tpl/habia": "Había",
+    "tpl/hay": "hay",
+    "tpl/le_tocan": "Le tocan",
+    "tpl/llegan": "Llegan",
+    "tpl/para": "para",
+    "tpl/repartimos_una_a_una": "Repartimos una a una:",
+    "tpl/se_comieron": "Se comieron",
+    "tpl/se_fueron": "Se fueron",
+    "tpl/y_quedan": "y quedan",
+    "tpl/quedan": "Quedan",
+    "tpl/contamos_todas": "Contamos todas:",
+    "tpl/empieza_en": "Empieza en",
+    "tpl/y_sigue_contando": "y sigue contando."
+  }
+}
