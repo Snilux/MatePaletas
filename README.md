@@ -13,11 +13,28 @@ App de matemáticas para niñas y niños de 3.º de preescolar a 2.º de primari
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install "flet[all]==1.1.3" "flet-audio==1.1.3" pytest
+pip install --group dev                # pip 25.1 o superior
 pytest                                  # 55 pruebas: lógica, base de datos, contenido e interfaz
 flet run src/main.py                    # escritorio
 flet run --android src/main.py          # en un teléfono con la app Flet de pruebas (misma red)
 ```
+
+## Con Docker (sin instalar Python ni Android SDK)
+
+```bash
+docker compose run --rm test     # pruebas
+docker compose up web            # la app en http://localhost:8550, se recarga al guardar
+docker compose run --rm apk      # APK de prueba en build/apk/ (la 1.ª vez descarga Flutter, JDK y Android SDK)
+```
+
+## Con Claude Code
+
+- **VS Code:** abre la carpeta → *Dev Containers: Reopen in Container*. El contenedor trae Python, las dependencias
+  y Claude Code; ejecuta `claude` en la terminal. La sesión se guarda en un volumen y no se pierde al reconstruir.
+- **Terminal:** instala Claude Code en tu equipo y ejecuta `claude` en esta carpeta; usará Docker para pruebas y APK.
+- `CLAUDE.md` tiene las reglas del proyecto. Skills: `/nuevo-modulo`, `/nuevo-visual`, `/verificar`,
+  `/compilar-apk`. Agentes: `revisor-pedagogico`, `revisor-privacidad`. Un hook valida el contenido al editarlo.
+- Plan y estado: `docs/PLAN_IMPLEMENTACION.md`. Especificación: `docs/Especificacion_MatePaletas.md`.
 
 ## Compilar para Android
 
@@ -46,6 +63,9 @@ src/
     ├── screens/                 pantallas P-01 a P-16
     └── content/                 manifest.json, templates.json y un JSON por módulo
 tests/                           pytest
+docs/                            especificación y plan de implementación
+.claude/                         skills, agentes, hook y permisos de Claude Code
+.devcontainer/, Dockerfile, docker-compose.yml   entorno reproducible
 tools/                           ilustraciones provisionales, guion de audio, esqueleto de módulo
 ```
 

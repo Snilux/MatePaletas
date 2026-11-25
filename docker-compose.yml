@@ -1,0 +1,49 @@
+# Uso:
+#   docker compose run --rm test        pruebas (pytest -q)
+#   docker compose up web               app en http://localhost:8550 (se recarga al guardar)
+#   docker compose run --rm apk         APK de prueba en build/apk/
+#   docker compose run --rm apk flet build aab --yes -o build/aab     paquete para Google Play
+# El código se monta desde esta carpeta: lo que edites (tú o Claude Code) se usa al momento.
+
+x-app: &app
+  build:
+    context: .
+    target: dev
+  image: matepaletas-dev
+  volumes:
+    - .:/app
+
+services:
+  test:
+    <<: *app
+    command: ["pytest", "-q"]
+
+  web:
+    <<: *app
+    command: ["flet", "run", "--web", "--host", "0.0.0.0", "--port", "8550", "src/main.py"]
+    ports:
+      - "8550:8550"
+
+  apk:
+    build:
+      context: .
+      target: android
+    image: matepaletas-android
+    # Las herramientas de compilación de Android solo existen para x86_64 (en Mac con Apple Silicon se emula).
+    platform: linux/amd64
+    volumes:
+      - .:/app
+      - flutter:/home/dev/flutter
+      - jdk:/home/dev/java
+      - android-sdk:/home/dev/Android
+      - gradle:/home/dev/.gradle
+      - pub-cache:/home/dev/.pub-cache
+      - flet-cache:/home/dev/.flet
+
+volumes:
+  flutter:
+  jdk:
+  android-sdk:
+  gradle:
+  pub-cache:
+  flet-cache:

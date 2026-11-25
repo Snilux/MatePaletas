@@ -6,3 +6,10 @@ build/
 *.db
 *.db-wal
 *.db-shm
+guion_audio.csv
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+.claude/settings.local.json
