@@ -9,3 +9,4 @@ build
 *.db-shm
 *.zip
 guion_audio.csv
+node_modules/

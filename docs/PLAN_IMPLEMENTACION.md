@@ -4,16 +4,19 @@
 > **Alcance:** 3.º de preescolar, 1.º y 2.º de primaria: 48 módulos, 480 ejercicios, Android teléfono y tableta.
 > **Punto de partida:** la base técnica está hecha (app navegable, 4 módulos de muestra, 55 pruebas, Docker y Claude Code).
 
-## 1. Dónde estamos
+## 1. Dónde estamos (25-nov-2026)
 
 | Hecho | Falta |
 |---|---|
-| Diseño en Figma v2: ilustración final base (Paletín, 5 amigos, 30 objetos, 6 escenarios, paletas, dinero, bloques), 9 dibujos de ejercicio en 3 estados, 33 pantallas de teléfono y tableta con prototipo, icono y recursos de tienda | Revisión de estilo por una persona ilustradora |
-| Navegación completa (P-01 a P-16), progreso en SQLite, Continuar, pausa, repaso, resumen y 6 paletas | Probar en un Android real (permisos, arranque, tamaño, audio) |
-| Motor de contenido: manifiesto, plantillas, validación y audio por composición | 9 dibujos de ejercicio y 8 tipos de ejercicio nuevos |
-| 4 layouts: `ten_frame`, `groups`, `remove`, `share_between` | 44 de 48 módulos, revisión docente de todos |
-| 4 módulos de muestra | Ilustración final, unos 450 clips de audio |
-| Entorno reproducible con Docker y Claude Code (`CLAUDE.md`, skills, agentes, hook) | Pruebas con niños, textos legales con responsable real, publicación |
+| App navegable completa: primer uso, inicio, temas, módulos, explicación, ejemplo, ejercicio con pista y solución, pausa, resumen, repaso, paletas, información y reinicio | Probar en un Android real (permisos, arranque, tamaño, cortes de audio) · M1 |
+| Motor de contenido: manifiesto, plantillas de los 12 tipos, validación y audio por composición con concordancia de género | Programar 9 dibujos y 8 tipos de ejercicio nuevos · M3 y M5 |
+| 4 módulos de muestra; narración (explicación y ejemplo) de los 48 escrita en `narration.json` | 44 módulos (ejercicios) y revisión docente · M2, M4, M6 |
+| Ilustración base en la app y en Figma (Paletín, 5 amigos, 30 objetos, 6 escenarios, paletas, dinero, bloques) | Revisión de estilo por una persona ilustradora · M7 |
+| Diseño en Figma v2: 9 dibujos de ejercicio × 3 estados, 33 pantallas de teléfono y tableta con prototipo, recursos de tienda | — |
+| Guion de grabación completo (622 clips, Word) y voz sintética con Piper (`docker compose run --rm audio`) | Escuchar y decidir voz sintética o humana · M8 |
+| Docker, Claude Code (CLAUDE.md, 4 skills, 2 agentes, hook), GitHub Actions; 61 pruebas en verde | Pruebas con niños y publicación · M9–M10 |
+
+**Para empezar a programar:** sigue `docs/EMPEZAR.md` (instalación, apertura con Claude Code y primeras tareas en orden).
 
 ## 2. Equipo y roles
 
@@ -39,7 +42,7 @@ Las duraciones son estimaciones para el equipo de arriba trabajando en paralelo.
 | **M5. Motor visual B2** | 5–6 | `compare`, `plain`, `column`, `number_grid`, `coins`, `ordinal_row` + tipos restantes | Igual que M3 | M3 |
 | **M6. Ola B2 de contenido** | 6–8 | 10 módulos | Igual que M2 | M5 |
 | **M7. Ilustración final** ✅ base lista | 1–8 | Paletín (poses), 6 escenarios, ~28 objetos, 5 amigos, 6 paletas, icono | Estilo aprobado y archivos con los nombres de `src/assets` | Dirección de arte (Fase 2) |
-| **M8. Audio** | 5–9 | Clips del guion completo, normalizados | `MP_REQUIRE_AUDIO=1 pytest` en verde | Guion congelado de cada ola |
+| **M8. Audio** | 5–9 | Clips del guion completo, normalizados (voz sintética lista para probar desde ya; humana opcional) | `MP_REQUIRE_AUDIO=1 pytest` en verde | Guion congelado de cada ola |
 | **M9. Pruebas con niños** | 9–10 | 6–10 niños de 5–8 años, con permiso de sus familias | Hallazgos críticos corregidos | M2–M8 |
 | **M10. Publicación 1.0** | 10–11 | AAB firmado, política de privacidad en URL, ficha, *Data safety*, Familias | Checklist de §7 completo | M9 |
 

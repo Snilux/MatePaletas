@@ -14,3 +14,4 @@ guion_audio.csv
 key.properties
 .claude/settings.local.json
 voces/
+node_modules/

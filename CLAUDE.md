@@ -5,7 +5,7 @@ Plan de estudios SEP 2022. **100 % offline**, sin cuentas ni datos personales. P
 
 - Especificación completa (fuente de verdad): `docs/Especificacion_MatePaletas.md` (v1.4). Léela por secciones
   cuando la tarea toque reglas pedagógicas (§5), paletas (§6), datos (§9), contenido (§11) o privacidad (§12).
-- Plan de implementación y estado de las fases: `docs/PLAN_IMPLEMENTACION.md` y la página de Notion
+- Guía de arranque: `docs/EMPEZAR.md`. Plan de implementación y estado: `docs/PLAN_IMPLEMENTACION.md` y la página de Notion
   «MatePaletas — App de matemáticas para niños».
 - Idioma: la interfaz, el contenido, los comentarios y los commits van en **español de México**. Los identificadores
   de código, claves JSON e ids van en inglés (`g1_addition_02`, `first_try`).

@@ -6,14 +6,21 @@
     "target": "dev"
   },
   "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
     "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
   },
   "remoteUser": "dev",
   "workspaceMount": "source=${localWorkspaceFolder},target=/app,type=bind",
   "workspaceFolder": "/app",
-  "forwardPorts": [8550],
+  "forwardPorts": [
+    8550
+  ],
   "portsAttributes": {
-    "8550": { "label": "MatePaletas (web)" }
+    "8550": {
+      "label": "MatePaletas (web)"
+    }
   },
   "mounts": [
     "source=matepaletas-claude-${devcontainerId},target=/home/dev/.claude,type=volume"
@@ -23,7 +30,11 @@
   },
   "customizations": {
     "vscode": {
-      "extensions": ["ms-python.python", "charliermarsh.ruff"]
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ]
     }
-  }
+  },
+  "postCreateCommand": "npm install --no-save docx@9 >/dev/null 2>&1 || true"
 }

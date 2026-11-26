@@ -19,6 +19,8 @@ flet run src/main.py                    # escritorio
 flet run --android src/main.py          # en un teléfono con la app Flet de pruebas (misma red)
 ```
 
+> **¿Primera vez?** Sigue [`docs/EMPEZAR.md`](docs/EMPEZAR.md): instalación, abrir con Claude Code y primeras tareas.
+
 ## Con Docker (sin instalar Python ni Android SDK)
 
 ```bash
