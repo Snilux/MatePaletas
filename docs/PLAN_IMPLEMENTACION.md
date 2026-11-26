@@ -8,7 +8,7 @@
 
 | Hecho | Falta |
 |---|---|
-| App navegable completa: primer uso, inicio, temas, módulos, explicación, ejemplo, ejercicio con pista y solución, pausa, resumen, repaso, paletas, información y reinicio | Probar en un Android real (permisos, arranque, tamaño, cortes de audio) · M1 |
+| App navegable completa: primer uso, inicio, temas, módulos, explicación, ejemplo, ejercicio con pista y solución, pausa, resumen, repaso, paletas, información y reinicio | Instalar el APK en un Android real y medir arranque, tamaño y audio: el manifiesto sin `INTERNET`/`AD_ID` ya se validó estáticamente, falta el dispositivo · M1 |
 | Motor de contenido: manifiesto, plantillas de los 12 tipos, validación y audio por composición con concordancia de género | Programar 9 dibujos y 8 tipos de ejercicio nuevos · M3 y M5 |
 | 4 módulos de muestra; narración (explicación y ejemplo) de los 48 escrita en `narration.json` | 44 módulos (ejercicios) y revisión docente · M2, M4, M6 |
 | Ilustración base en la app y en Figma (Paletín, 5 amigos, 30 objetos, 6 escenarios, paletas, dinero, bloques) | Revisión de estilo por una persona ilustradora · M7 |
@@ -35,7 +35,7 @@ Las duraciones son estimaciones para el equipo de arriba trabajando en paralelo.
 | Hito | Semanas | Entregable | Criterio de salida | Depende de |
 |---|---|---|---|---|
 | **M0. Base técnica** ✅ | — | App navegable, 4 módulos, 55 pruebas, Docker, Claude Code | Hecho | — |
-| **M1. Validación en Android** | 1 | APK de prueba instalado en gama baja y tableta | Sin permiso `INTERNET` ni `AD_ID`; abre en < 4 s; < 100 MB por ABI; audio encadenado sin huecos molestos | M0 |
+| **M1. Validación en Android** ⚠ parcial | 1 | APK de prueba instalado en gama baja y tableta | Sin permiso `INTERNET` ni `AD_ID` ✅ (verificado en manifiesto) · abre en < 4 s, < 100 MB por ABI, audio sin huecos: **sin dispositivo real para medirlos**, ver `docs/M1_RESULTADOS.md` | M0 |
 | **M2. Ola A de contenido** | 1–4 | 16 módulos con los dibujos actuales | `test_content.py` en verde y revisión docente aprobada | M0 |
 | **M3. Motor visual B1** | 2–4 | `place_value`, `number_line`, `rows_columns` + tipos `place_value_read`, `sequence` | Pruebas y revisión visual en teléfono y tableta | M1 |
 | **M4. Ola B1 de contenido** | 4–7 | 18 módulos | Igual que M2 | M3 |
