@@ -134,6 +134,7 @@ El usuario pidió revisarlas al final. Claude Code las recuerda al cerrar M6 (ve
 - **1.1:** 3.º de primaria (20 módulos, escenario de panadería, teclado numérico).
 - **1.2:** 4.º de primaria (20 módulos).
 - Mismo flujo: el motor ya soporta `g3` y `g4`; se agregan layouts solo si un tema lo exige.
+- Audio de 3.º y 4.º: se graba en un segundo guion **después** de definir sus 40 módulos (decisión del 25-nov-2026). Incluirá números de 4 y 5 cifras, fracciones, decimales, división con residuo, frases del teclado y la narración de los módulos. Lo grabado para 1.0 se reutiliza.
 
 ## 10. Módulos de la entrega 1.0
 
