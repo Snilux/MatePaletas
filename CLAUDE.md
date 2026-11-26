@@ -24,6 +24,7 @@ Todo corre igual en local o en Docker (`docker compose run --rm <servicio>`; ver
 | Nuevo módulo | `python tools/new_module.py g1_addition_01` | igual, dentro de `test` |
 | Guion de audio (CSV) | `python tools/audio_script.py > guion_audio.csv` | igual |
 | Guion de audio (Word) | `python tools/guion_json.py > g.json && node tools/guion_word.js g.json Guion.docx` | — (Node + `npm i docx`) |
+| Generar voz sintética de lo que falte | `python tools/generar_audio.py` (Piper) | `docker compose run --rm audio` |
 | Exportar ilustración a `src/assets` | `node tools/export_art.js` | — (requiere Node) |
 | Regenerar y probar el plugin de Figma | `python design/figma-plugin/build.py && node design/figma-plugin/test/run.js` | — |
 

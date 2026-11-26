@@ -63,3 +63,11 @@ def test_number_agreement():
     assert number_to_clips(251, "f") == ["num/200_f", "num/50", "word/y", "num/1_f"]
     assert number_to_clips(11, "f") == ["num/11"]
     assert number_to_clips(21) == ["num/21"]
+
+
+def test_no_bare_one_before_a_noun():
+    """«1 placa» se leería «uno placa»: hay que escribir «una»/«un» con letra."""
+    import re
+    for c in build():
+        for m in re.finditer(r"(?<![\d.])(\d*1) ([a-záéíóúñ]+)", c.text):
+            assert m.group(1).endswith("11"), (c.key, c.text)

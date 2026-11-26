@@ -13,3 +13,4 @@ guion_audio.csv
 *.keystore
 key.properties
 .claude/settings.local.json
+voces/

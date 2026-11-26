@@ -3,6 +3,7 @@
 #   docker compose up web               app en http://localhost:8550 (se recarga al guardar)
 #   docker compose run --rm apk         APK de prueba en build/apk/
 #   docker compose run --rm apk flet build aab --yes -o build/aab     paquete para Google Play
+#   docker compose run --rm audio       genera con voz sintética los clips que falten (src/assets/audio)
 # El código se monta desde esta carpeta: lo que edites (tú o Claude Code) se usa al momento.
 
 x-app: &app
@@ -39,6 +40,14 @@ services:
       - gradle:/home/dev/.gradle
       - pub-cache:/home/dev/.pub-cache
       - flet-cache:/home/dev/.flet
+
+  audio:
+    build:
+      context: .
+      target: audio
+    image: matepaletas-audio
+    volumes:
+      - .:/app
 
 volumes:
   flutter:

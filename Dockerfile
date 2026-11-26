@@ -36,3 +36,12 @@ RUN mkdir -p /home/dev/flutter /home/dev/java /home/dev/Android /home/dev/.gradl
  && chown -R dev:dev /home/dev
 USER dev
 CMD ["flet", "build", "apk", "--yes", "--no-rich-output", "-o", "build/apk"]
+
+
+FROM dev AS audio
+# Voz sintética para el guion (herramienta de desarrollo): Piper + ffmpeg.
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg && rm -rf /var/lib/apt/lists/* \
+ && pip install "piper-tts>=1.3"
+USER dev
+CMD ["sh", "-c", "python -m piper.download_voices es_MX-claude-high --download-dir voces && python tools/generar_audio.py"]

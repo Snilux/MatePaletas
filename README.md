@@ -25,6 +25,7 @@ flet run --android src/main.py          # en un teléfono con la app Flet de pru
 docker compose run --rm test     # pruebas
 docker compose up web            # la app en http://localhost:8550, se recarga al guardar
 docker compose run --rm apk      # APK de prueba en build/apk/ (la 1.ª vez descarga Flutter, JDK y Android SDK)
+docker compose run --rm audio    # voz sintética (Piper, es_MX) para los clips que falten en src/assets/audio
 ```
 
 ## Con Claude Code
