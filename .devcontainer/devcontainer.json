@@ -23,7 +23,7 @@
     }
   },
   "mounts": [
-    "source=matepaletas-claude-${devcontainerId},target=/home/dev/.claude,type=volume"
+    "source=matepaletas-claude-config-${devcontainerId},target=/home/dev/.claude,type=volume"
   ],
   "containerEnv": {
     "CLAUDE_CONFIG_DIR": "/home/dev/.claude"

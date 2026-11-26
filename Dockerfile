@@ -15,7 +15,9 @@ RUN apt-get update \
 
 # Usuario sin privilegios (Claude Code no acepta --dangerously-skip-permissions como root).
 ARG UID=1000
-RUN useradd -m -u "${UID}" -s /bin/bash dev
+RUN useradd -m -u "${UID}" -s /bin/bash dev \
+ # Carpeta de Claude Code creada aquí para que el volumen del contenedor de VS Code herede el dueño «dev».
+ && mkdir -p /home/dev/.claude && chown -R dev:dev /home/dev
 
 WORKDIR /app
 # Solo pyproject primero: las dependencias se reinstalan únicamente cuando cambia este archivo.
