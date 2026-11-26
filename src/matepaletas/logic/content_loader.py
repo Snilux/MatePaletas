@@ -30,6 +30,21 @@ OBJECTS = {  # 30 objetos contables; arte en src/assets/objects (tools/export_ar
     "butterfly": ("mariposa", "mariposas"), "leaf": ("hoja", "hojas"), "egg": ("huevo", "huevos"),
     "tortilla": ("tortilla", "tortillas"), "tamal": ("tamal", "tamales"), "toy_car": ("carrito", "carritos"),
 }
+# Género gramatical de cada objeto: decide «¿Cuántas/¿Cuántos», «una/uno», «veintiuna/veintiún».
+MASCULINE = {"corn", "mango", "banana", "lemon", "avocado", "tomato", "balloon", "pencil", "book", "chick",
+             "fish", "egg", "tamal", "toy_car"}
+GENDER_WORDS = {  # valores de texto según el género del objeto
+    "f": {"Cuantas": "Cuántas", "cuantas": "cuántas", "las": "las", "Las": "Las", "una": "una", "todas": "todas",
+          "contarlas": "contarlas"},
+    "m": {"Cuantas": "Cuántos", "cuantas": "cuántos", "las": "los", "Las": "Los", "una": "uno", "todas": "todos",
+          "contarlas": "contarlos"},
+}
+# Sustantivos que se dicen con número delante: (género, clip singular, clip plural, texto singular, texto plural)
+NOUNS = {
+    "peso": ("m", "pesos"), "grupo": ("m", "grupos"), "salto": ("m", "saltos"), "amigo": ("m", "amigos"),
+    "decena": ("f", "decenas"), "centena": ("f", "centenas"), "unidad": ("f", "unidades"), "fila": ("f", "filas"),
+    "vez": ("f", "veces"), "canasta": ("f", "canastas"),
+}
 OPS = {"+": ("+", "word/mas"), "-": ("−", "word/menos"), "−": ("−", "word/menos"),
        "×": ("×", "word/por"), "÷": ("÷", "word/entre")}
 # tipo → (pista por defecto, campos numéricos)
@@ -95,7 +110,10 @@ def exercise_values(ex: dict) -> dict:
     values["r"] = b - values["f"]
     obj = ex.get("visual", {}).get("object", "orange")
     values["obj"] = OBJECTS.get(obj, ("objeto", "objetos"))[1]
+    values["obj_sg"] = OBJECTS.get(obj, ("objeto", "objetos"))[0]
     values["obj_key"] = obj
+    values["g"] = "m" if obj in MASCULINE else "f"
+    values.update(GENDER_WORDS[values["g"]])
     return values
 
 
@@ -186,21 +204,48 @@ class Content:
 
     # --- Plantillas -------------------------------------------------------
     def _expand_audio(self, tokens: list[str], values: dict) -> list[str]:
+        """Convierte la lista de la plantilla en claves de clips.
+
+        {a} número · {op} operación · {obj} objeto en plural · {a|obj} número + objeto con concordancia ·
+        {a|peso} número + sustantivo de NOUNS · {g} dentro de una clave = f/m según el objeto ·
+        {ord} ordinal (ord/1–5) · {friend} personaje (char/…) · {rel} mayor/menor/igual · {enough} sí/no alcanza.
+        """
         out: list[str] = []
         for tok in tokens:
+            if "{g}" in tok:
+                tok = tok.replace("{g}", values.get("g", "f"))
+            m = re.fullmatch(r"\{(\w+)\|(\w+)\}", tok)
             if tok == "{op}":
                 out += number_to_clips(values["a"]) + [OPS[values["op"]][1]] + number_to_clips(values["b"])
             elif tok == "{obj}":
                 out.append(f"obj/{values['obj_key']}_pl")
+            elif m:
+                n, noun = int(values[m.group(1)]), m.group(2)
+                if noun == "obj":
+                    out += number_to_clips(n, values.get("g", "f"))
+                    out.append(f"obj/{values['obj_key']}" + ("" if n == 1 else "_pl"))
+                else:
+                    gender, plural = NOUNS[noun]
+                    out += number_to_clips(n, gender) + [f"noun/{noun if n == 1 else plural}"]
+            elif tok in ("{ord}", "{friend}", "{rel}", "{enough}"):
+                out.append(values[tok[1:-1] + "_clip"])
             elif tok.startswith("{") and tok.endswith("}"):
                 out += number_to_clips(int(values[tok[1:-1]]))
             else:
                 out.append(tok)
         return out
 
+    @staticmethod
+    def _fill_text(text: str, values: dict) -> str:
+        def counted(m: re.Match) -> str:
+            n, noun = int(values[m.group(1)]), m.group(2)
+            if noun == "obj":
+                return f"{n} {values['obj_sg'] if n == 1 else values['obj']}"
+            return f"{n} {noun if n == 1 else NOUNS[noun][1]}"
+        return re.sub(r"\{(\w+)\|(\w+)\}", counted, text).format(**values)
+
     def _fill(self, tpl: dict, values: dict) -> tuple[str, list[str]]:
-        text = tpl["text"].format(**values)
-        return text, self._expand_audio(tpl.get("audio", []), values)
+        return self._fill_text(tpl["text"], values), self._expand_audio(tpl.get("audio", []), values)
 
     def render(self, ex: dict, index: int = 0) -> Rendered:
         values = exercise_values(ex)

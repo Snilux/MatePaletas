@@ -1,0 +1,459 @@
+{
+ "_doc": "Narración propia de la app: mensajes de pantalla para el niño, nombres y la explicación y el ejemplo guiado de los 48 módulos. Al escribir un módulo (/nuevo-modulo) se copian de aquí su explicación y sus pasos.",
+ "ui": {
+  "ui/bienvenida": "¡Hola! Soy Paletín. Vamos a aprender matemáticas paso a paso, con dibujos y un poquito cada día.",
+  "ui/inicio": "¡Hola! ¿Aprendemos un poquito?",
+  "ui/inicio_primera_vez": "¡Hola! Empecemos por aquí.",
+  "ui/continuar": "Toca el botón azul para seguir aprendiendo.",
+  "ui/elige_tema": "Elige un tema.",
+  "ui/elige_modulo": "Elige un módulo. La estrella marca el que te recomiendo.",
+  "ui/modulo_proximamente": "¡Este módulo llega pronto! Mientras, puedes practicar los otros.",
+  "ui/mis_paletas": "Estas son tus paletas. Cada una es un valor.",
+  "ui/paleta_pendiente": "Esta paleta todavía no llega. Toca la bocina para saber cómo conseguirla.",
+  "ui/ver_ejemplo": "Ahora veamos un ejemplo.",
+  "ui/a_intentarlo": "¡Ahora inténtalo tú!",
+  "ui/toca_la_respuesta": "Toca la respuesta.",
+  "ui/toca_la_marcada": "Toca la respuesta marcada para seguir.",
+  "ui/siguiente": "Toca «Siguiente» cuando estés listo.",
+  "ui/pausa": "¡Buen trabajo! Ya terminaste esta parte. Puedes descansar, estirarte o tomar agua. Tu avance quedó guardado.",
+  "ui/parte_2": "Vamos con la segunda parte.",
+  "ui/hasta_pronto": "¡Hasta pronto! Aquí te espero.",
+  "ui/fin_modulo": "¡Terminaste el módulo!",
+  "ui/avance_guardado": "Tu avance quedó guardado. ¿Seguimos con el siguiente?",
+  "ui/paleta_nueva": "¡Paleta nueva!",
+  "ui/repaso_sugerido": "Este tema lo repasamos juntos otra vez: así se queda en la cabeza.",
+  "ui/repaso_inicio": "Empezamos por los ejercicios que necesitaron ayuda. ¡Tú puedes!",
+  "ui/grado_terminado": "¡Terminaste todos los módulos de tu grado! ¿Pasamos al siguiente o repasamos?",
+  "ui/algo_salio_mal": "Algo no salió bien. No te preocupes: tu avance está guardado. Volvamos al inicio."
+ },
+ "areas": {
+  "area/numbers": "Números",
+  "area/addition": "Sumas",
+  "area/subtraction": "Restas",
+  "area/multiplication": "Multiplicación",
+  "area/division": "División"
+ },
+ "characters": {
+  "char/paletin": "Paletín",
+  "char/axolotl": "el ajolote",
+  "char/hummingbird": "el colibrí",
+  "char/opossum": "el tlacuache",
+  "char/rabbit": "el teporingo",
+  "char/turtle": "la tortuga"
+ },
+ "ordinals": {
+  "ord/1": "primero",
+  "ord/2": "segundo",
+  "ord/3": "tercero",
+  "ord/4": "cuarto",
+  "ord/5": "quinto"
+ },
+ "nouns": {
+  "noun/peso": "peso",
+  "noun/pesos": "pesos",
+  "noun/grupo": "grupo",
+  "noun/grupos": "grupos",
+  "noun/salto": "salto",
+  "noun/saltos": "saltos",
+  "noun/amigo": "amigo",
+  "noun/amigos": "amigos",
+  "noun/decena": "decena",
+  "noun/decenas": "decenas",
+  "noun/centena": "centena",
+  "noun/centenas": "centenas",
+  "noun/unidad": "unidad",
+  "noun/unidades": "unidades",
+  "noun/fila": "fila",
+  "noun/filas": "filas",
+  "noun/vez": "vez",
+  "noun/veces": "veces",
+  "noun/canasta": "canasta",
+  "noun/canastas": "canastas"
+ },
+ "modules": {
+  "p3_numbers_01": {
+   "explanation": "Contamos tocando cada fruta una sola vez. El último número dice cuántas hay.",
+   "steps": [
+    "Toca cada fresa y di un número.",
+    "Uno, dos, tres, cuatro, cinco, seis.",
+    "¡Son 6 fresas!"
+   ]
+  },
+  "p3_numbers_02": {
+   "explanation": "Para saber dónde hay más, unimos cada cosa de aquí con una de allá. Donde sobran, hay más.",
+   "steps": [
+    "Aquí hay 4 globos y allá hay 6.",
+    "Unimos uno con uno.",
+    "Allá sobran 2: allá hay más."
+   ]
+  },
+  "p3_numbers_03": {
+   "explanation": "En una fila, el primero es el que está más cerca. Luego van el segundo y el tercero.",
+   "steps": [
+    "Los amigos hacen fila en la paletería.",
+    "El ajolote está junto a la ventanilla: va primero.",
+    "Atrás va el colibrí: es el segundo."
+   ]
+  },
+  "p3_numbers_04": {
+   "explanation": "Cada moneda vale distinto. Juntamos lo que valen para saber si nos alcanza.",
+   "steps": [
+    "Tienes una moneda de 5 y una de 2.",
+    "5 y 2 son 7 pesos.",
+    "La paleta cuesta 6: ¡sí alcanza!"
+   ]
+  },
+  "p3_addition_01": {
+   "explanation": "Sumar es juntar. Juntamos todo y contamos cuántas hay.",
+   "steps": [
+    "Hay 2 manzanas. Llega una más.",
+    "Las juntamos: una, dos, tres.",
+    "¡Son 3 manzanas!"
+   ]
+  },
+  "p3_addition_02": {
+   "explanation": "Para juntar, contamos las de un grupo y seguimos con las del otro.",
+   "steps": [
+    "Hay 5 naranjas en un plato y 3 en otro.",
+    "Empezamos en 5 y seguimos: seis, siete, ocho.",
+    "¡Son 8 naranjas!"
+   ]
+  },
+  "p3_addition_03": {
+   "explanation": "Para que haya lo mismo, vemos cuántas faltan en el grupo más chico.",
+   "steps": [
+    "Aquí hay 5 fresas y allá hay 3.",
+    "Unimos una con una: a las de allá les faltan 2.",
+    "Con 2 más, los dos grupos tienen 5."
+   ]
+  },
+  "p3_addition_04": {
+   "explanation": "Escuchamos la historia, imaginamos las cosas y las juntamos.",
+   "steps": [
+    "Ana tiene 4 galletas y le regalan 2.",
+    "Juntamos: 4 y 2 más.",
+    "¡Ahora tiene 6 galletas!"
+   ]
+  },
+  "p3_subtraction_01": {
+   "explanation": "Cuando quitamos, algunas se van. Contamos las que quedan.",
+   "steps": [
+    "Había 5 paletas.",
+    "Se fueron 2.",
+    "Quedan 3 paletas."
+   ]
+  },
+  "p3_subtraction_02": {
+   "explanation": "Cuando quitamos, contamos las que se van y las que se quedan.",
+   "steps": [
+    "Hay 8 paletas.",
+    "Se comen 3.",
+    "Quedan 5 paletas."
+   ]
+  },
+  "p3_subtraction_03": {
+   "explanation": "Repartir es dar lo mismo a cada amigo. Damos una a cada uno, por turnos.",
+   "steps": [
+    "Hay 6 galletas para 2 amigos.",
+    "Una para ti, una para mí, hasta acabar.",
+    "A cada uno le tocan 3."
+   ]
+  },
+  "p3_subtraction_04": {
+   "explanation": "Escuchamos la historia y quitamos las que se van.",
+   "steps": [
+    "En la paletería había 7 paletas.",
+    "Vendieron 2.",
+    "Quedan 5 paletas."
+   ]
+  },
+  "g1_numbers_01": {
+   "explanation": "Para contar muchas cosas, llenamos un marco de 10 y seguimos contando.",
+   "steps": [
+    "Llenamos el marco: diez.",
+    "Seguimos: once, doce, trece, catorce.",
+    "¡Son 14 elotes!"
+   ]
+  },
+  "g1_numbers_02": {
+   "explanation": "Diez cosas juntas forman una decena. Contamos las decenas de 10 en 10.",
+   "steps": [
+    "Aquí hay 3 bolsitas de 10 canicas.",
+    "Contamos: diez, veinte, treinta.",
+    "Y 4 sueltas: son 34."
+   ]
+  },
+  "g1_numbers_03": {
+   "explanation": "En la tabla del 100, cada fila sigue de uno en uno y cada columna salta de 10 en 10.",
+   "steps": [
+    "Mira la fila: 41, 42, 43.",
+    "Abajo del 43 está el 53: diez más.",
+    "Así encontramos cualquier número."
+   ]
+  },
+  "g1_numbers_04": {
+   "explanation": "Después va uno más. Antes va uno menos. En medio está el que queda entre los dos.",
+   "steps": [
+    "Pensamos en el 25.",
+    "Antes va el 24 y después va el 26.",
+    "Entre el 24 y el 26 está el 25."
+   ]
+  },
+  "g1_addition_01": {
+   "explanation": "El signo más quiere decir juntar. 3 + 2 es juntar 3 y 2.",
+   "steps": [
+    "Hay 3 mangos y 2 mangos.",
+    "Lo escribimos así: 3 + 2.",
+    "3 + 2 = 5."
+   ]
+  },
+  "g1_addition_02": {
+   "explanation": "Primero completamos 10 y luego sumamos lo que sobra.",
+   "steps": [
+    "Hay 7. Faltan 3 para llegar a 10.",
+    "Pasamos 3 al marco: ya son 10.",
+    "10 y 3 más son 13."
+   ]
+  },
+  "g1_addition_03": {
+   "explanation": "Para encontrar el número que falta, contamos desde el primero hasta el total.",
+   "steps": [
+    "8 + ? = 12.",
+    "Desde el 8 contamos: nueve, diez, once, doce.",
+    "Contamos 4: falta el 4."
+   ]
+  },
+  "g1_addition_04": {
+   "explanation": "Sumar decenas es como contar de 10 en 10.",
+   "steps": [
+    "20 + 30: son 2 barras y 3 barras.",
+    "Contamos de 10 en 10: diez, veinte, treinta, cuarenta, cincuenta.",
+    "20 + 30 = 50."
+   ]
+  },
+  "g1_subtraction_01": {
+   "explanation": "El signo menos quiere decir quitar. 5 − 2 es quitar 2 de 5.",
+   "steps": [
+    "Hay 5 limones.",
+    "Quitamos 2: lo escribimos 5 − 2.",
+    "5 − 2 = 3."
+   ]
+  },
+  "g1_subtraction_02": {
+   "explanation": "Para restar, podemos quitar primero hasta llegar a 10 y luego lo demás.",
+   "steps": [
+    "15 − 7.",
+    "Quitamos 5 y llegamos a 10.",
+    "Quitamos 2 más: quedan 8."
+   ]
+  },
+  "g1_subtraction_03": {
+   "explanation": "Para saber cuántos más hay, unimos uno con uno y contamos los que sobran.",
+   "steps": [
+    "Arriba hay 5 globos; abajo hay 7.",
+    "Unimos uno con uno.",
+    "Abajo sobran 2: hay 2 más."
+   ]
+  },
+  "g1_subtraction_04": {
+   "explanation": "Para saber cuánto falta, damos saltos desde el número chico hasta el grande.",
+   "steps": [
+    "Tengo 9 y quiero llegar a 14.",
+    "Saltamos: diez, once, doce, trece, catorce.",
+    "Dimos 5 saltos: faltan 5."
+   ]
+  },
+  "g1_multiplication_01": {
+   "explanation": "Los grupos iguales tienen la misma cantidad. Así todos reciben lo mismo.",
+   "steps": [
+    "Hay 9 fresas para 3 amigos.",
+    "Damos una a cada uno, por turnos.",
+    "Cada uno tiene 3: son grupos iguales."
+   ]
+  },
+  "g1_multiplication_02": {
+   "explanation": "Cuando los grupos son iguales, sumamos el mismo número varias veces.",
+   "steps": [
+    "Hay 3 platos con 2 tamales.",
+    "2 + 2 + 2.",
+    "Son 6 tamales."
+   ]
+  },
+  "g1_multiplication_03": {
+   "explanation": "Cuando las cosas están en filas iguales, contamos cuántas hay en una fila y cuántas filas hay.",
+   "steps": [
+    "Hay 3 filas de zanahorias.",
+    "En cada fila hay 4.",
+    "4, 8, 12: son 12 zanahorias."
+   ]
+  },
+  "g1_multiplication_04": {
+   "explanation": "El signo por quiere decir grupos iguales. 3 × 4 son 3 grupos de 4.",
+   "steps": [
+    "3 filas de 4 jitomates.",
+    "Lo escribimos 3 × 4.",
+    "3 × 4 = 12."
+   ]
+  },
+  "g2_numbers_01": {
+   "explanation": "Diez unidades forman una decena. Diez decenas forman una centena.",
+   "steps": [
+    "Hay 1 placa de 100, 2 barras de 10 y 4 cubitos.",
+    "100, 20 y 4.",
+    "Es el 124."
+   ]
+  },
+  "g2_numbers_02": {
+   "explanation": "Leemos los números grandes empezando por las centenas.",
+   "steps": [
+    "Mira el número 352.",
+    "3 centenas, 5 decenas y 2 unidades.",
+    "Se lee trescientos cincuenta y dos."
+   ]
+  },
+  "g2_numbers_03": {
+   "explanation": "Para comparar, miramos primero las centenas. Si son iguales, miramos las decenas.",
+   "steps": [
+    "Comparamos 245 y 254.",
+    "Las centenas son iguales. 4 decenas es menos que 5.",
+    "245 es menor que 254."
+   ]
+  },
+  "g2_numbers_04": {
+   "explanation": "Contar de 10 en 10 es saltar una decena cada vez. De 100 en 100 saltamos una centena.",
+   "steps": [
+    "Empezamos en 130.",
+    "De 10 en 10: 140, 150, 160.",
+    "De 100 en 100: 230, 330, 430."
+   ]
+  },
+  "g2_addition_01": {
+   "explanation": "En la recta numérica, sumar es saltar hacia adelante.",
+   "steps": [
+    "8 + 5: empezamos en el 8.",
+    "Damos 5 saltos hacia adelante.",
+    "Llegamos al 13: 8 + 5 = 13."
+   ]
+  },
+  "g2_addition_02": {
+   "explanation": "Sumamos decenas con decenas y unidades con unidades.",
+   "steps": [
+    "34 + 25.",
+    "30 y 20 son 50. 4 y 5 son 9.",
+    "50 y 9 son 59."
+   ]
+  },
+  "g2_addition_03": {
+   "explanation": "Si las unidades suman 10 o más, formamos una decena y la llevamos con las decenas.",
+   "steps": [
+    "47 + 35: empezamos por las unidades.",
+    "7 + 5 = 12: escribimos 2 y llevamos 1.",
+    "4 + 3 + 1 = 8. Son 82."
+   ]
+  },
+  "g2_addition_04": {
+   "explanation": "Para sumar de memoria, separamos el número en decenas y unidades.",
+   "steps": [
+    "36 + 20.",
+    "30 + 20 = 50.",
+    "50 + 6 = 56."
+   ]
+  },
+  "g2_subtraction_01": {
+   "explanation": "En la recta numérica, restar es saltar hacia atrás.",
+   "steps": [
+    "15 − 6: empezamos en el 15.",
+    "Damos 6 saltos hacia atrás.",
+    "Llegamos al 9: 15 − 6 = 9."
+   ]
+  },
+  "g2_subtraction_02": {
+   "explanation": "Restamos unidades con unidades y decenas con decenas.",
+   "steps": [
+    "58 − 23.",
+    "8 − 3 = 5 y 50 − 20 = 30.",
+    "30 y 5 son 35."
+   ]
+  },
+  "g2_subtraction_03": {
+   "explanation": "Si no alcanzan las unidades, cambiamos una decena por 10 unidades.",
+   "steps": [
+    "42 − 17: a 2 no le podemos quitar 7.",
+    "Cambiamos una decena: ahora hay 12 unidades. 12 − 7 = 5.",
+    "Quedan 3 decenas; les quitamos 1: son 2. Son 25."
+   ]
+  },
+  "g2_subtraction_04": {
+   "explanation": "Para restar de memoria, quitamos primero las decenas y luego las unidades.",
+   "steps": [
+    "65 − 23.",
+    "65 − 20 = 45.",
+    "45 − 3 = 42."
+   ]
+  },
+  "g2_multiplication_01": {
+   "explanation": "Multiplicar por 2 es contar de 2 en 2. Por 5, contamos de 5 en 5.",
+   "steps": [
+    "4 × 5: son 4 grupos de 5.",
+    "Contamos de 5 en 5: 5, 10, 15, 20.",
+    "4 × 5 = 20."
+   ]
+  },
+  "g2_multiplication_02": {
+   "explanation": "Por 10 contamos de 10 en 10. Por 3 contamos de 3 en 3.",
+   "steps": [
+    "6 × 3: son 6 grupos de 3.",
+    "3, 6, 9, 12, 15, 18.",
+    "6 × 3 = 18."
+   ]
+  },
+  "g2_multiplication_03": {
+   "explanation": "El doble de un número es sumarlo dos veces.",
+   "steps": [
+    "¿Cuál es el doble de 7?",
+    "7 + 7.",
+    "El doble de 7 es 14."
+   ]
+  },
+  "g2_multiplication_04": {
+   "explanation": "Si en la historia hay grupos iguales, podemos multiplicar.",
+   "steps": [
+    "Hay 4 canastas con 5 elotes cada una.",
+    "Son 4 grupos de 5: 4 × 5.",
+    "4 × 5 = 20 elotes."
+   ]
+  },
+  "g2_division_01": {
+   "explanation": "Repartir es dar lo mismo a cada uno. Damos una a cada quien, por turnos.",
+   "steps": [
+    "Hay 8 galletas para 2 amigos.",
+    "Damos una a cada uno, por turnos.",
+    "A cada uno le tocan 4."
+   ]
+  },
+  "g2_division_02": {
+   "explanation": "Repartimos por turnos hasta que se acaben, y todos reciben lo mismo.",
+   "steps": [
+    "Hay 12 galletas para 4 amigos.",
+    "Damos una a cada uno, por turnos.",
+    "A cada uno le tocan 3."
+   ]
+  },
+  "g2_division_03": {
+   "explanation": "Para repartir mucho, repartimos primero las decenas y luego las unidades.",
+   "steps": [
+    "Repartimos 26 entre 2.",
+    "2 decenas: una para cada uno. 6 unidades: 3 para cada uno.",
+    "A cada uno le tocan 13."
+   ]
+  },
+  "g2_division_04": {
+   "explanation": "Para saber cuántos grupos salen, hacemos grupos iguales y los contamos.",
+   "steps": [
+    "Hay 12 naranjas y las ponemos de 3 en 3.",
+    "Hacemos grupos de 3.",
+    "Salen 4 grupos."
+   ]
+  }
+ }
+}

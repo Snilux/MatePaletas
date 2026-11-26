@@ -22,7 +22,8 @@ Todo corre igual en local o en Docker (`docker compose run --rm <servicio>`; ver
 | App de escritorio | `flet run src/main.py` | — |
 | APK de prueba | `flet build apk` | `docker compose run --rm apk` |
 | Nuevo módulo | `python tools/new_module.py g1_addition_01` | igual, dentro de `test` |
-| Guion de audio | `python tools/audio_script.py > guion_audio.csv` | igual |
+| Guion de audio (CSV) | `python tools/audio_script.py > guion_audio.csv` | igual |
+| Guion de audio (Word) | `python tools/guion_json.py > g.json && node tools/guion_word.js g.json Guion.docx` | — (Node + `npm i docx`) |
 | Exportar ilustración a `src/assets` | `node tools/export_art.js` | — (requiere Node) |
 | Regenerar y probar el plugin de Figma | `python design/figma-plugin/build.py && node design/figma-plugin/test/run.js` | — |
 
@@ -52,6 +53,9 @@ content/*.json → logic/content_loader.py (valida y arma consignas/pistas/soluc
 - 6 paletas con reglas deterministas (`logic/rewards.py`), alcanzables en cualquier grado.
 - Fichas: 3 opciones (2 en sí/no o comparación); distractores = errores típicos, no al azar.
 - Consignas de 10 palabras como máximo hasta 2.º. La explicación es por módulo; los ejercicios solo llevan datos.
+- Audio: `logic/audio_catalog.py` es el guion completo (624 clips). La explicación y el ejemplo de cada módulo ya están
+  escritos y grabados en `content/narration.json`: al crear un módulo se copian de ahí **sin cambiar el texto**
+  (si cambia, hay que volver a grabar). Las frases concuerdan con el género del objeto (`MASCULINE`, `{g}`, `{a|obj}`).
 
 ## Privacidad y legal (LFPDPPP 2025, LGDNNA, Google Play Familias)
 

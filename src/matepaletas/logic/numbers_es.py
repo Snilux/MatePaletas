@@ -24,8 +24,12 @@ def _check(n: int) -> None:
         raise ValueError(f"Solo se narran enteros de 0 a {MAX_NUMBER}: {n!r}")
 
 
-def number_to_clips(n: int) -> list[str]:
-    """Claves de audio para decir `n`, por ejemplo 35 → ['num/30', 'word/y', 'num/5']."""
+def number_to_clips(n: int, gender: str | None = None) -> list[str]:
+    """Claves de audio para decir `n`, por ejemplo 35 → ['num/30', 'word/y', 'num/5'].
+
+    `gender` ('f' o 'm') se usa cuando el número va antes de un sustantivo: concuerda
+    «un/una» (1, 21, 31…, 101) y las centenas femeninas («doscientas naranjas»).
+    """
     _check(n)
     if n == MAX_NUMBER:
         return ["num/1000"]
@@ -34,6 +38,8 @@ def number_to_clips(n: int) -> list[str]:
     if hundreds:
         if hundreds == 1 and rest:
             clips.append("num/ciento")
+        elif hundreds > 1 and gender == "f":
+            clips.append(f"num/{hundreds * 100}_f")
         else:
             clips.append(f"num/{hundreds * 100}")
     if rest or not hundreds:
@@ -44,7 +50,13 @@ def number_to_clips(n: int) -> list[str]:
             clips.append(f"num/{tens * 10}")
             if unit:
                 clips += ["word/y", f"num/{unit}"]
+    if gender in ("f", "m") and clips[-1] in ("num/1", "num/21"):
+        clips[-1] = f"{clips[-1]}_{gender}"
     return clips
+
+
+AGREEMENT = {"1_m": "un", "1_f": "una", "21_m": "veintiún", "21_f": "veintiuna",
+             **{f"{h}_f": w[:-2] + "as" for h, w in HUNDREDS.items() if h > 100}}
 
 
 def clip_word(key: str) -> str:
@@ -52,6 +64,8 @@ def clip_word(key: str) -> str:
     value = key.split("/", 1)[1]
     if value == "ciento":
         return "ciento"
+    if value in AGREEMENT:
+        return AGREEMENT[value]
     n = int(value)
     if n == MAX_NUMBER:
         return "mil"
@@ -74,4 +88,5 @@ def all_number_clips() -> list[str]:
     """Todas las claves necesarias para narrar cualquier número de 0 a 1000."""
     keys = [f"num/{i}" for i in range(30)] + [f"num/{t}" for t in TENS]
     keys += ["num/ciento"] + [f"num/{h}" for h in HUNDREDS] + ["num/1000", "word/y"]
+    keys += [f"num/{k}" for k in AGREEMENT]
     return keys

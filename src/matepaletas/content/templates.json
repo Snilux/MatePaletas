@@ -1,248 +1,1443 @@
 {
-  "prompts": {
-    "count_objects": {
-      "text": "¿Cuántas {obj} hay?",
-      "audio": [
-        "tpl/cuantas",
-        "{obj}",
-        "tpl/hay"
-      ]
-    },
-    "operation_result": {
-      "text": "{op_text} =",
-      "audio": [
-        "{op}",
-        "word/igual_a"
-      ]
-    },
-    "share_equally": {
-      "text": "{a} {obj} entre {b}. ¿Cuántas a cada uno?",
-      "audio": [
-        "{a}",
-        "{obj}",
-        "word/entre",
-        "{b}",
-        "tpl/cuantas_a_cada_uno"
-      ]
-    },
-    "take_away": {
-      "text": "Había {a} {obj}. Se fueron {b}. ¿Cuántas quedan?",
-      "audio": [
-        "tpl/habia",
-        "{a}",
-        "{obj}",
-        "tpl/se_fueron",
-        "{b}",
-        "tpl/cuantas_quedan"
-      ]
-    }
+ "_doc": "Plantillas de consigna, pista, solución, resultado e historia. En «audio»: {a} número · {op} operación · {obj} objeto en plural · {a|obj} y {a|peso} número + sustantivo con concordancia (un/una, veintiún/veintiuna, doscientas…) · {g} en una clave = f/m según el objeto · {ord} ordinal · {friend} personaje · {rel} mayor/menor/igual · {enough} sí/no alcanza. Las plantillas de los 8 tipos nuevos ya están aquí (y en el guion de grabación); su cálculo de valores se programa con cada diseño visual (hitos M3 y M5).",
+ "prompts": {
+  "count_objects": {
+   "text": "¿{Cuantas} {obj} hay?",
+   "audio": [
+    "tpl/cuantas_{g}",
+    "{obj}",
+    "tpl/hay_q"
+   ]
   },
-  "hints": {
-    "count_all": {
-      "text": "Vamos a contarlas juntos.",
-      "audio": [
-        "tpl/hint_count_all"
-      ]
-    },
-    "fill_ten": {
-      "text": "Primero llena el 10.",
-      "audio": [
-        "tpl/hint_fill_ten"
-      ]
-    },
-    "count_on": {
-      "text": "Empieza en {a} y sigue contando.",
-      "audio": [
-        "tpl/empieza_en",
-        "{a}",
-        "tpl/y_sigue_contando"
-      ]
-    },
-    "remove": {
-      "text": "Quita una por una y cuenta las que quedan.",
-      "audio": [
-        "tpl/hint_remove"
-      ]
-    },
-    "share_one_by_one": {
-      "text": "Dale una a cada uno, por turnos.",
-      "audio": [
-        "tpl/hint_share"
-      ]
-    }
+  "operation_result": {
+   "text": "{op_text} =",
+   "audio": [
+    "{op}",
+    "word/igual_a"
+   ]
   },
-  "solutions": {
-    "count_all": {
-      "text": "Contamos todas: son {ans}.",
-      "audio": [
-        "tpl/contamos_todas",
-        "word/son",
-        "{ans}"
-      ]
-    },
-    "fill_ten": {
-      "text": "{a} y {f} son 10. 10 y {r} son {ans}.",
-      "audio": [
-        "{a}",
-        "word/y",
-        "{f}",
-        "word/son",
-        "num/10",
-        "word/pausa",
-        "num/10",
-        "word/y",
-        "{r}",
-        "word/son",
-        "{ans}"
-      ]
-    },
-    "count_on": {
-      "text": "{a} y {b} más son {ans}.",
-      "audio": [
-        "{a}",
-        "word/y",
-        "{b}",
-        "word/mas",
-        "word/son",
-        "{ans}"
-      ]
-    },
-    "remove": {
-      "text": "Había {a}, se fueron {b} y quedan {ans}.",
-      "audio": [
-        "tpl/habia",
-        "{a}",
-        "tpl/se_fueron",
-        "{b}",
-        "tpl/y_quedan",
-        "{ans}"
-      ]
-    },
-    "share_one_by_one": {
-      "text": "Repartimos una a una: a cada uno le tocan {ans}.",
-      "audio": [
-        "tpl/repartimos_una_a_una",
-        "tpl/le_tocan",
-        "{ans}"
-      ]
-    }
+  "share_equally": {
+   "text": "{a|obj} entre {b}. ¿{Cuantas} a cada uno?",
+   "audio": [
+    "{a|obj}",
+    "word/entre",
+    "{b}",
+    "tpl/cuantas_a_cada_uno_{g}"
+   ]
   },
-  "stories": {
-    "market_count": {
-      "text": "En el mercado hay {obj}. ¿Cuántas hay?",
-      "audio": [
-        "tpl/en_el_mercado_hay",
-        "{obj}",
-        "tpl/cuantas_hay"
-      ]
-    },
-    "market_buy_more": {
-      "text": "Hay {a} {obj}. Llegan {b} más. ¿Cuántas hay?",
-      "audio": [
-        "tpl/hay",
-        "{a}",
-        "{obj}",
-        "tpl/llegan",
-        "{b}",
-        "word/mas",
-        "tpl/cuantas_hay"
-      ]
-    },
-    "ice_cream_eat": {
-      "text": "Había {a} {obj}. Se comieron {b}. ¿Cuántas quedan?",
-      "audio": [
-        "tpl/habia",
-        "{a}",
-        "{obj}",
-        "tpl/se_comieron",
-        "{b}",
-        "tpl/cuantas_quedan"
-      ]
-    },
-    "picnic_share": {
-      "text": "Hay {a} {obj} para {b} amigos. ¿Cuántas a cada uno?",
-      "audio": [
-        "tpl/hay",
-        "{a}",
-        "{obj}",
-        "tpl/para",
-        "{b}",
-        "tpl/amigos",
-        "tpl/cuantas_a_cada_uno"
-      ]
-    }
+  "take_away": {
+   "text": "Había {a|obj}. Se fueron {b}. ¿{Cuantas} quedan?",
+   "audio": [
+    "tpl/habia",
+    "{a|obj}",
+    "tpl/se_fueron",
+    "{b}",
+    "tpl/cuantas_quedan_{g}"
+   ]
   },
-  "praise": [
-    {
-      "text": "¡Eso es!",
-      "audio": [
-        "tpl/praise_1"
-      ]
-    },
-    {
-      "text": "¡Muy bien!",
-      "audio": [
-        "tpl/praise_2"
-      ]
-    },
-    {
-      "text": "¡Lo lograste!",
-      "audio": [
-        "tpl/praise_3"
-      ]
-    }
-  ],
-  "results": {
-    "count_objects": {
-      "text": "Son {ans}.",
-      "audio": [
-        "word/son",
-        "{ans}"
-      ]
-    },
-    "operation_result": {
-      "text": "Son {ans}.",
-      "audio": [
-        "word/son",
-        "{ans}"
-      ]
-    },
-    "share_equally": {
-      "text": "Le tocan {ans} a cada uno.",
-      "audio": [
-        "tpl/le_tocan",
-        "{ans}",
-        "tpl/a_cada_uno"
-      ]
-    },
-    "take_away": {
-      "text": "Quedan {ans}.",
-      "audio": [
-        "tpl/quedan",
-        "{ans}"
-      ]
-    }
+  "missing_number": {
+   "text": "{a} + ? = {c}",
+   "audio": [
+    "tpl/que_numero_falta",
+    "{a}",
+    "word/mas",
+    "tpl/cuanto",
+    "word/igual_a",
+    "{c}"
+   ]
   },
-  "fragments": {
-    "tpl/a_cada_uno": "a cada uno",
-    "tpl/amigos": "amigos",
-    "tpl/cuantas": "¿Cuántas",
-    "tpl/cuantas_hay": "¿Cuántas hay?",
-    "tpl/cuantas_quedan": "¿Cuántas quedan?",
-    "tpl/cuantas_a_cada_uno": "¿Cuántas a cada uno?",
-    "tpl/en_el_mercado_hay": "En el mercado hay",
-    "tpl/habia": "Había",
-    "tpl/hay": "hay",
-    "tpl/le_tocan": "Le tocan",
-    "tpl/llegan": "Llegan",
-    "tpl/para": "para",
-    "tpl/repartimos_una_a_una": "Repartimos una a una:",
-    "tpl/se_comieron": "Se comieron",
-    "tpl/se_fueron": "Se fueron",
-    "tpl/y_quedan": "y quedan",
-    "tpl/quedan": "Quedan",
-    "tpl/contamos_todas": "Contamos todas:",
-    "tpl/empieza_en": "Empieza en",
-    "tpl/y_sigue_contando": "y sigue contando."
+  "missing_number_until": {
+   "text": "Del {a} al {c}, ¿cuánto falta?",
+   "audio": [
+    "tpl/del",
+    "{a}",
+    "tpl/al",
+    "{c}",
+    "tpl/cuanto_falta"
+   ]
+  },
+  "how_many_groups": {
+   "text": "{a|obj}, de {b} en {b}. ¿Cuántos grupos salen?",
+   "audio": [
+    "{a|obj}",
+    "tpl/de",
+    "{b}",
+    "tpl/en",
+    "{b}",
+    "tpl/cuantos_grupos_salen"
+   ]
+  },
+  "place_value_read": {
+   "text": "¿Qué número es?",
+   "audio": [
+    "tpl/que_numero_es"
+   ]
+  },
+  "place_value_tens": {
+   "text": "¿Cuántas decenas hay?",
+   "audio": [
+    "tpl/cuantas_decenas_hay"
+   ]
+  },
+  "sequence_after": {
+   "text": "¿Qué número va después del {a}?",
+   "audio": [
+    "tpl/que_numero_va_despues_del",
+    "{a}"
+   ]
+  },
+  "sequence_before": {
+   "text": "¿Qué número va antes del {a}?",
+   "audio": [
+    "tpl/que_numero_va_antes_del",
+    "{a}"
+   ]
+  },
+  "sequence_between": {
+   "text": "¿Qué número va entre el {a} y el {b}?",
+   "audio": [
+    "tpl/que_numero_va_entre_el",
+    "{a}",
+    "tpl/y_el",
+    "{b}"
+   ]
+  },
+  "sequence_next": {
+   "text": "{a}, {b}, {c}… ¿Qué número sigue?",
+   "audio": [
+    "{a}",
+    "word/pausa",
+    "{b}",
+    "word/pausa",
+    "{c}",
+    "tpl/que_numero_sigue"
+   ]
+  },
+  "sequence_missing": {
+   "text": "¿Qué número falta en la tabla?",
+   "audio": [
+    "tpl/que_numero_falta_en_la_tabla"
+   ]
+  },
+  "compare_more": {
+   "text": "¿Dónde hay más {obj}?",
+   "audio": [
+    "tpl/donde_hay_mas",
+    "{obj}"
+   ]
+  },
+  "compare_less": {
+   "text": "¿Dónde hay menos {obj}?",
+   "audio": [
+    "tpl/donde_hay_menos",
+    "{obj}"
+   ]
+  },
+  "compare": {
+   "text": "{a} ☐ {b}. Elige el signo.",
+   "audio": [
+    "tpl/elige_el_signo_entre",
+    "{a}",
+    "word/y",
+    "{b}"
+   ]
+  },
+  "difference": {
+   "text": "¿{Cuantas} más hay abajo?",
+   "audio": [
+    "tpl/cuantas_mas_hay_abajo_{g}"
+   ]
+  },
+  "difference_equal": {
+   "text": "¿{Cuantas} faltan para que sean iguales?",
+   "audio": [
+    "tpl/cuantas_faltan_para_iguales_{g}"
+   ]
+  },
+  "coins_enough": {
+   "text": "¿Te alcanza para pagar ${a}?",
+   "audio": [
+    "tpl/te_alcanza_para_pagar",
+    "{a|peso}"
+   ]
+  },
+  "coins_total": {
+   "text": "¿Cuánto dinero hay?",
+   "audio": [
+    "tpl/cuanto_dinero_hay"
+   ]
+  },
+  "ordinal_position": {
+   "text": "¿Quién va {ord_text}?",
+   "audio": [
+    "tpl/quien_va",
+    "{ord}"
+   ]
+  },
+  "ordinal_place": {
+   "text": "¿En qué lugar va {friend_text}?",
+   "audio": [
+    "tpl/en_que_lugar_va",
+    "{friend}"
+   ]
   }
+ },
+ "hints": {
+  "count_all": {
+   "text": "Vamos a {contarlas} juntos.",
+   "audio": [
+    "tpl/hint_count_all_{g}"
+   ]
+  },
+  "fill_ten": {
+   "text": "Primero llena el 10.",
+   "audio": [
+    "tpl/hint_fill_ten"
+   ]
+  },
+  "count_on": {
+   "text": "Empieza en {a} y sigue contando.",
+   "audio": [
+    "tpl/empieza_en",
+    "{a}",
+    "tpl/y_sigue_contando"
+   ]
+  },
+  "remove": {
+   "text": "Quita {una} por {una} y cuenta {las} que quedan.",
+   "audio": [
+    "tpl/hint_remove_{g}"
+   ]
+  },
+  "share_one_by_one": {
+   "text": "Dale {una} a cada uno, por turnos.",
+   "audio": [
+    "tpl/hint_share_{g}"
+   ]
+  },
+  "number_line": {
+   "text": "Empieza en el {a} y da {b|salto}.",
+   "audio": [
+    "tpl/empieza_en_el",
+    "{a}",
+    "tpl/y_da",
+    "{b|salto}"
+   ]
+  },
+  "number_line_back": {
+   "text": "Empieza en el {a} y da {b|salto} hacia atrás.",
+   "audio": [
+    "tpl/empieza_en_el",
+    "{a}",
+    "tpl/y_da",
+    "{b|salto}",
+    "tpl/hacia_atras"
+   ]
+  },
+  "tens_ones": {
+   "text": "Cada barra vale 10. Cuenta de 10 en 10.",
+   "audio": [
+    "tpl/hint_tens_ones"
+   ]
+  },
+  "hundreds_tens_ones": {
+   "text": "Cada placa vale 100 y cada barra vale 10.",
+   "audio": [
+    "tpl/hint_hundreds"
+   ]
+  },
+  "tens_add": {
+   "text": "Cuenta las barras de 10 en 10.",
+   "audio": [
+    "tpl/hint_count_bars"
+   ]
+  },
+  "tens_then_ones": {
+   "text": "Suma las decenas y luego las unidades.",
+   "audio": [
+    "tpl/hint_tens_then_ones"
+   ]
+  },
+  "regroup": {
+   "text": "Empieza por las unidades: {u1} + {u2}.",
+   "audio": [
+    "tpl/empieza_por_las_unidades",
+    "{u1}",
+    "word/mas",
+    "{u2}"
+   ]
+  },
+  "sub_place_value": {
+   "text": "Quita primero las unidades y luego las decenas.",
+   "audio": [
+    "tpl/hint_sub_place_value"
+   ]
+  },
+  "sub_regroup": {
+   "text": "Si no alcanzan las unidades, cambia una decena por 10 unidades.",
+   "audio": [
+    "tpl/hint_sub_regroup"
+   ]
+  },
+  "mental_split": {
+   "text": "Separa {a} en {at} y {au}.",
+   "audio": [
+    "tpl/separa",
+    "{a}",
+    "tpl/en",
+    "{at}",
+    "word/y",
+    "{au}"
+   ]
+  },
+  "mental_split_sub": {
+   "text": "Quita primero las decenas: {bt}.",
+   "audio": [
+    "tpl/quita_primero_las_decenas",
+    "{bt}"
+   ]
+  },
+  "rows": {
+   "text": "Cuenta las filas. En cada fila hay {b}.",
+   "audio": [
+    "tpl/cuenta_las_filas_en_cada_fila_hay",
+    "{b}"
+   ]
+  },
+  "repeated_add": {
+   "text": "Suma {b} cada vez.",
+   "audio": [
+    "tpl/suma",
+    "{b}",
+    "tpl/cada_vez"
+   ]
+  },
+  "times": {
+   "text": "{a} × {b} son {a|grupo} de {b}.",
+   "audio": [
+    "{a}",
+    "word/por",
+    "{b}",
+    "word/son",
+    "{a|grupo}",
+    "tpl/de",
+    "{b}"
+   ]
+  },
+  "skip_count": {
+   "text": "Cuenta de {b} en {b}.",
+   "audio": [
+    "tpl/cuenta_de",
+    "{b}",
+    "tpl/en",
+    "{b}"
+   ]
+  },
+  "doubles": {
+   "text": "El doble es sumar el mismo número dos veces.",
+   "audio": [
+    "tpl/hint_doubles"
+   ]
+  },
+  "pairs": {
+   "text": "Une cada {una} de arriba con {una} de abajo.",
+   "audio": [
+    "tpl/hint_pairs_{g}"
+   ]
+  },
+  "pairs_diff": {
+   "text": "Une cada {una} de arriba con {una} de abajo.",
+   "audio": [
+    "tpl/hint_pairs_{g}"
+   ]
+  },
+  "pairs_equal": {
+   "text": "Une cada {una} de arriba con {una} de abajo.",
+   "audio": [
+    "tpl/hint_pairs_{g}"
+   ]
+  },
+  "compare_digits": {
+   "text": "Mira primero las centenas y luego las decenas.",
+   "audio": [
+    "tpl/hint_compare_digits"
+   ]
+  },
+  "grid": {
+   "text": "Mira la fila y la columna.",
+   "audio": [
+    "tpl/hint_grid"
+   ]
+  },
+  "after": {
+   "text": "Cuenta uno más.",
+   "audio": [
+    "tpl/hint_after"
+   ]
+  },
+  "before": {
+   "text": "Cuenta uno menos.",
+   "audio": [
+    "tpl/hint_before"
+   ]
+  },
+  "between": {
+   "text": "Busca el número que está en medio.",
+   "audio": [
+    "tpl/hint_between"
+   ]
+  },
+  "missing_add": {
+   "text": "Cuenta desde {a} hasta {c}.",
+   "audio": [
+    "tpl/cuenta_desde",
+    "{a}",
+    "tpl/hasta",
+    "{c}"
+   ]
+  },
+  "missing_line": {
+   "text": "Da saltos desde el {a} hasta el {c}.",
+   "audio": [
+    "tpl/da_saltos_desde_el",
+    "{a}",
+    "tpl/hasta_el",
+    "{c}"
+   ]
+  },
+  "coins": {
+   "text": "Junta lo que vale cada moneda.",
+   "audio": [
+    "tpl/hint_coins"
+   ]
+  },
+  "coins_total": {
+   "text": "Junta lo que vale cada moneda.",
+   "audio": [
+    "tpl/hint_coins"
+   ]
+  },
+  "ordinal": {
+   "text": "La fila empieza junto a la ventanilla.",
+   "audio": [
+    "tpl/hint_ordinal"
+   ]
+  },
+  "groups_of": {
+   "text": "Haz grupos de {b} y cuéntalos.",
+   "audio": [
+    "tpl/haz_grupos_de",
+    "{b}",
+    "tpl/y_cuentalos"
+   ]
+  },
+  "share_tens": {
+   "text": "Reparte primero las decenas y luego las unidades.",
+   "audio": [
+    "tpl/hint_share_tens"
+   ]
+  }
+ },
+ "solutions": {
+  "count_all": {
+   "text": "Contamos {todas}: son {ans}.",
+   "audio": [
+    "tpl/contamos_todas_{g}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "fill_ten": {
+   "text": "{a} y {f} son 10. 10 y {r} son {ans}.",
+   "audio": [
+    "{a}",
+    "word/y",
+    "{f}",
+    "word/son",
+    "num/10",
+    "word/pausa",
+    "num/10",
+    "word/y",
+    "{r}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "count_on": {
+   "text": "{a} y {b} más son {ans}.",
+   "audio": [
+    "{a}",
+    "word/y",
+    "{b}",
+    "word/mas",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "remove": {
+   "text": "Había {a}, se fueron {b} y quedan {ans}.",
+   "audio": [
+    "tpl/habia",
+    "{a}",
+    "tpl/se_fueron",
+    "{b}",
+    "tpl/y_quedan",
+    "{ans}"
+   ]
+  },
+  "share_one_by_one": {
+   "text": "Repartimos {una} a {una}: a cada uno le tocan {ans}.",
+   "audio": [
+    "tpl/repartimos_una_a_una_{g}",
+    "tpl/a_cada_uno_le_tocan",
+    "{ans}"
+   ]
+  },
+  "number_line": {
+   "text": "Desde el {a}, {b|salto} hacia adelante: llegamos al {ans}.",
+   "audio": [
+    "tpl/desde_el",
+    "{a}",
+    "{b|salto}",
+    "tpl/hacia_adelante",
+    "tpl/llegamos_al",
+    "{ans}"
+   ]
+  },
+  "number_line_back": {
+   "text": "Desde el {a}, {b|salto} hacia atrás: llegamos al {ans}.",
+   "audio": [
+    "tpl/desde_el",
+    "{a}",
+    "{b|salto}",
+    "tpl/hacia_atras",
+    "tpl/llegamos_al",
+    "{ans}"
+   ]
+  },
+  "tens_ones": {
+   "text": "{t|decena} y {u|unidad} son {ans}.",
+   "audio": [
+    "{t|decena}",
+    "word/y",
+    "{u|unidad}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "hundreds_tens_ones": {
+   "text": "{h|centena}, {t|decena} y {u|unidad} son {ans}.",
+   "audio": [
+    "{h|centena}",
+    "word/pausa",
+    "{t|decena}",
+    "word/y",
+    "{u|unidad}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "tens_add": {
+   "text": "De 10 en 10: {a} y {b} más son {ans}.",
+   "audio": [
+    "tpl/de_10_en_10",
+    "{a}",
+    "word/y",
+    "{b}",
+    "word/mas",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "tens_then_ones": {
+   "text": "Decenas con decenas y unidades con unidades: son {ans}.",
+   "audio": [
+    "tpl/sol_tens_then_ones",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "regroup": {
+   "text": "{u1} + {u2} = {us}: escribe {uw} y lleva 1. Son {ans}.",
+   "audio": [
+    "{u1}",
+    "word/mas",
+    "{u2}",
+    "word/son",
+    "{us}",
+    "tpl/escribe",
+    "{uw}",
+    "tpl/y_lleva_uno",
+    "word/pausa",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "sub_place_value": {
+   "text": "Unidades con unidades y decenas con decenas: quedan {ans}.",
+   "audio": [
+    "tpl/sol_sub_place_value",
+    "tpl/quedan",
+    "{ans}"
+   ]
+  },
+  "sub_regroup": {
+   "text": "Cambiamos una decena por 10 unidades. Ahora sí: quedan {ans}.",
+   "audio": [
+    "tpl/sol_sub_regroup",
+    "tpl/quedan",
+    "{ans}"
+   ]
+  },
+  "mental_split": {
+   "text": "{at} + {b} = {s1}. {s1} + {au} = {ans}.",
+   "audio": [
+    "{at}",
+    "word/mas",
+    "{b}",
+    "word/son",
+    "{s1}",
+    "word/pausa",
+    "{s1}",
+    "word/mas",
+    "{au}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "mental_split_sub": {
+   "text": "{a} − {bt} = {s1}. {s1} − {bu} = {ans}.",
+   "audio": [
+    "{a}",
+    "word/menos",
+    "{bt}",
+    "word/son",
+    "{s1}",
+    "word/pausa",
+    "{s1}",
+    "word/menos",
+    "{bu}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "rows": {
+   "text": "{a|fila} de {b} son {ans}.",
+   "audio": [
+    "{a|fila}",
+    "tpl/de",
+    "{b}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "repeated_add": {
+   "text": "Sumamos {b}, {a|vez}: son {ans}.",
+   "audio": [
+    "tpl/sumamos",
+    "{b}",
+    "{a|vez}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "times": {
+   "text": "{a|grupo} de {b} son {ans}.",
+   "audio": [
+    "{a|grupo}",
+    "tpl/de",
+    "{b}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "skip_count": {
+   "text": "De {b} en {b}: después del {a} sigue el {ans}.",
+   "audio": [
+    "tpl/de",
+    "{b}",
+    "tpl/en",
+    "{b}",
+    "word/pausa",
+    "tpl/despues_del",
+    "{a}",
+    "tpl/sigue_el",
+    "{ans}"
+   ]
+  },
+  "doubles": {
+   "text": "{a} y {a} son {ans}.",
+   "audio": [
+    "{a}",
+    "word/y",
+    "{a}",
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "pairs": {
+   "text": "De un lado sobran: ahí hay más.",
+   "audio": [
+    "tpl/sol_pairs"
+   ]
+  },
+  "pairs_diff": {
+   "text": "Sobran {ans}: hay {ans} más.",
+   "audio": [
+    "tpl/sobran",
+    "{ans}",
+    "word/pausa",
+    "tpl/hay",
+    "{ans}",
+    "word/mas"
+   ]
+  },
+  "pairs_equal": {
+   "text": "Faltan {ans} para que sean iguales.",
+   "audio": [
+    "tpl/faltan",
+    "{ans}",
+    "tpl/para_que_sean_iguales"
+   ]
+  },
+  "compare_digits": {
+   "text": "{a} {rel_text} {b}.",
+   "audio": [
+    "{a}",
+    "{rel}",
+    "{b}"
+   ]
+  },
+  "grid": {
+   "text": "Después del {p} va el {ans}.",
+   "audio": [
+    "tpl/despues_del",
+    "{p}",
+    "tpl/va_el",
+    "{ans}"
+   ]
+  },
+  "after": {
+   "text": "Después del {a} va el {ans}.",
+   "audio": [
+    "tpl/despues_del",
+    "{a}",
+    "tpl/va_el",
+    "{ans}"
+   ]
+  },
+  "before": {
+   "text": "Antes del {a} va el {ans}.",
+   "audio": [
+    "tpl/antes_del",
+    "{a}",
+    "tpl/va_el",
+    "{ans}"
+   ]
+  },
+  "between": {
+   "text": "Entre el {a} y el {b} va el {ans}.",
+   "audio": [
+    "tpl/entre_el",
+    "{a}",
+    "tpl/y_el",
+    "{b}",
+    "tpl/va_el",
+    "{ans}"
+   ]
+  },
+  "missing_add": {
+   "text": "{a} y {ans} más son {c}.",
+   "audio": [
+    "{a}",
+    "word/y",
+    "{ans}",
+    "word/mas",
+    "word/son",
+    "{c}"
+   ]
+  },
+  "missing_line": {
+   "text": "Del {a} al {c} hay {ans|salto}: faltan {ans}.",
+   "audio": [
+    "tpl/del",
+    "{a}",
+    "tpl/al",
+    "{c}",
+    "tpl/hay",
+    "{ans|salto}",
+    "word/pausa",
+    "tpl/faltan",
+    "{ans}"
+   ]
+  },
+  "coins": {
+   "text": "Juntas {s|peso}. {enough_text}",
+   "audio": [
+    "tpl/juntas",
+    "{s|peso}",
+    "word/pausa",
+    "{enough}"
+   ]
+  },
+  "coins_total": {
+   "text": "Juntamos todo: son {ans|peso}.",
+   "audio": [
+    "tpl/juntamos_todo",
+    "word/son",
+    "{ans|peso}"
+   ]
+  },
+  "ordinal": {
+   "text": "Contamos desde la ventanilla: {friend_text} va {ord_text}.",
+   "audio": [
+    "tpl/contamos_desde_la_ventanilla",
+    "{friend}",
+    "tpl/va",
+    "{ord}"
+   ]
+  },
+  "groups_of": {
+   "text": "Salen {ans|grupo} de {b}.",
+   "audio": [
+    "tpl/salen",
+    "{ans|grupo}",
+    "tpl/de",
+    "{b}"
+   ]
+  },
+  "share_tens": {
+   "text": "A cada uno le tocan {ans}.",
+   "audio": [
+    "tpl/a_cada_uno_le_tocan",
+    "{ans}"
+   ]
+  }
+ },
+ "stories": {
+  "park_count": {
+   "text": "En el parque hay {obj}. ¿{Cuantas} hay?",
+   "audio": [
+    "tpl/en_el_parque_hay",
+    "{obj}",
+    "tpl/cuantas_hay_{g}"
+   ]
+  },
+  "park_compare": {
+   "text": "En dos canastas hay {obj}. ¿Dónde hay más?",
+   "audio": [
+    "tpl/en_dos_canastas_hay",
+    "{obj}",
+    "tpl/donde_hay_mas_q"
+   ]
+  },
+  "park_line": {
+   "text": "Los amigos hacen fila. ¿Quién va {ord_text}?",
+   "audio": [
+    "tpl/los_amigos_hacen_fila",
+    "tpl/quien_va",
+    "{ord}"
+   ]
+  },
+  "park_jump": {
+   "text": "Paletín está en el {a} y salta {b} más. ¿Dónde cae?",
+   "audio": [
+    "tpl/paletin_esta_en_el",
+    "{a}",
+    "tpl/y_salta",
+    "{b}",
+    "word/mas",
+    "tpl/donde_cae"
+   ]
+  },
+  "park_jump_back": {
+   "text": "Paletín está en el {a} y salta {b} hacia atrás.",
+   "audio": [
+    "tpl/paletin_esta_en_el",
+    "{a}",
+    "tpl/y_salta",
+    "{b}",
+    "tpl/hacia_atras"
+   ]
+  },
+  "park_house": {
+   "text": "La casa de Paletín es la {a}. ¿Cuál sigue?",
+   "audio": [
+    "tpl/la_casa_de_paletin_es_la",
+    "{a}",
+    "tpl/cual_sigue"
+   ]
+  },
+  "market_count": {
+   "text": "En el mercado hay {obj}. ¿{Cuantas} hay?",
+   "audio": [
+    "tpl/en_el_mercado_hay",
+    "{obj}",
+    "tpl/cuantas_hay_{g}"
+   ]
+  },
+  "market_buy_more": {
+   "text": "Hay {a|obj}. Llegan {b} más. ¿{Cuantas} hay?",
+   "audio": [
+    "tpl/hay",
+    "{a|obj}",
+    "tpl/llegan",
+    "{b}",
+    "word/mas",
+    "tpl/cuantas_hay_{g}"
+   ]
+  },
+  "market_join": {
+   "text": "Juntamos {a|obj} y {b} más. ¿{Cuantas} son?",
+   "audio": [
+    "tpl/juntamos",
+    "{a|obj}",
+    "word/y",
+    "{b}",
+    "word/mas",
+    "tpl/cuantas_son_{g}"
+   ]
+  },
+  "market_pay": {
+   "text": "La fruta cuesta ${a}. ¿Te alcanza?",
+   "audio": [
+    "tpl/la_fruta_cuesta",
+    "{a|peso}",
+    "tpl/te_alcanza"
+   ]
+  },
+  "market_two_stalls": {
+   "text": "Un puesto tiene {a|obj} y otro, {b}. ¿{Cuantas} más?",
+   "audio": [
+    "tpl/un_puesto_tiene",
+    "{a|obj}",
+    "tpl/y_otro",
+    "{b}",
+    "tpl/cuantas_mas_{g}"
+   ]
+  },
+  "market_missing": {
+   "text": "Hay {a|obj}. ¿{Cuantas} faltan para tener {c}?",
+   "audio": [
+    "tpl/hay",
+    "{a|obj}",
+    "tpl/cuantas_faltan_para_tener_{g}",
+    "{c}"
+   ]
+  },
+  "market_savings": {
+   "text": "Ahorraste {a|peso} y te dan {b}. ¿Cuánto tienes?",
+   "audio": [
+    "tpl/ahorraste",
+    "{a|peso}",
+    "tpl/y_te_dan",
+    "{b}",
+    "tpl/cuanto_tienes"
+   ]
+  },
+  "ice_cream_eat": {
+   "text": "Había {a|obj}. Se comieron {b}. ¿{Cuantas} quedan?",
+   "audio": [
+    "tpl/habia",
+    "{a|obj}",
+    "tpl/se_comieron",
+    "{b}",
+    "tpl/cuantas_quedan_{g}"
+   ]
+  },
+  "ice_cream_sell": {
+   "text": "La paletería tenía {a|obj}. Vendió {b}. ¿{Cuantas} quedan?",
+   "audio": [
+    "tpl/la_paleteria_tenia",
+    "{a|obj}",
+    "tpl/vendio",
+    "{b}",
+    "tpl/cuantas_quedan_{g}"
+   ]
+  },
+  "ice_cream_days": {
+   "text": "Lunes: {a|obj}. Martes: {b}. ¿{Cuantas} en total?",
+   "audio": [
+    "tpl/el_lunes",
+    "{a|obj}",
+    "tpl/el_martes",
+    "{b}",
+    "tpl/cuantas_en_total_{g}"
+   ]
+  },
+  "ice_cream_spend": {
+   "text": "Tenías {a|peso} y gastaste {b}. ¿Cuánto te queda?",
+   "audio": [
+    "tpl/tenias",
+    "{a|peso}",
+    "tpl/y_gastaste",
+    "{b}",
+    "tpl/cuanto_te_queda"
+   ]
+  },
+  "ice_cream_missing": {
+   "text": "Tienes {a|peso}. La paleta cuesta {c}. ¿Cuánto te falta?",
+   "audio": [
+    "tpl/tienes",
+    "{a|peso}",
+    "tpl/la_paleta_cuesta",
+    "{c}",
+    "tpl/cuanto_te_falta"
+   ]
+  },
+  "garden_rows": {
+   "text": "En el huerto hay {a|fila} de {b}. ¿{Cuantas} {obj} hay?",
+   "audio": [
+    "tpl/en_el_huerto_hay",
+    "{a|fila}",
+    "tpl/de",
+    "{b}",
+    "tpl/cuantas_{g}",
+    "{obj}",
+    "tpl/hay_q"
+   ]
+  },
+  "garden_baskets": {
+   "text": "{a|canasta} con {b|obj} cada una. ¿{Cuantas} hay?",
+   "audio": [
+    "{a|canasta}",
+    "tpl/con",
+    "{b|obj}",
+    "tpl/cada_una",
+    "tpl/cuantas_hay_{g}"
+   ]
+  },
+  "garden_double": {
+   "text": "En cada mano hay {a|obj}. ¿{Cuantas} hay en total?",
+   "audio": [
+    "tpl/en_cada_mano_hay",
+    "{a|obj}",
+    "tpl/cuantas_hay_en_total_{g}"
+   ]
+  },
+  "garden_skip": {
+   "text": "Contamos {obj} de {b} en {b}. ¿Qué número sigue?",
+   "audio": [
+    "tpl/contamos",
+    "{obj}",
+    "tpl/de",
+    "{b}",
+    "tpl/en",
+    "{b}",
+    "tpl/que_numero_sigue"
+   ]
+  },
+  "picnic_share": {
+   "text": "Hay {a|obj} para {b|amigo}. ¿{Cuantas} a cada uno?",
+   "audio": [
+    "tpl/hay",
+    "{a|obj}",
+    "tpl/para",
+    "{b|amigo}",
+    "tpl/cuantas_a_cada_uno_{g}"
+   ]
+  },
+  "picnic_bags": {
+   "text": "Hay {a|obj}. Hacemos bolsitas de {b}. ¿Cuántas bolsitas salen?",
+   "audio": [
+    "tpl/hay",
+    "{a|obj}",
+    "tpl/hacemos_bolsitas_de",
+    "{b}",
+    "tpl/cuantas_bolsitas_salen"
+   ]
+  },
+  "boxes_hundreds": {
+   "text": "Cajas de 100 y bolsas de 10. ¿{Cuantas} {obj} hay?",
+   "audio": [
+    "tpl/cajas_de_100_y_bolsas_de_10",
+    "tpl/cuantas_{g}",
+    "{obj}",
+    "tpl/hay_q"
+   ]
+  },
+  "bags_of_ten": {
+   "text": "Hay bolsitas de 10 {obj}. ¿{Cuantas} hay?",
+   "audio": [
+    "tpl/hay_bolsitas_de_10",
+    "{obj}",
+    "tpl/cuantas_hay_{g}"
+   ]
+  },
+  "boxes_compare": {
+   "text": "En una caja hay {a}; en otra, {b}. Elige el signo.",
+   "audio": [
+    "tpl/en_una_caja_hay",
+    "{a}",
+    "tpl/en_otra",
+    "{b}",
+    "tpl/elige_el_signo"
+   ]
+  },
+  "grid_hidden": {
+   "text": "Paletín escondió un número. ¿Cuál es?",
+   "audio": [
+    "tpl/paletin_escondio_un_numero"
+   ]
+  },
+  "coins_purse": {
+   "text": "En tu monedero hay monedas. ¿Cuánto dinero hay?",
+   "audio": [
+    "tpl/en_tu_monedero_hay_monedas",
+    "tpl/cuanto_dinero_hay"
+   ]
+  }
+ },
+ "praise": [
+  {
+   "text": "¡Eso es!",
+   "audio": [
+    "tpl/praise_1"
+   ]
+  },
+  {
+   "text": "¡Muy bien!",
+   "audio": [
+    "tpl/praise_2"
+   ]
+  },
+  {
+   "text": "¡Lo lograste!",
+   "audio": [
+    "tpl/praise_3"
+   ]
+  },
+  {
+   "text": "¡Excelente!",
+   "audio": [
+    "tpl/praise_4"
+   ]
+  },
+  {
+   "text": "¡Así se hace!",
+   "audio": [
+    "tpl/praise_5"
+   ]
+  },
+  {
+   "text": "¡Bien pensado!",
+   "audio": [
+    "tpl/praise_6"
+   ]
+  }
+ ],
+ "results": {
+  "count_objects": {
+   "text": "Son {ans}.",
+   "audio": [
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "operation_result": {
+   "text": "Son {ans}.",
+   "audio": [
+    "word/son",
+    "{ans}"
+   ]
+  },
+  "share_equally": {
+   "text": "Le tocan {ans} a cada uno.",
+   "audio": [
+    "tpl/le_tocan",
+    "{ans}",
+    "tpl/a_cada_uno"
+   ]
+  },
+  "take_away": {
+   "text": "Quedan {ans}.",
+   "audio": [
+    "tpl/quedan",
+    "{ans}"
+   ]
+  },
+  "missing_number": {
+   "text": "Es el {ans}.",
+   "audio": [
+    "tpl/es_el",
+    "{ans}"
+   ]
+  },
+  "missing_number_until": {
+   "text": "Faltan {ans}.",
+   "audio": [
+    "tpl/faltan",
+    "{ans}"
+   ]
+  },
+  "how_many_groups": {
+   "text": "Salen {ans|grupo}.",
+   "audio": [
+    "tpl/salen",
+    "{ans|grupo}"
+   ]
+  },
+  "place_value_read": {
+   "text": "Es el {ans}.",
+   "audio": [
+    "tpl/es_el",
+    "{ans}"
+   ]
+  },
+  "place_value_tens": {
+   "text": "Son {ans|decena}.",
+   "audio": [
+    "word/son",
+    "{ans|decena}"
+   ]
+  },
+  "sequence": {
+   "text": "Es el {ans}.",
+   "audio": [
+    "tpl/es_el",
+    "{ans}"
+   ]
+  },
+  "compare": {
+   "text": "{a} {rel_text} {b}.",
+   "audio": [
+    "{a}",
+    "{rel}",
+    "{b}"
+   ]
+  },
+  "compare_more": {
+   "text": "¡Ahí hay más!",
+   "audio": [
+    "tpl/ahi_hay_mas"
+   ]
+  },
+  "compare_less": {
+   "text": "¡Ahí hay menos!",
+   "audio": [
+    "tpl/ahi_hay_menos"
+   ]
+  },
+  "difference": {
+   "text": "Hay {ans} más.",
+   "audio": [
+    "tpl/hay",
+    "{ans}",
+    "word/mas"
+   ]
+  },
+  "difference_equal": {
+   "text": "Faltan {ans}.",
+   "audio": [
+    "tpl/faltan",
+    "{ans}"
+   ]
+  },
+  "coins_enough": {
+   "text": "{enough_text}",
+   "audio": [
+    "{enough}"
+   ]
+  },
+  "coins_total": {
+   "text": "Son {ans|peso}.",
+   "audio": [
+    "word/son",
+    "{ans|peso}"
+   ]
+  },
+  "ordinal_position": {
+   "text": "{Friend_text} va {ord_text}.",
+   "audio": [
+    "{friend}",
+    "tpl/va",
+    "{ord}"
+   ]
+  }
+ },
+ "fragments": {
+  "tpl/a_cada_uno": "a cada uno.",
+  "tpl/a_cada_uno_le_tocan": "A cada uno le tocan",
+  "tpl/ahi_hay_mas": "¡Ahí hay más!",
+  "tpl/ahi_hay_menos": "¡Ahí hay menos!",
+  "tpl/ahorraste": "Ahorraste",
+  "tpl/al": "al",
+  "tpl/antes_del": "Antes del",
+  "tpl/cada_una": "cada una.",
+  "tpl/cada_vez": "cada vez.",
+  "tpl/cajas_de_100_y_bolsas_de_10": "Cajas de 100 y bolsas de 10.",
+  "tpl/con": "con",
+  "tpl/contamos": "Contamos",
+  "tpl/contamos_desde_la_ventanilla": "Contamos desde la ventanilla:",
+  "tpl/contamos_todas_f": "Contamos todas:",
+  "tpl/contamos_todas_m": "Contamos todos:",
+  "tpl/cual_sigue": "¿Cuál sigue?",
+  "tpl/cuantas_a_cada_uno_f": "¿Cuántas a cada uno?",
+  "tpl/cuantas_a_cada_uno_m": "¿Cuántos a cada uno?",
+  "tpl/cuantas_bolsitas_salen": "¿Cuántas bolsitas salen?",
+  "tpl/cuantas_decenas_hay": "¿Cuántas decenas hay?",
+  "tpl/cuantas_en_total_f": "¿Cuántas en total?",
+  "tpl/cuantas_en_total_m": "¿Cuántos en total?",
+  "tpl/cuantas_f": "¿Cuántas",
+  "tpl/cuantas_faltan_para_iguales_f": "¿Cuántas faltan para que sean iguales?",
+  "tpl/cuantas_faltan_para_iguales_m": "¿Cuántos faltan para que sean iguales?",
+  "tpl/cuantas_faltan_para_tener_f": "¿Cuántas faltan para tener",
+  "tpl/cuantas_faltan_para_tener_m": "¿Cuántos faltan para tener",
+  "tpl/cuantas_hay_en_total_f": "¿Cuántas hay en total?",
+  "tpl/cuantas_hay_en_total_m": "¿Cuántos hay en total?",
+  "tpl/cuantas_hay_f": "¿Cuántas hay?",
+  "tpl/cuantas_hay_m": "¿Cuántos hay?",
+  "tpl/cuantas_m": "¿Cuántos",
+  "tpl/cuantas_mas_f": "¿Cuántas más?",
+  "tpl/cuantas_mas_hay_abajo_f": "¿Cuántas más hay abajo?",
+  "tpl/cuantas_mas_hay_abajo_m": "¿Cuántos más hay abajo?",
+  "tpl/cuantas_mas_m": "¿Cuántos más?",
+  "tpl/cuantas_quedan_f": "¿Cuántas quedan?",
+  "tpl/cuantas_quedan_m": "¿Cuántos quedan?",
+  "tpl/cuantas_son_f": "¿Cuántas son?",
+  "tpl/cuantas_son_m": "¿Cuántos son?",
+  "tpl/cuanto": "cuánto",
+  "tpl/cuanto_dinero_hay": "¿Cuánto dinero hay?",
+  "tpl/cuanto_falta": "¿cuánto falta?",
+  "tpl/cuanto_te_falta": "¿Cuánto te falta?",
+  "tpl/cuanto_te_queda": "¿Cuánto te queda?",
+  "tpl/cuanto_tienes": "¿Cuánto tienes?",
+  "tpl/cuantos_grupos_salen": "¿Cuántos grupos salen?",
+  "tpl/cuenta_de": "Cuenta de",
+  "tpl/cuenta_desde": "Cuenta desde",
+  "tpl/cuenta_las_filas_en_cada_fila_hay": "Cuenta las filas. En cada fila hay",
+  "tpl/da_saltos_desde_el": "Da saltos desde el",
+  "tpl/de": "de",
+  "tpl/de_10_en_10": "De 10 en 10:",
+  "tpl/del": "Del",
+  "tpl/desde_el": "Desde el",
+  "tpl/despues_del": "Después del",
+  "tpl/donde_cae": "¿Dónde cae?",
+  "tpl/donde_hay_mas": "¿Dónde hay más",
+  "tpl/donde_hay_mas_q": "¿Dónde hay más?",
+  "tpl/donde_hay_menos": "¿Dónde hay menos",
+  "tpl/el_lunes": "El lunes,",
+  "tpl/el_martes": "el martes,",
+  "tpl/elige_el_signo": "Elige el signo.",
+  "tpl/elige_el_signo_entre": "Elige el signo entre",
+  "tpl/empieza_en": "Empieza en",
+  "tpl/empieza_en_el": "Empieza en el",
+  "tpl/empieza_por_las_unidades": "Empieza por las unidades:",
+  "tpl/en": "en",
+  "tpl/en_cada_mano_hay": "En cada mano hay",
+  "tpl/en_dos_canastas_hay": "En dos canastas hay",
+  "tpl/en_el_huerto_hay": "En el huerto hay",
+  "tpl/en_el_mercado_hay": "En el mercado hay",
+  "tpl/en_el_parque_hay": "En el parque hay",
+  "tpl/en_otra": "en otra,",
+  "tpl/en_que_lugar_va": "¿En qué lugar va",
+  "tpl/en_tu_monedero_hay_monedas": "En tu monedero hay monedas.",
+  "tpl/en_una_caja_hay": "En una caja hay",
+  "tpl/entre_el": "Entre el",
+  "tpl/es_el": "Es el",
+  "tpl/es_igual_a": "es igual a",
+  "tpl/es_mayor_que": "es mayor que",
+  "tpl/es_menor_que": "es menor que",
+  "tpl/escribe": "escribe",
+  "tpl/faltan": "Faltan",
+  "tpl/habia": "Había",
+  "tpl/hacemos_bolsitas_de": "Hacemos bolsitas de",
+  "tpl/hacia_adelante": "hacia adelante:",
+  "tpl/hacia_atras": "hacia atrás.",
+  "tpl/hasta": "hasta",
+  "tpl/hasta_el": "hasta el",
+  "tpl/hay": "Hay",
+  "tpl/hay_bolsitas_de_10": "Hay bolsitas de 10",
+  "tpl/hay_q": "hay?",
+  "tpl/haz_grupos_de": "Haz grupos de",
+  "tpl/hint_after": "Cuenta uno más.",
+  "tpl/hint_before": "Cuenta uno menos.",
+  "tpl/hint_between": "Busca el número que está en medio.",
+  "tpl/hint_coins": "Junta lo que vale cada moneda.",
+  "tpl/hint_compare_digits": "Mira primero las centenas y luego las decenas.",
+  "tpl/hint_count_all_f": "Vamos a contarlas juntos.",
+  "tpl/hint_count_all_m": "Vamos a contarlos juntos.",
+  "tpl/hint_count_bars": "Cuenta las barras de 10 en 10.",
+  "tpl/hint_doubles": "El doble es sumar el mismo número dos veces.",
+  "tpl/hint_fill_ten": "Primero llena el 10.",
+  "tpl/hint_grid": "Mira la fila y la columna.",
+  "tpl/hint_hundreds": "Cada placa vale 100 y cada barra vale 10.",
+  "tpl/hint_ordinal": "La fila empieza junto a la ventanilla.",
+  "tpl/hint_pairs_f": "Une cada una de arriba con una de abajo.",
+  "tpl/hint_pairs_m": "Une cada uno de arriba con uno de abajo.",
+  "tpl/hint_remove_f": "Quita una por una y cuenta las que quedan.",
+  "tpl/hint_remove_m": "Quita uno por uno y cuenta los que quedan.",
+  "tpl/hint_share_f": "Dale una a cada uno, por turnos.",
+  "tpl/hint_share_m": "Dale uno a cada uno, por turnos.",
+  "tpl/hint_share_tens": "Reparte primero las decenas y luego las unidades.",
+  "tpl/hint_sub_place_value": "Quita primero las unidades y luego las decenas.",
+  "tpl/hint_sub_regroup": "Si no alcanzan las unidades, cambia una decena por 10 unidades.",
+  "tpl/hint_tens_ones": "Cada barra vale 10. Cuenta de 10 en 10.",
+  "tpl/hint_tens_then_ones": "Suma las decenas y luego las unidades.",
+  "tpl/juntamos": "Juntamos",
+  "tpl/juntamos_todo": "Juntamos todo:",
+  "tpl/juntas": "Juntas",
+  "tpl/la_casa_de_paletin_es_la": "La casa de Paletín es la",
+  "tpl/la_fruta_cuesta": "La fruta cuesta",
+  "tpl/la_paleta_cuesta": "La paleta cuesta",
+  "tpl/la_paleteria_tenia": "La paletería tenía",
+  "tpl/le_tocan": "Le tocan",
+  "tpl/llegamos_al": "llegamos al",
+  "tpl/llegan": "Llegan",
+  "tpl/los_amigos_hacen_fila": "Los amigos hacen fila.",
+  "tpl/no_alcanza": "No alcanza.",
+  "tpl/paletin_escondio_un_numero": "Paletín escondió un número. ¿Cuál es?",
+  "tpl/paletin_esta_en_el": "Paletín está en el",
+  "tpl/para": "para",
+  "tpl/para_que_sean_iguales": "para que sean iguales.",
+  "tpl/praise_1": "¡Eso es!",
+  "tpl/praise_2": "¡Muy bien!",
+  "tpl/praise_3": "¡Lo lograste!",
+  "tpl/praise_4": "¡Excelente!",
+  "tpl/praise_5": "¡Así se hace!",
+  "tpl/praise_6": "¡Bien pensado!",
+  "tpl/que_numero_es": "¿Qué número es?",
+  "tpl/que_numero_falta": "¿Qué número falta?",
+  "tpl/que_numero_falta_en_la_tabla": "¿Qué número falta en la tabla?",
+  "tpl/que_numero_sigue": "¿Qué número sigue?",
+  "tpl/que_numero_va_antes_del": "¿Qué número va antes del",
+  "tpl/que_numero_va_despues_del": "¿Qué número va después del",
+  "tpl/que_numero_va_entre_el": "¿Qué número va entre el",
+  "tpl/quedan": "Quedan",
+  "tpl/quien_va": "¿Quién va",
+  "tpl/quita_primero_las_decenas": "Quita primero las decenas:",
+  "tpl/repartimos_una_a_una_f": "Repartimos una a una:",
+  "tpl/repartimos_una_a_una_m": "Repartimos uno a uno:",
+  "tpl/salen": "Salen",
+  "tpl/se_comieron": "Se comieron",
+  "tpl/se_fueron": "Se fueron",
+  "tpl/separa": "Separa",
+  "tpl/si_alcanza": "¡Sí alcanza!",
+  "tpl/sigue_el": "sigue el",
+  "tpl/sobran": "Sobran",
+  "tpl/sol_pairs": "De un lado sobran: ahí hay más.",
+  "tpl/sol_sub_place_value": "Unidades con unidades y decenas con decenas:",
+  "tpl/sol_sub_regroup": "Cambiamos una decena por 10 unidades. Ahora sí:",
+  "tpl/sol_tens_then_ones": "Decenas con decenas y unidades con unidades:",
+  "tpl/suma": "Suma",
+  "tpl/sumamos": "Sumamos",
+  "tpl/te_alcanza": "¿Te alcanza?",
+  "tpl/te_alcanza_para_pagar": "¿Te alcanza para pagar",
+  "tpl/tenias": "Tenías",
+  "tpl/tienes": "Tienes",
+  "tpl/un_puesto_tiene": "Un puesto tiene",
+  "tpl/va": "va",
+  "tpl/va_el": "va el",
+  "tpl/vendio": "Vendió",
+  "tpl/y_cuentalos": "y cuéntalos.",
+  "tpl/y_da": "y da",
+  "tpl/y_el": "y el",
+  "tpl/y_gastaste": "y gastaste",
+  "tpl/y_lleva_uno": "y lleva 1.",
+  "tpl/y_otro": "y otro,",
+  "tpl/y_quedan": "y quedan",
+  "tpl/y_salta": "y salta",
+  "tpl/y_sigue_contando": "y sigue contando.",
+  "tpl/y_te_dan": "y te dan"
+ }
 }

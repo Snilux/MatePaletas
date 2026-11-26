@@ -15,12 +15,13 @@ Produce el módulo `$ARGUMENTS`.
 3. Crea el esqueleto: `python tools/new_module.py $ARGUMENTS` y reemplaza todo lo que diga `COMPLETAR`.
 4. Reglas que no se negocian:
    - 10 ejercicios en etapas 2-3-3-2; dificultad creciente; 9 y 10 con `story` (situación cotidiana).
-   - Solo datos en los ejercicios: consigna, pista y solución salen de `templates.json`. Si falta una plantilla,
-     agrégala ahí (texto ≤ 10 palabras hasta 2.º, español de México, tono amable) en lugar de escribir texto suelto.
+   - Solo datos en los ejercicios: consigna, pista, solución e historia salen de `templates.json`, que ya tiene las
+     plantillas de los 12 tipos. Usa las existentes: una plantilla nueva obliga a grabar audio nuevo.
    - 3 fichas (2 en sí/no o comparación). Distractores = errores típicos del tema (contar de más o de menos,
      no llevar, confundir decenas con unidades), nunca al azar. Respuesta dentro del rango del grado.
    - Sin repetir el mismo ejercicio; variar objetos solo entre los que existen en `OBJECTS` y `src/assets/objects/`.
-   - Explicación de 1–2 frases cortas; ejemplo guiado de 3 pasos con `highlight` válido.
+   - Explicación y los 3 pasos del ejemplo guiado: cópialos tal cual de `content/narration.json` (ya están en el guion
+     de grabación). Los datos del ejemplo visual deben coincidir con lo que dicen los pasos.
    - Si el módulo necesita un `layout` o `type` que aún no existe, detente y usa `/nuevo-visual` primero.
 5. Valida: `pytest -q tests/test_content.py` (el hook también lo corre al guardar).
 6. Pide al agente `revisor-pedagogico` que revise el archivo y corrige lo que señale.
