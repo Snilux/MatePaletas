@@ -1,0 +1,274 @@
+{
+  "id": "g2_subtraction_01",
+  "grade": "g2",
+  "area": "subtraction",
+  "order": 1,
+  "title": "Restamos en la recta numérica",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "En la recta numérica, restar es saltar hacia atrás.",
+    "audio": "modules/g2_subtraction_01_explanation",
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        5,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        15,
+        6
+      ]
+    },
+    "steps": [
+      {
+        "text": "15 − 6: empezamos en el 15.",
+        "audio": "modules/g2_subtraction_01_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Damos 6 saltos hacia atrás.",
+        "audio": "modules/g2_subtraction_01_ex_2",
+        "highlight": "number_line_back"
+      },
+      {
+        "text": "Llegamos al 9: 15 − 6 = 9.",
+        "audio": "modules/g2_subtraction_01_ex_3",
+        "highlight": "number_line_back"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_subtraction_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        10,
+        "-",
+        3
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "lemon"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        14,
+        "-",
+        4
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "avocado"
+      },
+      "options": [
+        9,
+        10,
+        11
+      ],
+      "answer": 10,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        15,
+        "-",
+        6
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "carrot"
+      },
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        20,
+        "-",
+        7
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "tomato"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        28,
+        "-",
+        9
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "apple"
+      },
+      "options": [
+        18,
+        19,
+        20
+      ],
+      "answer": 19,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        36,
+        "-",
+        8
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "orange"
+      },
+      "options": [
+        27,
+        28,
+        29
+      ],
+      "answer": 28,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        45,
+        "-",
+        6
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "strawberry"
+      },
+      "options": [
+        38,
+        39,
+        40
+      ],
+      "answer": 39,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        53,
+        "-",
+        7
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "mango"
+      },
+      "options": [
+        45,
+        46,
+        47
+      ],
+      "answer": 46,
+      "hint": "number_line_back"
+    },
+    {
+      "id": "g2_subtraction_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        62,
+        "-",
+        5
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "banana"
+      },
+      "options": [
+        56,
+        57,
+        58
+      ],
+      "answer": 57,
+      "hint": "number_line_back",
+      "story": "park_jump_back"
+    },
+    {
+      "id": "g2_subtraction_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        74,
+        "-",
+        9
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "watermelon"
+      },
+      "options": [
+        64,
+        65,
+        66
+      ],
+      "answer": 65,
+      "hint": "number_line_back",
+      "story": "park_jump_back"
+    }
+  ]
+}

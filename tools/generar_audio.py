@@ -61,7 +61,9 @@ class Piper:
             sys.exit(f"No encuentro la voz {path}. Descárgala con:\n  python -m piper.download_voices "
                      f"{path.stem} --download-dir {path.parent}")
         self.voice = PiperVoice.load(path)
-        self.cfg = SynthesisConfig(length_scale=speed)
+        # noise_w_scale por encima del valor del modelo (0.8): más variación natural de ritmo entre
+        # sílabas, para que la voz suene corrida en vez de leída palabra por palabra.
+        self.cfg = SynthesisConfig(length_scale=speed, noise_scale=0.667, noise_w_scale=0.95)
         self.name = f"piper:{path.stem}"
 
     def wav(self, text: str, dest: Path) -> None:
@@ -82,11 +84,17 @@ class Espeak:
 
 
 def finish(src: Path, dest: Path) -> None:
-    """Recorta silencios, iguala volumen (−16 LUFS) y guarda MP3 mono de 64 kbps."""
+    """Recorta silencios, iguala volumen (−16 LUFS), suaviza los bordes y guarda MP3 mono de 64 kbps.
+
+    Los clips se concatenan en la app sin pausa entre ellos (consignas, números, plantillas), así que
+    un borde abrupto suena como un clic o un corte entre palabras. Los microfundidos (12-20 ms, inaudibles
+    como pausa) evitan ese corte y hacen que la voz suene corrida al unir varios clips.
+    """
     dest.parent.mkdir(parents=True, exist_ok=True)
     trim = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,"
             "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.06,areverse,"
-            "loudnorm=I=-16:TP=-1.5:LRA=11")
+            "loudnorm=I=-16:TP=-1.5:LRA=11,"
+            "afade=t=in:st=0:d=0.012,areverse,afade=t=in:st=0:d=0.02,areverse")
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-af", trim, "-ac", "1", "-ar", "44100",
                     "-b:a", "64k", str(dest)], check=True)
 

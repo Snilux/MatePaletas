@@ -78,8 +78,8 @@ def grade_view(app, first_run: bool) -> ft.View:
             app.go_home()
         return handler
 
-    cards = [ui.grade_card(g["title"], g.get("ages", ""), g["id"] == current, bool(g.get("available")), choose(g["id"]))
-             for g in app.content.grades()]
+    cards = [ui.grade_card(g["title"], g.get("ages", ""), g["id"] == current, True, choose(g["id"]))
+             for g in app.content.available_grades()]
     items: list[ft.Control] = [] if first_run else [ui.header(app.back)]
     items += [text("¿En qué grado está?", "title"),
               text("Elige el grado escolar. Se puede cambiar cuando quieras.", "body", "text2"), *cards]

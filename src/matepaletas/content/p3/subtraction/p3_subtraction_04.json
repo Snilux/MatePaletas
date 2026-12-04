@@ -1,0 +1,254 @@
+{
+  "id": "p3_subtraction_04",
+  "grade": "p3",
+  "area": "subtraction",
+  "order": 4,
+  "title": "Problemas de quitar",
+  "sep_reference": "Fase 2 · Agregar y quitar · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Escuchamos la historia y quitamos las que se van.",
+    "audio": "modules/p3_subtraction_04_explanation",
+    "visual": {
+      "layout": "remove",
+      "object": "apple",
+      "groups": [
+        5,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "remove",
+      "object": "popsicle",
+      "groups": [
+        7,
+        2
+      ]
+    },
+    "steps": [
+      {
+        "text": "En la paletería había 7 paletas.",
+        "audio": "modules/p3_subtraction_04_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Vendieron 2.",
+        "audio": "modules/p3_subtraction_04_ex_2",
+        "highlight": "remove"
+      },
+      {
+        "text": "Quedan 5 paletas.",
+        "audio": "modules/p3_subtraction_04_ex_3",
+        "highlight": "remove"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_subtraction_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        4,
+        2
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "corn"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3_subtraction_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        6,
+        3
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "marble"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_subtraction_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        7,
+        2
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "ball"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_subtraction_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        8,
+        4
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "pencil"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_subtraction_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        9,
+        2
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "crayon"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7
+    },
+    {
+      "id": "p3_subtraction_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        7,
+        4
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "book"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_subtraction_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        9,
+        5
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "star"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_subtraction_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        10,
+        3
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "chick"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7
+    },
+    {
+      "id": "p3_subtraction_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        9,
+        4
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "popsicle"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5,
+      "story": "ice_cream_eat"
+    },
+    {
+      "id": "p3_subtraction_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        10,
+        4
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "popsicle"
+      },
+      "options": [
+        5,
+        6,
+        7
+      ],
+      "answer": 6,
+      "story": "ice_cream_sell"
+    }
+  ]
+}

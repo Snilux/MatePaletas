@@ -1,0 +1,160 @@
+{
+  "id": "g2_addition_03",
+  "grade": "g2",
+  "area": "addition",
+  "order": 3,
+  "title": "Sumas con reagrupación",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Si las unidades suman 10 o más, formamos una decena y la llevamos con las decenas.",
+    "audio": "modules/g2_addition_03_explanation",
+    "visual": {
+      "layout": "column",
+      "object": "apple",
+      "op": "+",
+      "groups": [16, 17]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "column",
+      "object": "marble",
+      "op": "+",
+      "groups": [47, 35]
+    },
+    "steps": [
+      {
+        "text": "47 + 35: empezamos por las unidades.",
+        "audio": "modules/g2_addition_03_ex_1",
+        "highlight": "regroup"
+      },
+      {
+        "text": "7 + 5 = 12: escribimos 2 y llevamos 1.",
+        "audio": "modules/g2_addition_03_ex_2",
+        "highlight": "regroup"
+      },
+      {
+        "text": "4 + 3 + 1 = 8. Son 82.",
+        "audio": "modules/g2_addition_03_ex_3",
+        "highlight": "regroup"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_addition_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [27, "+", 15],
+      "visual": {"layout": "column", "object": "orange"},
+      "options": [32, 42, 52],
+      "answer": 42
+    },
+    {
+      "id": "g2_addition_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [38, "+", 24],
+      "visual": {"layout": "column", "object": "strawberry"},
+      "options": [52, 62, 72],
+      "answer": 62
+    },
+    {
+      "id": "g2_addition_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [46, "+", 37],
+      "visual": {"layout": "column", "object": "mango"},
+      "options": [73, 83, 93],
+      "answer": 83
+    },
+    {
+      "id": "g2_addition_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [29, "+", 53],
+      "visual": {"layout": "column", "object": "banana"},
+      "options": [72, 82, 92],
+      "answer": 82
+    },
+    {
+      "id": "g2_addition_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [58, "+", 26],
+      "visual": {"layout": "column", "object": "watermelon"},
+      "options": [74, 84, 94],
+      "answer": 84
+    },
+    {
+      "id": "g2_addition_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [68, "+", 25],
+      "visual": {"layout": "column", "object": "lemon"},
+      "options": [83, 93, 103],
+      "answer": 93
+    },
+    {
+      "id": "g2_addition_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [67, "+", 28],
+      "visual": {"layout": "column", "object": "avocado"},
+      "options": [85, 95, 105],
+      "answer": 95
+    },
+    {
+      "id": "g2_addition_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [65, "+", 29],
+      "visual": {"layout": "column", "object": "carrot"},
+      "options": [84, 94, 104],
+      "answer": 94
+    },
+    {
+      "id": "g2_addition_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [59, "+", 38],
+      "visual": {"layout": "column", "object": "corn"},
+      "options": [87, 97, 107],
+      "answer": 97,
+      "story": "market_savings"
+    },
+    {
+      "id": "g2_addition_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "regroup",
+      "operation": [76, "+", 19],
+      "visual": {"layout": "column", "object": "tomato"},
+      "options": [85, 95, 105],
+      "answer": 95,
+      "story": "market_savings"
+    }
+  ]
+}

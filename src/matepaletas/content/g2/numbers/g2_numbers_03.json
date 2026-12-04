@@ -1,0 +1,146 @@
+{
+  "id": "g2_numbers_03",
+  "grade": "g2",
+  "area": "numbers",
+  "order": 3,
+  "title": "Mayor, menor o igual",
+  "sep_reference": "Fase 3 · Estudio de los números · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para comparar, miramos primero las centenas. Si son iguales, miramos las decenas.",
+    "audio": "modules/g2_numbers_03_explanation",
+    "visual": {
+      "layout": "compare",
+      "object": "orange",
+      "groups": [120, 150]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "compare",
+      "object": "marble",
+      "groups": [245, 254]
+    },
+    "steps": [
+      {
+        "text": "Comparamos 245 y 254.",
+        "audio": "modules/g2_numbers_03_ex_1",
+        "highlight": "compare_digits"
+      },
+      {
+        "text": "Las centenas son iguales. 4 decenas es menos que 5.",
+        "audio": "modules/g2_numbers_03_ex_2",
+        "highlight": "compare_digits"
+      },
+      {
+        "text": "245 es menor que 254.",
+        "audio": "modules/g2_numbers_03_ex_3",
+        "highlight": "compare_digits"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_numbers_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [340, 360],
+      "visual": {"layout": "compare", "object": "orange"},
+      "options": [0, 1, 2],
+      "answer": 0
+    },
+    {
+      "id": "g2_numbers_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [275, 210],
+      "visual": {"layout": "compare", "object": "strawberry"},
+      "options": [0, 1, 2],
+      "answer": 2
+    },
+    {
+      "id": "g2_numbers_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [458, 458],
+      "visual": {"layout": "compare", "object": "mango"},
+      "options": [0, 1, 2],
+      "answer": 1
+    },
+    {
+      "id": "g2_numbers_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [320, 299],
+      "visual": {"layout": "compare", "object": "banana"},
+      "options": [0, 1, 2],
+      "answer": 2
+    },
+    {
+      "id": "g2_numbers_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [187, 198],
+      "visual": {"layout": "compare", "object": "watermelon"},
+      "options": [0, 1, 2],
+      "answer": 0
+    },
+    {
+      "id": "g2_numbers_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [540, 540],
+      "visual": {"layout": "compare", "object": "lemon"},
+      "options": [0, 1, 2],
+      "answer": 1
+    },
+    {
+      "id": "g2_numbers_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [623, 599],
+      "visual": {"layout": "compare", "object": "avocado"},
+      "options": [0, 1, 2],
+      "answer": 2
+    },
+    {
+      "id": "g2_numbers_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [719, 742],
+      "visual": {"layout": "compare", "object": "carrot"},
+      "options": [0, 1, 2],
+      "answer": 0
+    },
+    {
+      "id": "g2_numbers_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [367, 376],
+      "visual": {"layout": "compare", "object": "corn"},
+      "options": [0, 1, 2],
+      "answer": 0
+    },
+    {
+      "id": "g2_numbers_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "compare",
+      "quantities": [876, 867],
+      "visual": {"layout": "compare", "object": "marble"},
+      "options": [0, 1, 2],
+      "answer": 2
+    }
+  ]
+}

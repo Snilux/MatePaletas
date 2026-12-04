@@ -1,0 +1,274 @@
+{
+  "id": "g2_addition_01",
+  "grade": "g2",
+  "area": "addition",
+  "order": 1,
+  "title": "Sumamos en la recta numérica",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "En la recta numérica, sumar es saltar hacia adelante.",
+    "audio": "modules/g2_addition_01_explanation",
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        3,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        8,
+        5
+      ]
+    },
+    "steps": [
+      {
+        "text": "8 + 5: empezamos en el 8.",
+        "audio": "modules/g2_addition_01_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Damos 5 saltos hacia adelante.",
+        "audio": "modules/g2_addition_01_ex_2",
+        "highlight": "number_line"
+      },
+      {
+        "text": "Llegamos al 13: 8 + 5 = 13.",
+        "audio": "modules/g2_addition_01_ex_3",
+        "highlight": "number_line"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_addition_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "apple"
+      },
+      "options": [
+        7,
+        8,
+        9
+      ],
+      "answer": 8,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        9,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "orange"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        8,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "strawberry"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        15,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "mango"
+      },
+      "options": [
+        18,
+        19,
+        20
+      ],
+      "answer": 19,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        22,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "banana"
+      },
+      "options": [
+        27,
+        28,
+        29
+      ],
+      "answer": 28,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        35,
+        "+",
+        7
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "watermelon"
+      },
+      "options": [
+        41,
+        42,
+        43
+      ],
+      "answer": 42,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        48,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "lemon"
+      },
+      "options": [
+        52,
+        53,
+        54
+      ],
+      "answer": 53,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        56,
+        "+",
+        8
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "avocado"
+      },
+      "options": [
+        63,
+        64,
+        65
+      ],
+      "answer": 64,
+      "hint": "number_line"
+    },
+    {
+      "id": "g2_addition_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        63,
+        "+",
+        9
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "carrot"
+      },
+      "options": [
+        71,
+        72,
+        73
+      ],
+      "answer": 72,
+      "hint": "number_line",
+      "story": "market_buy_more"
+    },
+    {
+      "id": "g2_addition_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        71,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "tomato"
+      },
+      "options": [
+        76,
+        77,
+        78
+      ],
+      "answer": 77,
+      "hint": "number_line",
+      "story": "market_buy_more"
+    }
+  ]
+}

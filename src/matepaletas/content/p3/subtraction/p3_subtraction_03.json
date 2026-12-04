@@ -1,0 +1,256 @@
+{
+  "id": "p3_subtraction_03",
+  "grade": "p3",
+  "area": "subtraction",
+  "order": 3,
+  "title": "Separamos y repartimos",
+  "sep_reference": "Fase 2 · Reparto · preescolar",
+  "tags": [
+    "sharing"
+  ],
+  "version": 1,
+  "explanation": {
+    "text": "Repartir es dar lo mismo a cada amigo. Damos una a cada uno, por turnos.",
+    "audio": "modules/p3_subtraction_03_explanation",
+    "visual": {
+      "layout": "share_between",
+      "object": "cookie",
+      "groups": [
+        4,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "share_between",
+      "object": "cookie",
+      "groups": [
+        6,
+        2
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 6 galletas para 2 amigos.",
+        "audio": "modules/p3_subtraction_03_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Una para ti, una para mí, hasta acabar.",
+        "audio": "modules/p3_subtraction_03_ex_2",
+        "highlight": "share_one_by_one"
+      },
+      {
+        "text": "A cada uno le tocan 3.",
+        "audio": "modules/p3_subtraction_03_ex_3",
+        "highlight": "share_one_by_one"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_subtraction_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        2,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "apple"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 1
+    },
+    {
+      "id": "p3_subtraction_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        4,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "cookie"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3_subtraction_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        6,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "strawberry"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_subtraction_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        8,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "orange"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_subtraction_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        10,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "mango"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_subtraction_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        4,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "banana"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3_subtraction_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        8,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "watermelon"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_subtraction_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        10,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "lemon"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_subtraction_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        4,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "tortilla"
+      },
+      "options": [
+        1,
+        2,
+        4
+      ],
+      "answer": 2,
+      "story": "picnic_share"
+    },
+    {
+      "id": "p3_subtraction_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        8,
+        2
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "tamal"
+      },
+      "options": [
+        2,
+        4,
+        8
+      ],
+      "answer": 4,
+      "story": "picnic_share"
+    }
+  ]
+}

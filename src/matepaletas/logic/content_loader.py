@@ -16,8 +16,16 @@ CONTENT_DIR = Path(__file__).resolve().parent.parent / "content"
 
 GRADES = ("p3", "g1", "g2", "g3", "g4")
 SCENES = {"plaza", "park", "market", "ice_cream_shop", "garden", "picnic", "bakery"}
-LAYOUTS = {"ten_frame", "groups", "remove", "share_between"}
+LAYOUTS = {"ten_frame", "groups", "remove", "share_between", "place_value", "number_line", "rows_columns",
+           "compare", "plain", "column", "number_grid", "coins", "ordinal_row"}
 STAGES = ["warmup"] * 2 + ["guided"] * 3 + ["practice"] * 3 + ["apply"] * 2
+# los 5 amigos de ordinal_row, en el orden de su código (1-5) usado para calcular `answer`
+FRIENDS = ["axolotl", "hummingbird", "opossum", "rabbit", "turtle"]
+FRIEND_TEXT = {"axolotl": "el ajolote", "hummingbird": "el colibrí", "opossum": "el tlacuache",
+               "rabbit": "el teporingo", "turtle": "la tortuga"}
+ORDINALS = {1: ("primero", "ord/1"), 2: ("segundo", "ord/2"), 3: ("tercero", "ord/3"), 4: ("cuarto", "ord/4"),
+            5: ("quinto", "ord/5")}
+REL = {0: ("es menor que", "tpl/es_menor_que"), 1: ("es igual a", "tpl/es_igual_a"), 2: ("es mayor que", "tpl/es_mayor_que")}
 OBJECTS = {  # 30 objetos contables; arte en src/assets/objects (tools/export_art.js)
     "orange": ("naranja", "naranjas"), "strawberry": ("fresa", "fresas"), "apple": ("manzana", "manzanas"),
     "cookie": ("galleta", "galletas"), "popsicle": ("paleta", "paletas"), "concha": ("concha", "conchas"),
@@ -53,6 +61,22 @@ TYPES = {
     "operation_result": ("count_all", "operation"),
     "share_equally": ("share_one_by_one", "quantities"),
     "take_away": ("remove", "quantities"),
+    "missing_number": ("missing_add", "quantities"),
+    "how_many_groups": ("groups_of", "quantities"),
+    "place_value_read": ("tens_ones", "quantities"),
+    "sequence": ("after", "quantities"),
+    "compare": ("compare_digits", "quantities"),
+    "difference": ("pairs_diff", "quantities"),
+    "coins_total": ("coins_total", "quantities"),
+    "coins_enough": ("coins", "quantities"),
+    "ordinal_position": ("ordinal", "quantities"),
+}
+# tipos cuya respuesta es binaria (sí/no): solo 2 fichas, no 3 (documento 2.3 §5.4)
+BINARY_TYPES = {"coins_enough"}
+# tipo "sequence": la pista (igual en cada ejercicio) elige la plantilla de consigna.
+SEQUENCE_PROMPTS = {
+    "after": "sequence_after", "before": "sequence_before", "between": "sequence_between",
+    "skip_count": "sequence_next", "grid": "sequence_missing",
 }
 MAX_PROMPT_WORDS = {"p3": 10, "g1": 10, "g2": 10, "g3": 15, "g4": 15}
 MODULE_ID = re.compile(r"^(p3|g[1-4])_([a-z]+)_(\d{2})$")
@@ -96,15 +120,86 @@ def exercise_values(ex: dict) -> dict:
     if kind == "operation_result":
         a, op, b = ex["operation"]
         values.update(a=a, b=b, op=op, ans=_compute(op, a, b))
+        at, au = (a // 10) * 10, a % 10
+        bt, bu = (b // 10) * 10, b % 10
+        values.update(at=at, au=au, bt=bt, bu=bu, u1=au, u2=bu, us=au + bu, uw=(au + bu) % 10)
+        if op == "+":
+            values["s1"] = at + b
+        elif op in ("-", "−"):
+            values["s1"] = a - bt
     elif kind == "count_objects":
         q = list(ex["quantities"])
-        values.update(a=q[0], b=q[1] if len(q) > 1 else 0, ans=sum(q))
+        if ex.get("visual", {}).get("layout") == "rows_columns":
+            rows, cols = q
+            values.update(a=rows, b=cols, ans=rows * cols)
+        else:
+            values.update(a=q[0], b=q[1] if len(q) > 1 else 0, ans=sum(q))
     elif kind == "take_away":
         a, b = ex["quantities"]
         values.update(a=a, b=b, ans=a - b if a >= b else None)
     elif kind == "share_equally":
         total, people = ex["quantities"]
         values.update(a=total, b=people, ans=total // people if people and total % people == 0 else None)
+    elif kind == "missing_number":
+        a_val, c = ex["quantities"]
+        values.update(a=a_val, c=c, ans=c - a_val if c >= a_val else None)
+    elif kind == "how_many_groups":
+        total, size = ex["quantities"]
+        ans = total // size if size and total % size == 0 else None
+        values.update(a=total, b=size, ans=ans)
+        if ans:
+            values["groups"] = [size] * ans
+    elif kind == "place_value_read":
+        q = list(ex["quantities"])
+        h, t, u = (0, q[0], q[1]) if len(q) == 2 else tuple(q)
+        values.update(h=h, t=t, u=u, ans=h * 100 + t * 10 + u)
+    elif kind == "sequence":
+        q = list(ex["quantities"])
+        variant = ex.get("hint") or TYPES["sequence"][0]
+        if variant == "after":
+            values.update(a=q[0], ans=q[0] + 1)
+        elif variant == "before":
+            values.update(a=q[0], ans=q[0] - 1)
+        elif variant == "between":
+            a_val, b_val = q
+            values.update(a=a_val, b=b_val, ans=(a_val + b_val) // 2)
+        elif variant == "skip_count":
+            a_val, b_val, c_val = q
+            values.update(a=a_val, b=b_val, c=c_val, ans=c_val + (b_val - a_val))
+        elif variant == "grid":
+            values.update(a=q[0], p=q[0], ans=q[0] + 1)
+    elif kind == "compare":
+        a_val, b_val = ex["quantities"]
+        ask = ex.get("ask")
+        if ask in ("more", "less"):
+            values.update(a=a_val, b=b_val, ans=max(a_val, b_val) if ask == "more" else min(a_val, b_val))
+        else:
+            code = 1 + (a_val > b_val) - (a_val < b_val)
+            values.update(a=a_val, b=b_val, ans=code, rel_text=REL[code][0], rel_clip=REL[code][1])
+    elif kind == "difference":
+        a_val, b_val = ex["quantities"]
+        values.update(a=a_val, b=b_val, ans=abs(a_val - b_val))
+    elif kind == "coins_total":
+        coins = list(ex["quantities"])
+        values.update(a=coins[0] if coins else 0, b=coins[1] if len(coins) > 1 else 0, s=sum(coins), ans=sum(coins),
+                      coins=coins)
+    elif kind == "coins_enough":
+        price, *coins = ex["quantities"]
+        s = sum(coins)
+        ans = 1 if s >= price else 0
+        enough_text, enough_clip = ("¡Sí alcanza!", "tpl/si_alcanza") if ans else ("No alcanza.", "tpl/no_alcanza")
+        values.update(a=price, price=price, s=s, ans=ans, enough_text=enough_text, enough_clip=enough_clip,
+                      coins=coins)
+    elif kind == "ordinal_position":
+        position, = ex["quantities"]
+        row = ex.get("visual", {}).get("row", FRIENDS)
+        friend = row[-position] if 1 <= position <= len(row) else FRIENDS[0]
+        ans = FRIENDS.index(friend) + 1
+        ord_text, ord_clip = ORDINALS.get(position, ("", ""))
+        friend_text = FRIEND_TEXT.get(friend, friend)
+        values.update(a=position, ans=ans, friend_key=friend, ord_text=ord_text, ord_clip=ord_clip,
+                      friend_text=friend_text, Friend_text=friend_text[0].upper() + friend_text[1:],
+                      friend_clip=f"char/{friend}", row=row)
     a, b = values.get("a", 0), values.get("b", 0)
     values["f"] = max(0, 10 - a)
     values["r"] = b - values["f"]
@@ -252,16 +347,41 @@ class Content:
         if ex.get("type") == "operation_result":
             values["op_text"] = f"{values['a']} {OPS[values['op']][0]} {values['b']}"
         t = self.templates
+        # type "missing_number" con la pista "missing_line" (saltos en la recta numérica, no "a + ? = c"):
+        # usa la consigna y el resultado de "cuánto falta", no los de la ecuación con signo +.
+        result_key = ex["type"]
+        if ex.get("type") == "missing_number" and ex.get("hint") == "missing_line":
+            result_key = "missing_number_until"
+        # tipo "compare": el mismo tipo sirve para "¿dónde hay más/menos?" (ask=more/less, pista "pairs") y
+        # para "mayor, menor o igual" (sin ask, pista "compare_digits"); cada uno tiene su propia consigna/resultado.
+        elif ex.get("type") == "compare" and ex.get("ask") in ("more", "less"):
+            result_key = f"compare_{ex['ask']}"
+        # tipo "difference": "¿cuántos más hay?" (sin ask) vs "¿cuántos faltan para que sean iguales?" (ask=equal)
+        elif ex.get("type") == "difference" and ex.get("ask") == "equal":
+            result_key = "difference_equal"
+        hint_key = ex.get("hint") or TYPES[ex["type"]][0]
+        # "skip_count": la consigna (y la historia "garden_skip") muestran los 3 términos de la secuencia
+        # (a, b, c), pero la pista y la solución ("Cuenta de {b} en {b}.") necesitan el tamaño del salto,
+        # no el segundo término absoluto.
+        step_values = {**values, "b": values["b"] - values["a"]} if hint_key == "skip_count" else values
         if ex.get("story"):
             prompt_tpl = t["stories"][ex["story"]]
+            prompt_values = step_values if ex["story"] == "garden_skip" else values
+        elif ex.get("type") == "sequence":
+            variant = ex.get("hint") or TYPES["sequence"][0]
+            prompt_tpl = t["prompts"][SEQUENCE_PROMPTS[variant]]
+            prompt_values = values
+        elif result_key in ("missing_number_until", "compare_more", "compare_less", "difference_equal"):
+            prompt_tpl = t["prompts"][result_key]
+            prompt_values = values
         else:
             prompt_tpl = t["prompts"][ex["type"]]
-        prompt, prompt_audio = self._fill(prompt_tpl, values)
-        hint_key = ex.get("hint") or TYPES[ex["type"]][0]
-        hint, hint_audio = self._fill(t["hints"][hint_key], values)
-        solution, solution_audio = self._fill(t["solutions"][hint_key], values)
+            prompt_values = values
+        prompt, prompt_audio = self._fill(prompt_tpl, prompt_values)
+        hint, hint_audio = self._fill(t["hints"][hint_key], step_values)
+        solution, solution_audio = self._fill(t["solutions"][hint_key], step_values)
         praise_tpl = t["praise"][index % len(t["praise"])]
-        result_tpl = t["results"][ex["type"]]
+        result_tpl = t["results"][result_key]
         p_text, p_audio = self._fill(praise_tpl, values)
         r_text, r_audio = self._fill(result_tpl, values)
         return Rendered(prompt, prompt_audio, hint, hint_audio, hint_key, solution, solution_audio,
@@ -358,13 +478,14 @@ def validate_module(data: dict, content: Content) -> list[str]:
         ans = values.get("ans")
         if ans is None or ex.get("answer") != ans:
             errs.append(f"{where}: la respuesta {ex.get('answer')!r} no corresponde a los datos ({ans!r})")
-        nums = [v for v in (values.get("a"), values.get("b"), ans) if isinstance(v, int)]
+        nums = [v for v in (values.get("a"), values.get("b"), values.get("c"), ans) if isinstance(v, int)]
         if any(n < 0 or n > MAX_NUMBER for n in nums):
             errs.append(f"{where}: números fuera del rango narrable")
         if ex.get("input") == "tiles":
             opts = ex.get("options", [])
-            if len(opts) != 3 or len(set(opts)) != 3 or ex.get("answer") not in opts:
-                errs.append(f"{where}: se requieren 3 opciones distintas que incluyan la respuesta")
+            n_opts = 2 if kind in BINARY_TYPES else 3
+            if len(opts) != n_opts or len(set(opts)) != n_opts or ex.get("answer") not in opts:
+                errs.append(f"{where}: se requieren {n_opts} opciones distintas que incluyan la respuesta")
             if any(not isinstance(o, int) or o < 0 or o > MAX_NUMBER for o in opts):
                 errs.append(f"{where}: opciones fuera de rango")
         elif ex.get("input") == "keypad":
@@ -377,6 +498,10 @@ def validate_module(data: dict, content: Content) -> list[str]:
             errs.append(f"{where}: pista sin plantilla {hint!r}")
         if hint == "fill_ten" and not (values.get("a", 0) < 10 < ans if ans else False):
             errs.append(f"{where}: la pista fill_ten requiere pasar por el 10")
+        if hint == "grid" and isinstance(ans, int) and ans % 10 == 1:
+            errs.append(f"{where}: la pista grid no puede caer al inicio de una fila de la tabla")
+        if hint == "regroup" and values.get("u1", 0) + values.get("u2", 0) < 10:
+            errs.append(f"{where}: la pista regroup requiere que las unidades sumen 10 o más")
         if ex.get("story"):
             if ex["story"] not in t["stories"]:
                 errs.append(f"{where}: historia sin plantilla {ex['story']!r}")

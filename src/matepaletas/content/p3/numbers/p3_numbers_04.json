@@ -1,0 +1,149 @@
+{
+  "id": "p3_numbers_04",
+  "grade": "p3",
+  "area": "numbers",
+  "order": 4,
+  "title": "Monedas: ¿me alcanza?",
+  "sep_reference": "Fase 2 · Estudio de los números · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Cada moneda vale distinto. Juntamos lo que valen para saber si nos alcanza.",
+    "audio": "modules/p3_numbers_04_explanation",
+    "visual": {
+      "layout": "coins",
+      "object": "popsicle",
+      "groups": [2, 1]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "coins",
+      "object": "popsicle",
+      "groups": [5, 2],
+      "price": 6
+    },
+    "steps": [
+      {
+        "text": "Tienes una moneda de 5 y una de 2.",
+        "audio": "modules/p3_numbers_04_ex_1",
+        "highlight": "coins"
+      },
+      {
+        "text": "5 y 2 son 7 pesos.",
+        "audio": "modules/p3_numbers_04_ex_2",
+        "highlight": "coins"
+      },
+      {
+        "text": "La paleta cuesta 6: ¡sí alcanza!",
+        "audio": "modules/p3_numbers_04_ex_3",
+        "highlight": "coins"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_numbers_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "coins_total",
+      "quantities": [2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [1, 2, 3],
+      "answer": 3
+    },
+    {
+      "id": "p3_numbers_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "coins_total",
+      "quantities": [5, 2],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [2, 5, 7],
+      "answer": 7
+    },
+    {
+      "id": "p3_numbers_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [4, 2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 0
+    },
+    {
+      "id": "p3_numbers_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [3, 2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 1
+    },
+    {
+      "id": "p3_numbers_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [6, 5, 2],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 1
+    },
+    {
+      "id": "p3_numbers_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [8, 5, 2],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 0
+    },
+    {
+      "id": "p3_numbers_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [7, 5, 2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 1
+    },
+    {
+      "id": "p3_numbers_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "coins_enough",
+      "quantities": [9, 5, 2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [0, 1],
+      "answer": 0
+    },
+    {
+      "id": "p3_numbers_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "coins_total",
+      "quantities": [5, 2, 1],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [3, 5, 8],
+      "answer": 8,
+      "story": "coins_purse"
+    },
+    {
+      "id": "p3_numbers_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "coins_total",
+      "quantities": [5, 5, 2],
+      "visual": {"layout": "coins", "object": "popsicle"},
+      "options": [7, 10, 12],
+      "answer": 12,
+      "story": "coins_purse"
+    }
+  ]
+}

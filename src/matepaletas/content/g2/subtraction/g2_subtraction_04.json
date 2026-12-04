@@ -1,0 +1,160 @@
+{
+  "id": "g2_subtraction_04",
+  "grade": "g2",
+  "area": "subtraction",
+  "order": 4,
+  "title": "Cálculo mental de restas",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para restar de memoria, quitamos primero las decenas y luego las unidades.",
+    "audio": "modules/g2_subtraction_04_explanation",
+    "visual": {
+      "layout": "plain",
+      "object": "apple",
+      "op": "-",
+      "groups": [38, 12]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "plain",
+      "object": "marble",
+      "op": "-",
+      "groups": [65, 23]
+    },
+    "steps": [
+      {
+        "text": "65 − 23.",
+        "audio": "modules/g2_subtraction_04_ex_1",
+        "highlight": "mental_split_sub"
+      },
+      {
+        "text": "65 − 20 = 45.",
+        "audio": "modules/g2_subtraction_04_ex_2",
+        "highlight": "mental_split_sub"
+      },
+      {
+        "text": "45 − 3 = 42.",
+        "audio": "modules/g2_subtraction_04_ex_3",
+        "highlight": "mental_split_sub"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_subtraction_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [38, "-", 12],
+      "visual": {"layout": "plain", "object": "orange"},
+      "options": [26, 28, 36],
+      "answer": 26
+    },
+    {
+      "id": "g2_subtraction_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [47, "-", 23],
+      "visual": {"layout": "plain", "object": "strawberry"},
+      "options": [24, 27, 34],
+      "answer": 24
+    },
+    {
+      "id": "g2_subtraction_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [56, "-", 14],
+      "visual": {"layout": "plain", "object": "mango"},
+      "options": [42, 46, 52],
+      "answer": 42
+    },
+    {
+      "id": "g2_subtraction_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [68, "-", 35],
+      "visual": {"layout": "plain", "object": "banana"},
+      "options": [33, 38, 43],
+      "answer": 33
+    },
+    {
+      "id": "g2_subtraction_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [63, "-", 21],
+      "visual": {"layout": "plain", "object": "watermelon"},
+      "options": [42, 43, 52],
+      "answer": 42
+    },
+    {
+      "id": "g2_subtraction_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [79, "-", 46],
+      "visual": {"layout": "plain", "object": "lemon"},
+      "options": [33, 39, 43],
+      "answer": 33
+    },
+    {
+      "id": "g2_subtraction_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [84, "-", 52],
+      "visual": {"layout": "plain", "object": "avocado"},
+      "options": [32, 34, 42],
+      "answer": 32
+    },
+    {
+      "id": "g2_subtraction_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [96, "-", 34],
+      "visual": {"layout": "plain", "object": "carrot"},
+      "options": [62, 66, 72],
+      "answer": 62
+    },
+    {
+      "id": "g2_subtraction_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [58, "-", 26],
+      "visual": {"layout": "plain", "object": "tortilla"},
+      "options": [32, 38, 42],
+      "answer": 32,
+      "story": "ice_cream_spend"
+    },
+    {
+      "id": "g2_subtraction_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split_sub",
+      "operation": [87, "-", 45],
+      "visual": {"layout": "plain", "object": "tamal"},
+      "options": [42, 47, 52],
+      "answer": 42,
+      "story": "ice_cream_spend"
+    }
+  ]
+}

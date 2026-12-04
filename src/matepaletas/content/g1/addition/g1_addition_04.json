@@ -1,0 +1,276 @@
+{
+  "id": "g1_addition_04",
+  "grade": "g1",
+  "area": "addition",
+  "order": 4,
+  "title": "Sumamos decenas",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Sumar decenas es como contar de 10 en 10.",
+    "audio": "modules/g1_addition_04_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "op": "+",
+      "groups": [
+        10,
+        20
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "op": "+",
+      "groups": [
+        20,
+        30
+      ]
+    },
+    "steps": [
+      {
+        "text": "20 + 30: son 2 barras y 3 barras.",
+        "audio": "modules/g1_addition_04_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Contamos de 10 en 10: diez, veinte, treinta, cuarenta, cincuenta.",
+        "audio": "modules/g1_addition_04_ex_2",
+        "highlight": "tens_add"
+      },
+      {
+        "text": "20 + 30 = 50.",
+        "audio": "modules/g1_addition_04_ex_3",
+        "highlight": "tens_add"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_addition_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        10,
+        "+",
+        20
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "corn"
+      },
+      "options": [
+        20,
+        30,
+        40
+      ],
+      "answer": 30,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        20,
+        "+",
+        30
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "apple"
+      },
+      "options": [
+        40,
+        50,
+        60
+      ],
+      "answer": 50,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        30,
+        "+",
+        40
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "orange"
+      },
+      "options": [
+        60,
+        70,
+        80
+      ],
+      "answer": 70,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        40,
+        "+",
+        20
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "strawberry"
+      },
+      "options": [
+        50,
+        60,
+        70
+      ],
+      "answer": 60,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        50,
+        "+",
+        30
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "mango"
+      },
+      "options": [
+        70,
+        80,
+        90
+      ],
+      "answer": 80,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        60,
+        "+",
+        10
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "banana"
+      },
+      "options": [
+        60,
+        70,
+        80
+      ],
+      "answer": 70,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        20,
+        "+",
+        60
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "watermelon"
+      },
+      "options": [
+        70,
+        80,
+        90
+      ],
+      "answer": 80,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        70,
+        "+",
+        20
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "lemon"
+      },
+      "options": [
+        80,
+        90,
+        100
+      ],
+      "answer": 90,
+      "hint": "tens_add"
+    },
+    {
+      "id": "g1_addition_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        30,
+        "+",
+        50
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "avocado"
+      },
+      "options": [
+        70,
+        80,
+        90
+      ],
+      "answer": 80,
+      "hint": "tens_add",
+      "story": "market_savings"
+    },
+    {
+      "id": "g1_addition_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        40,
+        "+",
+        40
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "carrot"
+      },
+      "options": [
+        70,
+        80,
+        90
+      ],
+      "answer": 80,
+      "hint": "tens_add",
+      "story": "market_savings"
+    }
+  ]
+}

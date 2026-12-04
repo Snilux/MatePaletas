@@ -4,17 +4,21 @@
 > **Alcance:** 3.º de preescolar, 1.º y 2.º de primaria: 48 módulos, 480 ejercicios, Android teléfono y tableta.
 > **Punto de partida:** la base técnica está hecha (app navegable, 4 módulos de muestra, 55 pruebas, Docker y Claude Code).
 
-## 1. Dónde estamos (25-nov-2026)
+## 1. Dónde estamos (02-dic-2026)
 
 | Hecho | Falta |
 |---|---|
 | App navegable completa: primer uso, inicio, temas, módulos, explicación, ejemplo, ejercicio con pista y solución, pausa, resumen, repaso, paletas, información y reinicio | Instalar el APK en un Android real y medir arranque, tamaño y audio: el manifiesto sin `INTERNET`/`AD_ID` ya se validó estáticamente, falta el dispositivo · M1 |
-| Motor de contenido: manifiesto, plantillas de los 12 tipos, validación y audio por composición con concordancia de género | Programar 9 dibujos y 8 tipos de ejercicio nuevos · M3 y M5 |
-| 4 módulos de muestra; narración (explicación y ejemplo) de los 48 escrita en `narration.json` | 44 módulos (ejercicios) y revisión docente · M2, M4, M6 |
+| **M3 y M5 completos**: los 9 layouts (`place_value`, `number_line`, `rows_columns`, `compare`, `plain`, `column`, `number_grid`, `coins`, `ordinal_row`) y los 12 tipos de ejercicio | Revisión visual en teléfono y tableta (390×844 y 1024×768) de los 6 dibujos de B2, con contenido real · M3 y M5 |
+| **Los 48 módulos están escritos** (M2, M4 y M6 completas): `test_content.py` en verde ✅ | Revisión docente humana de las tres olas (A, B1, B2) · M9 la pide antes de pruebas con niños |
 | Ilustración base en la app y en Figma (Paletín, 5 amigos, 30 objetos, 6 escenarios, paletas, dinero, bloques) | Revisión de estilo por una persona ilustradora · M7 |
 | Diseño en Figma v2: 9 dibujos de ejercicio × 3 estados, 33 pantallas de teléfono y tableta con prototipo, recursos de tienda | — |
-| Guion de grabación completo (622 clips, Word) y voz sintética con Piper (`docker compose run --rm audio`) | Escuchar y decidir voz sintética o humana · M8 |
-| Docker, Claude Code (CLAUDE.md, 4 skills, 2 agentes, hook), GitHub Actions; 61 pruebas en verde | Pruebas con niños y publicación · M9–M10 |
+| Guion de grabación completo y voz sintética con Piper (`docker compose run --rm audio`), incluidos los 16 módulos de la Ola A | Escuchar y decidir voz sintética o humana · M8 |
+| Docker, Claude Code (CLAUDE.md, 4 skills, 2 agentes, hook), GitHub Actions; 165 pruebas en verde | Pruebas con niños y publicación · M9–M10 |
+
+**Nota del 27-nov-2026:** `g1_subtraction_02` ("Restamos hasta 20") se simplificó a resta básica por quite (`take_away` + dibujo `remove`), en vez de la técnica "puente por el 10" prevista originalmente: el motor no puede mostrar ni reforzar en la pista el paso intermedio de llegar a 10 sin tocar `ten_frame`/`fill_ten` (pensados solo para suma). Si se quiere el puente por el 10 con apoyo visual, queda pendiente como extensión de motor (`/nuevo-visual`) para una ola futura; `content/narration.json` de ese módulo ya se actualizó y re-grabó con Piper.
+
+**Nota del 02-dic-2026:** `g2_division_03` ("Repartimos cantidades de dos cifras") usa el layout `place_value` con el tipo `share_equally`: el motor solo dibuja el total descompuesto en decenas y unidades, no a los amigos que reciben el reparto (esa combinación no estaba prevista en `share_between`). Es una limitación aceptada, no un pendiente.
 
 **Para empezar a programar:** sigue `docs/EMPEZAR.md` (instalación, apertura con Claude Code y primeras tareas en orden).
 
@@ -23,9 +27,8 @@
 | Rol | Quién | Qué hace |
 |---|---|---|
 | Desarrollo | 1 persona + Claude Code | Código, pruebas, compilación, guion técnico de módulos |
-| Docente asesor | 1 docente de preescolar/primaria baja | Valida cada módulo contra los PDA de la SEP |
-| Ilustración | 1 ilustrador(a) | Paletín, escenarios, objetos, amigos, paletas (Figma) |
-| Voz | 1 locutor(a) + edición | Graba los clips del guion |
+| Docente asesor | (datos de contacto reservados en Notion) | Valida cada módulo contra los PDA de la SEP |
+| Equipo de producción (ilustración, voz y lo que haga falta) | (datos de contacto reservados en Notion) | Paletín, escenarios, objetos, amigos, paletas (Figma); grabación y edición de los clips del guion |
 | Responsable del proyecto | Dueño(a) del producto | Prioriza, aprueba estilo, firma aviso de privacidad y cuenta de Google Play |
 
 ## 3. Hitos
@@ -36,11 +39,11 @@ Las duraciones son estimaciones para el equipo de arriba trabajando en paralelo.
 |---|---|---|---|---|
 | **M0. Base técnica** ✅ | — | App navegable, 4 módulos, 55 pruebas, Docker, Claude Code | Hecho | — |
 | **M1. Validación en Android** ⚠ parcial | 1 | APK de prueba instalado en gama baja y tableta | Sin permiso `INTERNET` ni `AD_ID` ✅ (verificado en manifiesto) · abre en < 4 s, < 100 MB por ABI, audio sin huecos: **sin dispositivo real para medirlos**, ver `docs/M1_RESULTADOS.md` | M0 |
-| **M2. Ola A de contenido** | 1–4 | 16 módulos con los dibujos actuales | `test_content.py` en verde y revisión docente aprobada | M0 |
-| **M3. Motor visual B1** | 2–4 | `place_value`, `number_line`, `rows_columns` + tipos `place_value_read`, `sequence` | Pruebas y revisión visual en teléfono y tableta | M1 |
-| **M4. Ola B1 de contenido** | 4–7 | 18 módulos | Igual que M2 | M3 |
-| **M5. Motor visual B2** | 5–6 | `compare`, `plain`, `column`, `number_grid`, `coins`, `ordinal_row` + tipos restantes | Igual que M3 | M3 |
-| **M6. Ola B2 de contenido** | 6–8 | 10 módulos | Igual que M2 | M5 |
+| **M2. Ola A de contenido** ✅ contenido y revisión de Claude Code · revisión docente pendiente | 1–4 | 16 módulos con los dibujos actuales | `test_content.py` en verde ✅ · revisión docente humana: **pendiente** | M0 |
+| **M3. Motor visual B1** ✅ código y pruebas · revisión visual en teléfono/tableta pendiente | 2–4 | `place_value`, `number_line`, `rows_columns` + tipos `place_value_read`, `sequence` | Pruebas y revisión visual en teléfono y tableta | M1 |
+| **M4. Ola B1 de contenido** ✅ contenido y revisión de Claude Code · revisión docente pendiente | 4–7 | 18 módulos | Igual que M2 | M3 |
+| **M5. Motor visual B2** ✅ código y pruebas · revisión visual pendiente | 5–6 | `compare`, `plain`, `column`, `number_grid`, `coins`, `ordinal_row` + tipos restantes | Igual que M3 | M3 |
+| **M6. Ola B2 de contenido** ✅ contenido y revisión de Claude Code · revisión docente pendiente | 6–8 | 10 módulos | Igual que M2 | M5 |
 | **M7. Ilustración final** ✅ base lista | 1–8 | Paletín (poses), 6 escenarios, ~28 objetos, 5 amigos, 6 paletas, icono | Estilo aprobado y archivos con los nombres de `src/assets` | Dirección de arte (Fase 2) |
 | **M8. Audio** | 5–9 | Clips del guion completo, normalizados (voz sintética lista para probar desde ya; humana opcional) | `MP_REQUIRE_AUDIO=1 pytest` en verde | Guion congelado de cada ola |
 | **M9. Pruebas con niños** | 9–10 | 6–10 niños de 5–8 años, con permiso de sus familias | Hallazgos críticos corregidos | M2–M8 |
@@ -126,11 +129,11 @@ ni datos del niño, migración si cambió la base, nota en este plan si cambió 
 
 ## 8b. Decisiones pendientes (se revisan al terminar de programar)
 
-El usuario pidió revisarlas al final. Claude Code las recuerda al cerrar M6 (ver `CLAUDE.md`):
+El usuario pidió revisarlas al final. Claude Code las recordó al cerrar M6 (ver `CLAUDE.md`):
 
-1. Responsable y medio de contacto del aviso a las familias.
-2. Equipo: docente asesor, ilustración y voz.
-3. Fecha de inicio del plan.
+1. Responsable y medio de contacto del aviso a las familias. **Pendiente.**
+2. Equipo: docente asesor, ilustración y voz. **Resuelto el 02-dic-2026** — ver sección 2.
+3. Fecha de inicio del plan. **Pendiente, por decisión del usuario (se deja para más adelante).**
 
 ## 9. Después de 1.0
 
@@ -138,6 +141,15 @@ El usuario pidió revisarlas al final. Claude Code las recuerda al cerrar M6 (ve
 - **1.2:** 4.º de primaria (20 módulos).
 - Mismo flujo: el motor ya soporta `g3` y `g4`; se agregan layouts solo si un tema lo exige.
 - Audio de 3.º y 4.º: se graba en un segundo guion **después** de definir sus 40 módulos (decisión del 25-nov-2026). Incluirá números de 4 y 5 cifras, fracciones, decimales, división con residuo, frases del teclado y la narración de los módulos. Lo grabado para 1.0 se reutiliza.
+- Mientras no estén listos, `g3`/`g4` quedan ocultos en la pantalla de grado (`g1`/`g2`/`p3` son los únicos que se muestran; `onboarding.grade_view` ahora usa `content.available_grades()` en vez de `content.grades()`, decisión del 02-dic-2026).
+
+**Estimación de esfuerzo (02-dic-2026, antes de empezar M3-M6 de 1.0):** 1.1 y 1.2 no son una extensión lineal de 1.0, porque traen tres piezas sin precedente que reutilizar:
+
+1. **Teclado numérico** (`input: keypad`): hoy toda la interacción es "toca una de 3 fichas"; el validador ya acepta `keypad` para `g3`/`g4` pero no existe el componente ni la lógica de verificar texto libre en `screens/exercise.py`.
+2. **Fracciones y decimales**: son representaciones nuevas (barras de fracción, cuadrícula decimal), no una versión más grande de `place_value`. Además `_decompose()` en `components/visual.py` hoy solo separa hasta centenas; para miles hay que extenderla.
+3. **Escenario de panadería**: ya está reservado en `SCENES` pero no existe el SVG (los otros 6 escenarios sí) — hay que diseñarlo en Figma, exportarlo y agregarlo al plugin.
+
+A esto se suman 40 módulos nuevos (20+20) × 10 ejercicios = 400 ejercicios de contenido (los de 1.0 fueron 28 módulos / ~280 ejercicios en las Olas B1+B2), y un segundo guion de audio completo que no depende de qué tan rápido vaya el código. En código (motor + contenido), el tamaño es similar o mayor al de todo 1.0 junto, porque ninguna de las tres piezas de arriba se puede derivar de lo ya construido. En semanas de equipo trabajando en paralelo (como en la sección 3), se estima del orden de **6 a 9 semanas combinadas** para 1.1+1.2 en diseño/ilustración/audio, aparte del tiempo de programación.
 
 ## 10. Módulos de la entrega 1.0
 

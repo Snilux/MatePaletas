@@ -1,0 +1,158 @@
+{
+  "id": "g2_multiplication_02",
+  "grade": "g2",
+  "area": "multiplication",
+  "order": 2,
+  "title": "Del 10 y del 3",
+  "sep_reference": "Fase 3 · Multiplicación · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Por 10 contamos de 10 en 10. Por 3 contamos de 3 en 3.",
+    "audio": "modules/g2_multiplication_02_explanation",
+    "visual": {
+      "layout": "rows_columns",
+      "object": "apple",
+      "groups": [2, 3]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "rows_columns",
+      "object": "flower",
+      "groups": [6, 3]
+    },
+    "steps": [
+      {
+        "text": "6 × 3: son 6 grupos de 3.",
+        "audio": "modules/g2_multiplication_02_ex_1",
+        "highlight": "rows"
+      },
+      {
+        "text": "3, 6, 9, 12, 15, 18.",
+        "audio": "modules/g2_multiplication_02_ex_2",
+        "highlight": "rows"
+      },
+      {
+        "text": "6 × 3 = 18.",
+        "audio": "modules/g2_multiplication_02_ex_3",
+        "highlight": "times"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_multiplication_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 2],
+      "visual": {"layout": "rows_columns", "object": "orange"},
+      "options": [4, 5, 6],
+      "answer": 6,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [10, "×", 2],
+      "visual": {"layout": "rows_columns", "object": "strawberry"},
+      "options": [12, 18, 20],
+      "answer": 20,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 3],
+      "visual": {"layout": "rows_columns", "object": "mango"},
+      "options": [3, 6, 9],
+      "answer": 9,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [10, "×", 3],
+      "visual": {"layout": "rows_columns", "object": "banana"},
+      "options": [13, 27, 30],
+      "answer": 30,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 4],
+      "visual": {"layout": "rows_columns", "object": "watermelon"},
+      "options": [7, 8, 12],
+      "answer": 12,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [10, "×", 4],
+      "visual": {"layout": "rows_columns", "object": "lemon"},
+      "options": [14, 36, 40],
+      "answer": 40,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 6],
+      "visual": {"layout": "rows_columns", "object": "avocado"},
+      "options": [9, 12, 18],
+      "answer": 18,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [10, "×", 5],
+      "visual": {"layout": "rows_columns", "object": "carrot"},
+      "options": [15, 45, 50],
+      "answer": 50,
+      "hint": "times"
+    },
+    {
+      "id": "g2_multiplication_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 7],
+      "visual": {"layout": "rows_columns", "object": "corn"},
+      "options": [10, 14, 21],
+      "answer": 21,
+      "hint": "times",
+      "story": "garden_baskets"
+    },
+    {
+      "id": "g2_multiplication_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [3, "×", 8],
+      "visual": {"layout": "rows_columns", "object": "marble"},
+      "options": [11, 16, 24],
+      "answer": 24,
+      "hint": "times",
+      "story": "garden_baskets"
+    }
+  ]
+}

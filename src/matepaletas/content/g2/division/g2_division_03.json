@@ -1,0 +1,148 @@
+{
+  "id": "g2_division_03",
+  "grade": "g2",
+  "area": "division",
+  "order": 3,
+  "title": "Repartimos cantidades de dos cifras",
+  "sep_reference": "Fase 3 · Reparto · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para repartir mucho, repartimos primero las decenas y luego las unidades.",
+    "audio": "modules/g2_division_03_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "apple",
+      "groups": [1, 2]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "groups": [2, 6]
+    },
+    "steps": [
+      {
+        "text": "Repartimos 26 entre 2.",
+        "audio": "modules/g2_division_03_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "2 decenas: una para cada uno. 6 unidades: 3 para cada uno.",
+        "audio": "modules/g2_division_03_ex_2",
+        "highlight": "share_one_by_one"
+      },
+      {
+        "text": "A cada uno le tocan 13.",
+        "audio": "modules/g2_division_03_ex_3",
+        "highlight": "share_one_by_one"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_division_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [28, 2],
+      "visual": {"layout": "place_value", "object": "orange"},
+      "options": [14, 28, 41],
+      "answer": 14
+    },
+    {
+      "id": "g2_division_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [26, 2],
+      "visual": {"layout": "place_value", "object": "strawberry"},
+      "options": [13, 26, 31],
+      "answer": 13
+    },
+    {
+      "id": "g2_division_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [36, 3],
+      "visual": {"layout": "place_value", "object": "mango"},
+      "options": [12, 21, 36],
+      "answer": 12
+    },
+    {
+      "id": "g2_division_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [39, 3],
+      "visual": {"layout": "place_value", "object": "banana"},
+      "options": [13, 31, 39],
+      "answer": 13
+    },
+    {
+      "id": "g2_division_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [56, 4],
+      "visual": {"layout": "place_value", "object": "watermelon"},
+      "options": [14, 41, 56],
+      "answer": 14
+    },
+    {
+      "id": "g2_division_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [64, 4],
+      "visual": {"layout": "place_value", "object": "lemon"},
+      "options": [16, 61, 64],
+      "answer": 16
+    },
+    {
+      "id": "g2_division_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [75, 5],
+      "visual": {"layout": "place_value", "object": "avocado"},
+      "options": [15, 51, 75],
+      "answer": 15
+    },
+    {
+      "id": "g2_division_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [72, 4],
+      "visual": {"layout": "place_value", "object": "carrot"},
+      "options": [18, 72, 81],
+      "answer": 18
+    },
+    {
+      "id": "g2_division_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [85, 5],
+      "visual": {"layout": "place_value", "object": "corn"},
+      "options": [17, 71, 85],
+      "answer": 17,
+      "story": "picnic_share"
+    },
+    {
+      "id": "g2_division_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [95, 5],
+      "visual": {"layout": "place_value", "object": "marble"},
+      "options": [19, 91, 95],
+      "answer": 19,
+      "story": "picnic_share"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": "p3_addition_04",
+  "grade": "p3",
+  "area": "addition",
+  "order": 4,
+  "title": "Problemas de juntar",
+  "sep_reference": "Fase 2 · Juntar y agregar · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Escuchamos la historia, imaginamos las cosas y las juntamos.",
+    "audio": "modules/p3_addition_04_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "apple",
+      "groups": [
+        2,
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "cookie",
+      "groups": [
+        4,
+        2
+      ]
+    },
+    "steps": [
+      {
+        "text": "Ana tiene 4 galletas y le regalan 2.",
+        "audio": "modules/p3_addition_04_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Juntamos: 4 y 2 más.",
+        "audio": "modules/p3_addition_04_ex_2",
+        "highlight": "count_all"
+      },
+      {
+        "text": "¡Ahora tiene 6 galletas!",
+        "audio": "modules/p3_addition_04_ex_3",
+        "highlight": "count_all"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_addition_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "strawberry"
+      },
+      "options": [
+        2,
+        4,
+        5
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_addition_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "avocado"
+      },
+      "options": [
+        3,
+        6,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "p3_addition_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "carrot"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 6
+    },
+    {
+      "id": "p3_addition_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "tomato"
+      },
+      "options": [
+        5,
+        6,
+        7
+      ],
+      "answer": 7
+    },
+    {
+      "id": "p3_addition_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "flower"
+      },
+      "options": [
+        3,
+        7,
+        8
+      ],
+      "answer": 8
+    },
+    {
+      "id": "p3_addition_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "balloon"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 8
+    },
+    {
+      "id": "p3_addition_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "fish"
+      },
+      "options": [
+        5,
+        8,
+        9
+      ],
+      "answer": 9
+    },
+    {
+      "id": "p3_addition_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "butterfly"
+      },
+      "options": [
+        6,
+        8,
+        9
+      ],
+      "answer": 9
+    },
+    {
+      "id": "p3_addition_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "leaf"
+      },
+      "options": [
+        4,
+        9,
+        10
+      ],
+      "answer": 10,
+      "story": "market_buy_more"
+    },
+    {
+      "id": "p3_addition_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        7,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "egg"
+      },
+      "options": [
+        7,
+        9,
+        10
+      ],
+      "answer": 10,
+      "story": "market_join"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "g2_subtraction_02",
+  "grade": "g2",
+  "area": "subtraction",
+  "order": 2,
+  "title": "Restas de dos cifras",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Restamos unidades con unidades y decenas con decenas.",
+    "audio": "modules/g2_subtraction_02_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "op": "-",
+      "groups": [
+        27,
+        14
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "op": "-",
+      "groups": [
+        58,
+        23
+      ]
+    },
+    "steps": [
+      {
+        "text": "58 − 23.",
+        "audio": "modules/g2_subtraction_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "8 − 3 = 5 y 50 − 20 = 30.",
+        "audio": "modules/g2_subtraction_02_ex_2",
+        "highlight": "sub_place_value"
+      },
+      {
+        "text": "30 y 5 son 35.",
+        "audio": "modules/g2_subtraction_02_ex_3",
+        "highlight": "sub_place_value"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_subtraction_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        25,
+        "-",
+        12
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "strawberry"
+      },
+      "options": [
+        13,
+        14,
+        31
+      ],
+      "answer": 13,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        38,
+        "-",
+        14
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "mango"
+      },
+      "options": [
+        23,
+        24,
+        42
+      ],
+      "answer": 24,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        58,
+        "-",
+        23
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "banana"
+      },
+      "options": [
+        35,
+        36,
+        53
+      ],
+      "answer": 35,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        47,
+        "-",
+        21
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "watermelon"
+      },
+      "options": [
+        25,
+        26,
+        62
+      ],
+      "answer": 26,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        69,
+        "-",
+        34
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "lemon"
+      },
+      "options": [
+        34,
+        35,
+        53
+      ],
+      "answer": 35,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        76,
+        "-",
+        42
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "avocado"
+      },
+      "options": [
+        34,
+        35,
+        43
+      ],
+      "answer": 34,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        85,
+        "-",
+        53
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "carrot"
+      },
+      "options": [
+        23,
+        31,
+        32
+      ],
+      "answer": 32,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        94,
+        "-",
+        61
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "tomato"
+      },
+      "options": [
+        32,
+        33,
+        34
+      ],
+      "answer": 33,
+      "hint": "sub_place_value"
+    },
+    {
+      "id": "g2_subtraction_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        88,
+        "-",
+        35
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "popsicle"
+      },
+      "options": [
+        35,
+        52,
+        53
+      ],
+      "answer": 53,
+      "hint": "sub_place_value",
+      "story": "ice_cream_eat"
+    },
+    {
+      "id": "g2_subtraction_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        97,
+        "-",
+        46
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "popsicle"
+      },
+      "options": [
+        15,
+        51,
+        52
+      ],
+      "answer": 51,
+      "hint": "sub_place_value",
+      "story": "ice_cream_sell"
+    }
+  ]
+}

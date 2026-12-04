@@ -1,0 +1,158 @@
+{
+  "id": "p3_numbers_03",
+  "grade": "p3",
+  "area": "numbers",
+  "order": 3,
+  "title": "¿Quién va primero?",
+  "sep_reference": "Fase 2 · Estudio de los números · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "En una fila, el primero es el que está más cerca. Luego van el segundo y el tercero.",
+    "audio": "modules/p3_numbers_03_explanation",
+    "visual": {
+      "layout": "ordinal_row",
+      "object": "popsicle",
+      "row": ["turtle", "rabbit", "opossum", "hummingbird", "axolotl"]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "ordinal_row",
+      "object": "popsicle",
+      "row": ["turtle", "rabbit", "opossum", "hummingbird", "axolotl"]
+    },
+    "steps": [
+      {
+        "text": "Los amigos hacen fila en la paletería.",
+        "audio": "modules/p3_numbers_03_ex_1",
+        "highlight": "ordinal"
+      },
+      {
+        "text": "El ajolote está junto a la ventanilla: va primero.",
+        "audio": "modules/p3_numbers_03_ex_2",
+        "highlight": "ordinal"
+      },
+      {
+        "text": "Atrás va el colibrí: es el segundo.",
+        "audio": "modules/p3_numbers_03_ex_3",
+        "highlight": "ordinal"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_numbers_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [1],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["turtle", "rabbit", "opossum", "hummingbird", "axolotl"]},
+      "options": [1, 2, 5],
+      "answer": 1
+    },
+    {
+      "id": "p3_numbers_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [5],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["turtle", "rabbit", "opossum", "hummingbird", "axolotl"]},
+      "options": [1, 4, 5],
+      "answer": 5
+    },
+    {
+      "id": "p3_numbers_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [3],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["axolotl", "opossum", "turtle", "rabbit", "hummingbird"]},
+      "options": [3, 4, 5],
+      "answer": 5
+    },
+    {
+      "id": "p3_numbers_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [1],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["axolotl", "opossum", "turtle", "rabbit", "hummingbird"]},
+      "options": [1, 2, 4],
+      "answer": 2
+    },
+    {
+      "id": "p3_numbers_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [2],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["hummingbird", "turtle", "axolotl", "opossum", "rabbit"]},
+      "options": [1, 3, 4],
+      "answer": 3
+    },
+    {
+      "id": "p3_numbers_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [4],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["hummingbird", "turtle", "axolotl", "opossum", "rabbit"]},
+      "options": [1, 2, 5],
+      "answer": 5
+    },
+    {
+      "id": "p3_numbers_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [5],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["rabbit", "axolotl", "hummingbird", "turtle", "opossum"]},
+      "options": [1, 3, 4],
+      "answer": 4
+    },
+    {
+      "id": "p3_numbers_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [2],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["rabbit", "axolotl", "hummingbird", "turtle", "opossum"]},
+      "options": [2, 3, 5],
+      "answer": 5
+    },
+    {
+      "id": "p3_numbers_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [1],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["opossum", "hummingbird", "rabbit", "axolotl", "turtle"]},
+      "options": [1, 3, 5],
+      "answer": 5,
+      "story": "park_line"
+    },
+    {
+      "id": "p3_numbers_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "ordinal_position",
+      "quantities": [3],
+      "visual": {"layout": "ordinal_row", "object": "popsicle",
+                "row": ["opossum", "hummingbird", "rabbit", "axolotl", "turtle"]},
+      "options": [1, 2, 4],
+      "answer": 4,
+      "story": "park_line"
+    }
+  ]
+}
