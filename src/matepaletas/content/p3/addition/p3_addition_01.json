@@ -1,0 +1,264 @@
+{
+  "id": "p3_addition_01",
+  "grade": "p3",
+  "area": "addition",
+  "order": 1,
+  "title": "Juntamos y agregamos hasta 5",
+  "sep_reference": "Fase 2 · Juntar y agregar · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Sumar es juntar. Juntamos todo y contamos cuántas hay.",
+    "audio": "modules/p3_addition_01_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "apple",
+      "groups": [
+        2,
+        1
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "apple",
+      "groups": [
+        2,
+        1
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 2 manzanas. Llega una más.",
+        "audio": "modules/p3_addition_01_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Las juntamos: una, dos, tres.",
+        "audio": "modules/p3_addition_01_ex_2",
+        "highlight": "count_all"
+      },
+      {
+        "text": "¡Son 3 manzanas!",
+        "audio": "modules/p3_addition_01_ex_3",
+        "highlight": "count_all"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_addition_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "banana"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "p3_addition_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "apple"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "cookie"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "strawberry"
+      },
+      "options": [
+        1,
+        3,
+        4
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_addition_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "avocado"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_addition_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "carrot"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "p3_addition_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "watermelon"
+      },
+      "options": [
+        2,
+        3,
+        5
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_addition_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "mango"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5
+    },
+    {
+      "id": "p3_addition_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "tomato"
+      },
+      "options": [
+        1,
+        4,
+        5
+      ],
+      "answer": 5,
+      "story": "market_join"
+    },
+    {
+      "id": "p3_addition_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5,
+      "story": "market_buy_more"
+    }
+  ]
+}

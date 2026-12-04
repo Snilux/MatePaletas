@@ -240,11 +240,11 @@
    ]
   },
   "g1_subtraction_02": {
-   "explanation": "Para restar, podemos quitar primero hasta llegar a 10 y luego lo demás.",
+   "explanation": "Para restar números más grandes, quitamos de uno en uno y contamos los que quedan.",
    "steps": [
-    "15 − 7.",
-    "Quitamos 5 y llegamos a 10.",
-    "Quitamos 2 más: quedan 8."
+    "Hay 15 limones.",
+    "Quitamos 7, uno por uno.",
+    "Quedan 8 limones."
    ]
   },
   "g1_subtraction_03": {

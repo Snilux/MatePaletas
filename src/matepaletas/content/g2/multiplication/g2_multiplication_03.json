@@ -1,0 +1,264 @@
+{
+  "id": "g2_multiplication_03",
+  "grade": "g2",
+  "area": "multiplication",
+  "order": 3,
+  "title": "Dobles y cálculo mental",
+  "sep_reference": "Fase 3 · Multiplicación · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "El doble de un número es sumarlo dos veces.",
+    "audio": "modules/g2_multiplication_03_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "corn",
+      "groups": [
+        3,
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "flower",
+      "groups": [
+        7,
+        7
+      ]
+    },
+    "steps": [
+      {
+        "text": "¿Cuál es el doble de 7?",
+        "audio": "modules/g2_multiplication_03_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "7 + 7.",
+        "audio": "modules/g2_multiplication_03_ex_2",
+        "highlight": "count_all"
+      },
+      {
+        "text": "El doble de 7 es 14.",
+        "audio": "modules/g2_multiplication_03_ex_3",
+        "highlight": "count_all"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_multiplication_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "marble"
+      },
+      "options": [
+        0,
+        1,
+        2
+      ],
+      "answer": 2
+    },
+    {
+      "id": "g2_multiplication_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "ball"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g2_multiplication_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "pencil"
+      },
+      "options": [
+        3,
+        5,
+        6
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g2_multiplication_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "crayon"
+      },
+      "options": [
+        4,
+        7,
+        8
+      ],
+      "answer": 8
+    },
+    {
+      "id": "g2_multiplication_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "book"
+      },
+      "options": [
+        5,
+        9,
+        10
+      ],
+      "answer": 10
+    },
+    {
+      "id": "g2_multiplication_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "star"
+      },
+      "options": [
+        6,
+        11,
+        12
+      ],
+      "answer": 12
+    },
+    {
+      "id": "g2_multiplication_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        7,
+        "+",
+        7
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "fish"
+      },
+      "options": [
+        7,
+        13,
+        14
+      ],
+      "answer": 14
+    },
+    {
+      "id": "g2_multiplication_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        8,
+        "+",
+        8
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "butterfly"
+      },
+      "options": [
+        8,
+        15,
+        16
+      ],
+      "answer": 16
+    },
+    {
+      "id": "g2_multiplication_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        9,
+        "+",
+        9
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "popsicle"
+      },
+      "options": [
+        9,
+        17,
+        18
+      ],
+      "answer": 18,
+      "story": "garden_double"
+    },
+    {
+      "id": "g2_multiplication_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        6,
+        "+",
+        6
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "balloon"
+      },
+      "options": [
+        6,
+        11,
+        12
+      ],
+      "answer": 12,
+      "story": "garden_double"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "g1_numbers_03",
+  "grade": "g1",
+  "area": "numbers",
+  "order": 3,
+  "title": "Números hasta 100",
+  "sep_reference": "Fase 3 · Estudio de los números · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "En la tabla del 100, cada fila sigue de uno en uno y cada columna salta de 10 en 10.",
+    "audio": "modules/g1_numbers_03_explanation",
+    "visual": {
+      "layout": "number_grid",
+      "object": "orange",
+      "groups": [24]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_grid",
+      "object": "marble",
+      "groups": [42]
+    },
+    "steps": [
+      {
+        "text": "Mira la fila: 41, 42, 43.",
+        "audio": "modules/g1_numbers_03_ex_1",
+        "highlight": "grid"
+      },
+      {
+        "text": "Abajo del 43 está el 53: diez más.",
+        "audio": "modules/g1_numbers_03_ex_2",
+        "highlight": "grid"
+      },
+      {
+        "text": "Así encontramos cualquier número.",
+        "audio": "modules/g1_numbers_03_ex_3",
+        "highlight": "grid"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_numbers_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [22],
+      "visual": {"layout": "number_grid", "object": "orange"},
+      "options": [22, 23, 32],
+      "answer": 23
+    },
+    {
+      "id": "g1_numbers_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [35],
+      "visual": {"layout": "number_grid", "object": "strawberry"},
+      "options": [35, 36, 45],
+      "answer": 36
+    },
+    {
+      "id": "g1_numbers_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [47],
+      "visual": {"layout": "number_grid", "object": "mango"},
+      "options": [47, 48, 57],
+      "answer": 48
+    },
+    {
+      "id": "g1_numbers_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [58],
+      "visual": {"layout": "number_grid", "object": "banana"},
+      "options": [58, 59, 68],
+      "answer": 59
+    },
+    {
+      "id": "g1_numbers_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [63],
+      "visual": {"layout": "number_grid", "object": "watermelon"},
+      "options": [63, 64, 73],
+      "answer": 64
+    },
+    {
+      "id": "g1_numbers_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [74],
+      "visual": {"layout": "number_grid", "object": "lemon"},
+      "options": [74, 75, 84],
+      "answer": 75
+    },
+    {
+      "id": "g1_numbers_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [81],
+      "visual": {"layout": "number_grid", "object": "avocado"},
+      "options": [81, 82, 91],
+      "answer": 82
+    },
+    {
+      "id": "g1_numbers_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [84],
+      "visual": {"layout": "number_grid", "object": "carrot"},
+      "options": [84, 85, 94],
+      "answer": 85
+    },
+    {
+      "id": "g1_numbers_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [43],
+      "visual": {"layout": "number_grid", "object": "star"},
+      "options": [43, 44, 54],
+      "answer": 44,
+      "story": "grid_hidden"
+    },
+    {
+      "id": "g1_numbers_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "hint": "grid",
+      "quantities": [67],
+      "visual": {"layout": "number_grid", "object": "fish"},
+      "options": [67, 68, 77],
+      "answer": 68,
+      "story": "grid_hidden"
+    }
+  ]
+}

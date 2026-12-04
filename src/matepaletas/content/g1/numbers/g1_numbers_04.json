@@ -1,0 +1,256 @@
+{
+  "id": "g1_numbers_04",
+  "grade": "g1",
+  "area": "numbers",
+  "order": 4,
+  "title": "Antes, después y en medio",
+  "sep_reference": "Fase 3 · Estudio de los números · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Después va uno más. Antes va uno menos. En medio está el que queda entre los dos.",
+    "audio": "modules/g1_numbers_04_explanation",
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        9,
+        11
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        24,
+        26
+      ]
+    },
+    "steps": [
+      {
+        "text": "Pensamos en el 25.",
+        "audio": "modules/g1_numbers_04_ex_1",
+        "highlight": "between"
+      },
+      {
+        "text": "Antes va el 24 y después va el 26.",
+        "audio": "modules/g1_numbers_04_ex_2",
+        "highlight": "between"
+      },
+      {
+        "text": "Entre el 24 y el 26 está el 25.",
+        "audio": "modules/g1_numbers_04_ex_3",
+        "highlight": "between"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_numbers_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        6
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "apple"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7,
+      "hint": "after"
+    },
+    {
+      "id": "g1_numbers_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        12
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "orange"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 11,
+      "hint": "before"
+    },
+    {
+      "id": "g1_numbers_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        14,
+        16
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "strawberry"
+      },
+      "options": [
+        14,
+        15,
+        16
+      ],
+      "answer": 15,
+      "hint": "between"
+    },
+    {
+      "id": "g1_numbers_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        19
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "mango"
+      },
+      "options": [
+        18,
+        19,
+        20
+      ],
+      "answer": 20,
+      "hint": "after"
+    },
+    {
+      "id": "g1_numbers_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        30
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "banana"
+      },
+      "options": [
+        28,
+        29,
+        30
+      ],
+      "answer": 29,
+      "hint": "before"
+    },
+    {
+      "id": "g1_numbers_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        37,
+        39
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "watermelon"
+      },
+      "options": [
+        37,
+        38,
+        39
+      ],
+      "answer": 38,
+      "hint": "between"
+    },
+    {
+      "id": "g1_numbers_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        45
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "lemon"
+      },
+      "options": [
+        45,
+        46,
+        47
+      ],
+      "answer": 46,
+      "hint": "after"
+    },
+    {
+      "id": "g1_numbers_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        52
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "avocado"
+      },
+      "options": [
+        50,
+        51,
+        52
+      ],
+      "answer": 51,
+      "hint": "before"
+    },
+    {
+      "id": "g1_numbers_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        58
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "carrot"
+      },
+      "options": [
+        58,
+        59,
+        60
+      ],
+      "answer": 59,
+      "hint": "after",
+      "story": "park_house"
+    },
+    {
+      "id": "g1_numbers_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        64
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "tomato"
+      },
+      "options": [
+        64,
+        65,
+        66
+      ],
+      "answer": 65,
+      "hint": "after",
+      "story": "park_house"
+    }
+  ]
+}

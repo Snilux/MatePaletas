@@ -1,0 +1,254 @@
+{
+  "id": "g1_subtraction_02",
+  "grade": "g1",
+  "area": "subtraction",
+  "order": 2,
+  "title": "Restamos hasta 20",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para restar números más grandes, quitamos de uno en uno y contamos los que quedan.",
+    "audio": "modules/g1_subtraction_02_explanation",
+    "visual": {
+      "layout": "remove",
+      "object": "apple",
+      "groups": [
+        12,
+        4
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "remove",
+      "object": "lemon",
+      "groups": [
+        15,
+        7
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 15 limones.",
+        "audio": "modules/g1_subtraction_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Quitamos 7, uno por uno.",
+        "audio": "modules/g1_subtraction_02_ex_2",
+        "highlight": "remove"
+      },
+      {
+        "text": "Quedan 8 limones.",
+        "audio": "modules/g1_subtraction_02_ex_3",
+        "highlight": "remove"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_subtraction_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        11,
+        2
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "apple"
+      },
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9
+    },
+    {
+      "id": "g1_subtraction_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        12,
+        5
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "orange"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7
+    },
+    {
+      "id": "g1_subtraction_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        13,
+        4
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "strawberry"
+      },
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9
+    },
+    {
+      "id": "g1_subtraction_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        14,
+        6
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "mango"
+      },
+      "options": [
+        7,
+        8,
+        9
+      ],
+      "answer": 8
+    },
+    {
+      "id": "g1_subtraction_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        15,
+        9
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "banana"
+      },
+      "options": [
+        5,
+        6,
+        7
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g1_subtraction_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        16,
+        9
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "watermelon"
+      },
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7
+    },
+    {
+      "id": "g1_subtraction_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        17,
+        5
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "lemon"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12
+    },
+    {
+      "id": "g1_subtraction_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        18,
+        9
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "avocado"
+      },
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9
+    },
+    {
+      "id": "g1_subtraction_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        19,
+        7
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "popsicle"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "story": "ice_cream_eat"
+    },
+    {
+      "id": "g1_subtraction_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "take_away",
+      "quantities": [
+        20,
+        9
+      ],
+      "visual": {
+        "layout": "remove",
+        "object": "popsicle"
+      },
+      "options": [
+        10,
+        11,
+        12
+      ],
+      "answer": 11,
+      "story": "ice_cream_sell"
+    }
+  ]
+}

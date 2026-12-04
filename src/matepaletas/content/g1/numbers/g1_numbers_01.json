@@ -1,0 +1,264 @@
+{
+  "id": "g1_numbers_01",
+  "grade": "g1",
+  "area": "numbers",
+  "order": 1,
+  "title": "Contamos hasta 20",
+  "sep_reference": "Fase 3 · Estudio de los números · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para contar muchas cosas, llenamos un marco de 10 y seguimos contando.",
+    "audio": "modules/g1_numbers_01_explanation",
+    "visual": {
+      "layout": "ten_frame",
+      "object": "cookie",
+      "groups": [
+        10,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "ten_frame",
+      "object": "corn",
+      "groups": [
+        10,
+        4
+      ]
+    },
+    "steps": [
+      {
+        "text": "Llenamos el marco: diez.",
+        "audio": "modules/g1_numbers_01_ex_1",
+        "highlight": "fill_ten"
+      },
+      {
+        "text": "Seguimos: once, doce, trece, catorce.",
+        "audio": "modules/g1_numbers_01_ex_2",
+        "highlight": "count_on"
+      },
+      {
+        "text": "¡Son 14 elotes!",
+        "audio": "modules/g1_numbers_01_ex_3",
+        "highlight": "count_on"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_numbers_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        1
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "mango"
+      },
+      "options": [
+        10,
+        11,
+        12
+      ],
+      "answer": 11,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        3
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "banana"
+      },
+      "options": [
+        12,
+        13,
+        14
+      ],
+      "answer": 13,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        5
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "watermelon"
+      },
+      "options": [
+        14,
+        15,
+        16
+      ],
+      "answer": 15,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        6
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "carrot"
+      },
+      "options": [
+        15,
+        16,
+        17
+      ],
+      "answer": 16,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        8
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "tomato"
+      },
+      "options": [
+        17,
+        18,
+        19
+      ],
+      "answer": 18,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        4
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "balloon"
+      },
+      "options": [
+        13,
+        14,
+        15
+      ],
+      "answer": 14,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        9
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "marble"
+      },
+      "options": [
+        18,
+        19,
+        20
+      ],
+      "answer": 19,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        7
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "flower"
+      },
+      "options": [
+        16,
+        17,
+        18
+      ],
+      "answer": 17,
+      "hint": "count_on"
+    },
+    {
+      "id": "g1_numbers_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        10
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "lemon"
+      },
+      "options": [
+        18,
+        19,
+        20
+      ],
+      "answer": 20,
+      "hint": "count_on",
+      "story": "market_count"
+    },
+    {
+      "id": "g1_numbers_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        10,
+        2
+      ],
+      "visual": {
+        "layout": "ten_frame",
+        "object": "avocado"
+      },
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "hint": "count_on",
+      "story": "market_count"
+    }
+  ]
+}

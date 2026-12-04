@@ -1,0 +1,265 @@
+{
+  "id": "g1_multiplication_02",
+  "grade": "g1",
+  "area": "multiplication",
+  "order": 2,
+  "title": "Sumamos lo mismo varias veces",
+  "sep_reference": "Fase 3 · Multiplicación · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Cuando los grupos son iguales, sumamos el mismo número varias veces.",
+    "audio": "modules/g1_multiplication_02_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "cookie",
+      "groups": [
+        3,
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "tamal",
+      "groups": [
+        2,
+        2,
+        2
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 3 platos con 2 tamales.",
+        "audio": "modules/g1_multiplication_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "2 + 2 + 2.",
+        "audio": "modules/g1_multiplication_02_ex_2",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Son 6 tamales.",
+        "audio": "modules/g1_multiplication_02_ex_3",
+        "highlight": "count_all"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_multiplication_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        1,
+        "+",
+        1
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "apple"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "g1_multiplication_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "cookie"
+      },
+      "options": [
+        2,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g1_multiplication_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        3,
+        6,
+        7
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g1_multiplication_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "mango"
+      },
+      "options": [
+        4,
+        8,
+        9
+      ],
+      "answer": 8
+    },
+    {
+      "id": "g1_multiplication_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "banana"
+      },
+      "options": [
+        5,
+        9,
+        10
+      ],
+      "answer": 10
+    },
+    {
+      "id": "g1_multiplication_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        4,
+        "+",
+        4
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "watermelon"
+      },
+      "options": [
+        4,
+        8,
+        9
+      ],
+      "answer": 8
+    },
+    {
+      "id": "g1_multiplication_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "lemon"
+      },
+      "options": [
+        5,
+        9,
+        10
+      ],
+      "answer": 10
+    },
+    {
+      "id": "g1_multiplication_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        3,
+        "+",
+        3
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "avocado"
+      },
+      "options": [
+        3,
+        6,
+        7
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g1_multiplication_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        2,
+        "+",
+        2
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "tortilla"
+      },
+      "options": [
+        2,
+        4,
+        5
+      ],
+      "answer": 4,
+      "story": "market_buy_more"
+    },
+    {
+      "id": "g1_multiplication_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        5,
+        "+",
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "tamal"
+      },
+      "options": [
+        5,
+        9,
+        10
+      ],
+      "answer": 10,
+      "story": "market_join"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "g2_division_02",
+  "grade": "g2",
+  "area": "division",
+  "order": 2,
+  "title": "Repartimos entre 3, 4 y 5",
+  "sep_reference": "Fase 3 · Reparto · 2.º",
+  "tags": [
+    "sharing"
+  ],
+  "version": 1,
+  "explanation": {
+    "text": "Repartimos por turnos hasta que se acaben, y todos reciben lo mismo.",
+    "audio": "modules/g2_division_02_explanation",
+    "visual": {
+      "layout": "share_between",
+      "object": "apple",
+      "groups": [
+        6,
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "share_between",
+      "object": "cookie",
+      "groups": [
+        12,
+        4
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 12 galletas para 4 amigos.",
+        "audio": "modules/g2_division_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Damos una a cada uno, por turnos.",
+        "audio": "modules/g2_division_02_ex_2",
+        "highlight": "share_one_by_one"
+      },
+      {
+        "text": "A cada uno le tocan 3.",
+        "audio": "modules/g2_division_02_ex_3",
+        "highlight": "share_one_by_one"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_division_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        6,
+        3
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "apple"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "g2_division_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        8,
+        4
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "orange"
+      },
+      "options": [
+        1,
+        2,
+        3
+      ],
+      "answer": 2
+    },
+    {
+      "id": "g2_division_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        9,
+        3
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "mango"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "g2_division_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        12,
+        4
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "banana"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "g2_division_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        15,
+        5
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "watermelon"
+      },
+      "options": [
+        2,
+        3,
+        4
+      ],
+      "answer": 3
+    },
+    {
+      "id": "g2_division_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        12,
+        3
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "lemon"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g2_division_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        16,
+        4
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "avocado"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g2_division_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        20,
+        5
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "carrot"
+      },
+      "options": [
+        3,
+        4,
+        5
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g2_division_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        20,
+        4
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "tortilla"
+      },
+      "options": [
+        4,
+        5,
+        20
+      ],
+      "answer": 5,
+      "story": "picnic_share"
+    },
+    {
+      "id": "g2_division_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "share_equally",
+      "quantities": [
+        15,
+        3
+      ],
+      "visual": {
+        "layout": "share_between",
+        "object": "tamal"
+      },
+      "options": [
+        4,
+        5,
+        15
+      ],
+      "answer": 5,
+      "story": "picnic_share"
+    }
+  ]
+}

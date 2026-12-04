@@ -1,0 +1,252 @@
+{
+  "id": "g1_addition_03",
+  "grade": "g1",
+  "area": "addition",
+  "order": 3,
+  "title": "El número que falta",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para encontrar el número que falta, contamos desde el primero hasta el total.",
+    "audio": "modules/g1_addition_03_explanation",
+    "visual": {
+      "layout": "groups",
+      "object": "apple",
+      "groups": [
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "groups",
+      "object": "star",
+      "groups": [
+        8
+      ]
+    },
+    "steps": [
+      {
+        "text": "8 + ? = 12.",
+        "audio": "modules/g1_addition_03_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Desde el 8 contamos: nueve, diez, once, doce.",
+        "audio": "modules/g1_addition_03_ex_2",
+        "highlight": "count_on"
+      },
+      {
+        "text": "Contamos 4: falta el 4.",
+        "audio": "modules/g1_addition_03_ex_3",
+        "highlight": "count_on"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_addition_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        3,
+        5
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "orange"
+      },
+      "options": [
+        1,
+        2,
+        5
+      ],
+      "answer": 2
+    },
+    {
+      "id": "g1_addition_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        4,
+        7
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "strawberry"
+      },
+      "options": [
+        2,
+        3,
+        7
+      ],
+      "answer": 3
+    },
+    {
+      "id": "g1_addition_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        8,
+        12
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "mango"
+      },
+      "options": [
+        3,
+        4,
+        12
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g1_addition_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        6,
+        10
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "banana"
+      },
+      "options": [
+        3,
+        4,
+        10
+      ],
+      "answer": 4
+    },
+    {
+      "id": "g1_addition_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        9,
+        15
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "watermelon"
+      },
+      "options": [
+        5,
+        6,
+        15
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g1_addition_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        7,
+        14
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "lemon"
+      },
+      "options": [
+        6,
+        7,
+        14
+      ],
+      "answer": 7
+    },
+    {
+      "id": "g1_addition_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        10,
+        16
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "avocado"
+      },
+      "options": [
+        5,
+        6,
+        16
+      ],
+      "answer": 6
+    },
+    {
+      "id": "g1_addition_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        12,
+        19
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "carrot"
+      },
+      "options": [
+        6,
+        7,
+        19
+      ],
+      "answer": 7
+    },
+    {
+      "id": "g1_addition_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        11,
+        17
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "tomato"
+      },
+      "options": [
+        5,
+        6,
+        17
+      ],
+      "answer": 6,
+      "story": "market_missing"
+    },
+    {
+      "id": "g1_addition_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        13,
+        20
+      ],
+      "visual": {
+        "layout": "groups",
+        "object": "flower"
+      },
+      "options": [
+        6,
+        7,
+        20
+      ],
+      "answer": 7,
+      "story": "market_missing"
+    }
+  ]
+}

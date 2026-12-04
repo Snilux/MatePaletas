@@ -1,0 +1,146 @@
+{
+  "id": "g1_subtraction_03",
+  "grade": "g1",
+  "area": "subtraction",
+  "order": 3,
+  "title": "¿Cuántos más hay?",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para saber cuántos más hay, unimos uno con uno y contamos los que sobran.",
+    "audio": "modules/g1_subtraction_03_explanation",
+    "visual": {
+      "layout": "compare",
+      "object": "balloon",
+      "groups": [2, 4]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "compare",
+      "object": "balloon",
+      "groups": [5, 7]
+    },
+    "steps": [
+      {
+        "text": "Arriba hay 5 globos; abajo hay 7.",
+        "audio": "modules/g1_subtraction_03_ex_1",
+        "highlight": "pairs"
+      },
+      {
+        "text": "Unimos uno con uno.",
+        "audio": "modules/g1_subtraction_03_ex_2",
+        "highlight": "pairs"
+      },
+      {
+        "text": "Abajo sobran 2: hay 2 más.",
+        "audio": "modules/g1_subtraction_03_ex_3",
+        "highlight": "pairs"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_subtraction_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [3, 5],
+      "visual": {"layout": "compare", "object": "star"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "g1_subtraction_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [4, 7],
+      "visual": {"layout": "compare", "object": "ball"},
+      "options": [2, 3, 4],
+      "answer": 3
+    },
+    {
+      "id": "g1_subtraction_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [5, 7],
+      "visual": {"layout": "compare", "object": "balloon"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "g1_subtraction_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [6, 9],
+      "visual": {"layout": "compare", "object": "marble"},
+      "options": [2, 3, 4],
+      "answer": 3
+    },
+    {
+      "id": "g1_subtraction_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [4, 8],
+      "visual": {"layout": "compare", "object": "crayon"},
+      "options": [3, 4, 5],
+      "answer": 4
+    },
+    {
+      "id": "g1_subtraction_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [5, 9],
+      "visual": {"layout": "compare", "object": "pencil"},
+      "options": [3, 4, 5],
+      "answer": 4
+    },
+    {
+      "id": "g1_subtraction_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [6, 8],
+      "visual": {"layout": "compare", "object": "book"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "g1_subtraction_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [3, 9],
+      "visual": {"layout": "compare", "object": "fish"},
+      "options": [5, 6, 7],
+      "answer": 6
+    },
+    {
+      "id": "g1_subtraction_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [7, 9],
+      "visual": {"layout": "compare", "object": "popsicle"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "g1_subtraction_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "difference",
+      "quantities": [5, 8],
+      "visual": {"layout": "compare", "object": "popsicle"},
+      "options": [2, 3, 4],
+      "answer": 3
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "g2_addition_02",
+  "grade": "g2",
+  "area": "addition",
+  "order": 2,
+  "title": "Sumas de dos cifras",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Sumamos decenas con decenas y unidades con unidades.",
+    "audio": "modules/g2_addition_02_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "op": "+",
+      "groups": [
+        12,
+        13
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "op": "+",
+      "groups": [
+        34,
+        25
+      ]
+    },
+    "steps": [
+      {
+        "text": "34 + 25.",
+        "audio": "modules/g2_addition_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "30 y 20 son 50. 4 y 5 son 9.",
+        "audio": "modules/g2_addition_02_ex_2",
+        "highlight": "tens_then_ones"
+      },
+      {
+        "text": "50 y 9 son 59.",
+        "audio": "modules/g2_addition_02_ex_3",
+        "highlight": "tens_then_ones"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_addition_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        11,
+        "+",
+        12
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "apple"
+      },
+      "options": [
+        23,
+        24,
+        32
+      ],
+      "answer": 23,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        23,
+        "+",
+        15
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "orange"
+      },
+      "options": [
+        37,
+        38,
+        83
+      ],
+      "answer": 38,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        34,
+        "+",
+        25
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "strawberry"
+      },
+      "options": [
+        59,
+        60,
+        95
+      ],
+      "answer": 59,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        42,
+        "+",
+        16
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "mango"
+      },
+      "options": [
+        57,
+        58,
+        85
+      ],
+      "answer": 58,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        51,
+        "+",
+        27
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "banana"
+      },
+      "options": [
+        78,
+        79,
+        87
+      ],
+      "answer": 78,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        60,
+        "+",
+        18
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "watermelon"
+      },
+      "options": [
+        77,
+        78,
+        87
+      ],
+      "answer": 78,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        23,
+        "+",
+        41
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "lemon"
+      },
+      "options": [
+        46,
+        64,
+        65
+      ],
+      "answer": 64,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        35,
+        "+",
+        24
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "avocado"
+      },
+      "options": [
+        58,
+        59,
+        95
+      ],
+      "answer": 59,
+      "hint": "tens_then_ones"
+    },
+    {
+      "id": "g2_addition_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        42,
+        "+",
+        37
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "carrot"
+      },
+      "options": [
+        78,
+        79,
+        97
+      ],
+      "answer": 79,
+      "hint": "tens_then_ones",
+      "story": "market_buy_more"
+    },
+    {
+      "id": "g2_addition_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "operation": [
+        51,
+        "+",
+        28
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "tomato"
+      },
+      "options": [
+        79,
+        80,
+        97
+      ],
+      "answer": 79,
+      "hint": "tens_then_ones",
+      "story": "market_join"
+    }
+  ]
+}

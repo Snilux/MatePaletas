@@ -1,0 +1,276 @@
+{
+  "id": "g2_numbers_04",
+  "grade": "g2",
+  "area": "numbers",
+  "order": 4,
+  "title": "De 10 en 10 y de 100 en 100",
+  "sep_reference": "Fase 3 · Estudio de los números · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Contar de 10 en 10 es saltar una decena cada vez. De 100 en 100 saltamos una centena.",
+    "audio": "modules/g2_numbers_04_explanation",
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        10,
+        20,
+        30
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_line",
+      "object": "marble",
+      "groups": [
+        130,
+        140,
+        150
+      ]
+    },
+    "steps": [
+      {
+        "text": "Empezamos en 130.",
+        "audio": "modules/g2_numbers_04_ex_1",
+        "highlight": "skip_count"
+      },
+      {
+        "text": "De 10 en 10: 140, 150, 160.",
+        "audio": "modules/g2_numbers_04_ex_2",
+        "highlight": "skip_count"
+      },
+      {
+        "text": "De 100 en 100: 230, 330, 430.",
+        "audio": "modules/g2_numbers_04_ex_3",
+        "highlight": "skip_count"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_numbers_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        10,
+        20,
+        30
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "apple"
+      },
+      "options": [
+        30,
+        40,
+        50
+      ],
+      "answer": 40,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        50,
+        60,
+        70
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "orange"
+      },
+      "options": [
+        70,
+        80,
+        90
+      ],
+      "answer": 80,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        130,
+        140,
+        150
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "strawberry"
+      },
+      "options": [
+        150,
+        160,
+        170
+      ],
+      "answer": 160,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        240,
+        250,
+        260
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "mango"
+      },
+      "options": [
+        260,
+        270,
+        280
+      ],
+      "answer": 270,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        100,
+        200,
+        300
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "banana"
+      },
+      "options": [
+        300,
+        400,
+        500
+      ],
+      "answer": 400,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        300,
+        400,
+        500
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "watermelon"
+      },
+      "options": [
+        500,
+        600,
+        700
+      ],
+      "answer": 600,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        150,
+        250,
+        350
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "lemon"
+      },
+      "options": [
+        350,
+        450,
+        550
+      ],
+      "answer": 450,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        420,
+        520,
+        620
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "avocado"
+      },
+      "options": [
+        620,
+        720,
+        820
+      ],
+      "answer": 720,
+      "hint": "skip_count"
+    },
+    {
+      "id": "g2_numbers_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        600,
+        700,
+        800
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "carrot"
+      },
+      "options": [
+        800,
+        900,
+        1000
+      ],
+      "answer": 900,
+      "hint": "skip_count",
+      "story": "garden_skip"
+    },
+    {
+      "id": "g2_numbers_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "sequence",
+      "quantities": [
+        310,
+        410,
+        510
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "tomato"
+      },
+      "options": [
+        510,
+        610,
+        710
+      ],
+      "answer": 610,
+      "hint": "skip_count",
+      "story": "garden_skip"
+    }
+  ]
+}

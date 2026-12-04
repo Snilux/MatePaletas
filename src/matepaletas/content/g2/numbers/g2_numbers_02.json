@@ -1,0 +1,276 @@
+{
+  "id": "g2_numbers_02",
+  "grade": "g2",
+  "area": "numbers",
+  "order": 2,
+  "title": "Números hasta 1000",
+  "sep_reference": "Fase 3 · Estudio de los números · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Leemos los números grandes empezando por las centenas.",
+    "audio": "modules/g2_numbers_02_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "groups": [
+        1,
+        0,
+        0
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "groups": [
+        3,
+        5,
+        2
+      ]
+    },
+    "steps": [
+      {
+        "text": "Mira el número 352.",
+        "audio": "modules/g2_numbers_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "3 centenas, 5 decenas y 2 unidades.",
+        "audio": "modules/g2_numbers_02_ex_2",
+        "highlight": "hundreds_tens_ones"
+      },
+      {
+        "text": "Se lee trescientos cincuenta y dos.",
+        "audio": "modules/g2_numbers_02_ex_3",
+        "highlight": "hundreds_tens_ones"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_numbers_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        1,
+        0,
+        0
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "egg"
+      },
+      "options": [
+        99,
+        100,
+        101
+      ],
+      "answer": 100,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        2,
+        0,
+        5
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "fish"
+      },
+      "options": [
+        205,
+        206,
+        250
+      ],
+      "answer": 205,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        3,
+        5,
+        2
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "butterfly"
+      },
+      "options": [
+        325,
+        351,
+        352
+      ],
+      "answer": 352,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        4,
+        0,
+        8
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "leaf"
+      },
+      "options": [
+        408,
+        409,
+        480
+      ],
+      "answer": 408,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        5,
+        6,
+        0
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "balloon"
+      },
+      "options": [
+        506,
+        559,
+        560
+      ],
+      "answer": 560,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        6,
+        1,
+        9
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "toy_car"
+      },
+      "options": [
+        619,
+        620,
+        691
+      ],
+      "answer": 619,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        7,
+        7,
+        3
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "ball"
+      },
+      "options": [
+        737,
+        772,
+        773
+      ],
+      "answer": 773,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        8,
+        9,
+        4
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "pencil"
+      },
+      "options": [
+        849,
+        894,
+        895
+      ],
+      "answer": 894,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        9,
+        2,
+        6
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "crayon"
+      },
+      "options": [
+        925,
+        926,
+        962
+      ],
+      "answer": 926,
+      "hint": "hundreds_tens_ones",
+      "story": "boxes_hundreds"
+    },
+    {
+      "id": "g2_numbers_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        6,
+        4,
+        1
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "book"
+      },
+      "options": [
+        614,
+        641,
+        642
+      ],
+      "answer": 641,
+      "hint": "hundreds_tens_ones",
+      "story": "boxes_hundreds"
+    }
+  ]
+}

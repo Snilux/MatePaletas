@@ -1,0 +1,166 @@
+{
+  "id": "p3_addition_03",
+  "grade": "p3",
+  "area": "addition",
+  "order": 3,
+  "title": "¿Cuántos faltan para que sean iguales?",
+  "sep_reference": "Fase 2 · Juntar y agregar · preescolar",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para que haya lo mismo, vemos cuántas faltan en el grupo más chico.",
+    "audio": "modules/p3_addition_03_explanation",
+    "visual": {
+      "layout": "compare",
+      "object": "orange",
+      "groups": [4, 2]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "compare",
+      "object": "strawberry",
+      "groups": [5, 3]
+    },
+    "steps": [
+      {
+        "text": "Aquí hay 5 fresas y allá hay 3.",
+        "audio": "modules/p3_addition_03_ex_1",
+        "highlight": "pairs"
+      },
+      {
+        "text": "Unimos una con una: a las de allá les faltan 2.",
+        "audio": "modules/p3_addition_03_ex_2",
+        "highlight": "pairs"
+      },
+      {
+        "text": "Con 2 más, los dos grupos tienen 5.",
+        "audio": "modules/p3_addition_03_ex_3",
+        "highlight": "pairs"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "p3_addition_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [3, 2],
+      "visual": {"layout": "compare", "object": "orange"},
+      "options": [0, 1, 2],
+      "answer": 1
+    },
+    {
+      "id": "p3_addition_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [3, 1],
+      "visual": {"layout": "compare", "object": "strawberry"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "p3_addition_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [5, 3],
+      "visual": {"layout": "compare", "object": "apple"},
+      "options": [1, 2, 3],
+      "answer": 2
+    },
+    {
+      "id": "p3_addition_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [6, 4],
+      "visual": {"layout": "compare", "object": "cookie"},
+      "options": [1, 2, 4],
+      "answer": 2
+    },
+    {
+      "id": "p3_addition_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [5, 2],
+      "visual": {"layout": "compare", "object": "mango"},
+      "options": [2, 3, 4],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [7, 4],
+      "visual": {"layout": "compare", "object": "banana"},
+      "options": [2, 3, 5],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [8, 5],
+      "visual": {"layout": "compare", "object": "watermelon"},
+      "options": [2, 3, 4],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [9, 6],
+      "visual": {"layout": "compare", "object": "lemon"},
+      "options": [2, 3, 5],
+      "answer": 3
+    },
+    {
+      "id": "p3_addition_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [7, 3],
+      "visual": {"layout": "compare", "object": "avocado"},
+      "options": [3, 4, 5],
+      "answer": 4
+    },
+    {
+      "id": "p3_addition_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "difference",
+      "ask": "equal",
+      "hint": "pairs_equal",
+      "quantities": [9, 4],
+      "visual": {"layout": "compare", "object": "carrot"},
+      "options": [4, 5, 6],
+      "answer": 5
+    }
+  ]
+}

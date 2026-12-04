@@ -1,0 +1,264 @@
+{
+  "id": "g1_subtraction_04",
+  "grade": "g1",
+  "area": "subtraction",
+  "order": 4,
+  "title": "¿Cuánto falta?",
+  "sep_reference": "Fase 3 · Suma y resta · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para saber cuánto falta, damos saltos desde el número chico hasta el grande.",
+    "audio": "modules/g1_subtraction_04_explanation",
+    "visual": {
+      "layout": "number_line",
+      "object": "star",
+      "groups": [
+        3,
+        7
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "number_line",
+      "object": "marble",
+      "groups": [
+        9,
+        14
+      ]
+    },
+    "steps": [
+      {
+        "text": "Tengo 9 y quiero llegar a 14.",
+        "audio": "modules/g1_subtraction_04_ex_1",
+        "highlight": "missing_line"
+      },
+      {
+        "text": "Saltamos: diez, once, doce, trece, catorce.",
+        "audio": "modules/g1_subtraction_04_ex_2",
+        "highlight": "missing_line"
+      },
+      {
+        "text": "Dimos 5 saltos: faltan 5.",
+        "audio": "modules/g1_subtraction_04_ex_3",
+        "highlight": "missing_line"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_subtraction_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        5,
+        9
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "apple"
+      },
+      "options": [
+        3,
+        4,
+        9
+      ],
+      "answer": 4,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        8,
+        13
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "orange"
+      },
+      "options": [
+        4,
+        5,
+        13
+      ],
+      "answer": 5,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        10,
+        16
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "strawberry"
+      },
+      "options": [
+        5,
+        6,
+        16
+      ],
+      "answer": 6,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        12,
+        18
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "mango"
+      },
+      "options": [
+        5,
+        6,
+        18
+      ],
+      "answer": 6,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        15,
+        20
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "banana"
+      },
+      "options": [
+        4,
+        5,
+        20
+      ],
+      "answer": 5,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        14,
+        22
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "watermelon"
+      },
+      "options": [
+        7,
+        8,
+        22
+      ],
+      "answer": 8,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        18,
+        25
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "lemon"
+      },
+      "options": [
+        6,
+        7,
+        25
+      ],
+      "answer": 7,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        20,
+        27
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "avocado"
+      },
+      "options": [
+        6,
+        7,
+        27
+      ],
+      "answer": 7,
+      "hint": "missing_line"
+    },
+    {
+      "id": "g1_subtraction_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        22,
+        30
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "carrot"
+      },
+      "options": [
+        7,
+        8,
+        30
+      ],
+      "answer": 8,
+      "hint": "missing_line",
+      "story": "market_missing"
+    },
+    {
+      "id": "g1_subtraction_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "missing_number",
+      "quantities": [
+        16,
+        24
+      ],
+      "visual": {
+        "layout": "number_line",
+        "object": "tomato"
+      },
+      "options": [
+        7,
+        8,
+        24
+      ],
+      "answer": 8,
+      "hint": "missing_line",
+      "story": "market_missing"
+    }
+  ]
+}

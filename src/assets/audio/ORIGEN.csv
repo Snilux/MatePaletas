@@ -1,0 +1,627 @@
+clave,motor,texto leído
+num/0,piper:es_MX-claude-high,cero
+num/1,piper:es_MX-claude-high,uno
+num/1_f,piper:es_MX-claude-high,una
+num/1_m,piper:es_MX-claude-high,un
+num/2,piper:es_MX-claude-high,dos
+num/3,piper:es_MX-claude-high,tres
+num/4,piper:es_MX-claude-high,cuatro
+num/5,piper:es_MX-claude-high,cinco
+num/6,piper:es_MX-claude-high,seis
+num/7,piper:es_MX-claude-high,siete
+num/8,piper:es_MX-claude-high,ocho
+num/9,piper:es_MX-claude-high,nueve
+num/10,piper:es_MX-claude-high,diez
+num/11,piper:es_MX-claude-high,once
+num/12,piper:es_MX-claude-high,doce
+num/13,piper:es_MX-claude-high,trece
+num/14,piper:es_MX-claude-high,catorce
+num/15,piper:es_MX-claude-high,quince
+num/16,piper:es_MX-claude-high,dieciséis
+num/17,piper:es_MX-claude-high,diecisiete
+num/18,piper:es_MX-claude-high,dieciocho
+num/19,piper:es_MX-claude-high,diecinueve
+num/20,piper:es_MX-claude-high,veinte
+num/21,piper:es_MX-claude-high,veintiuno
+num/21_f,piper:es_MX-claude-high,veintiuna
+num/21_m,piper:es_MX-claude-high,veintiún
+num/22,piper:es_MX-claude-high,veintidós
+num/23,piper:es_MX-claude-high,veintitrés
+num/24,piper:es_MX-claude-high,veinticuatro
+num/25,piper:es_MX-claude-high,veinticinco
+num/26,piper:es_MX-claude-high,veintiséis
+num/27,piper:es_MX-claude-high,veintisiete
+num/28,piper:es_MX-claude-high,veintiocho
+num/29,piper:es_MX-claude-high,veintinueve
+num/30,piper:es_MX-claude-high,treinta
+num/40,piper:es_MX-claude-high,cuarenta
+num/50,piper:es_MX-claude-high,cincuenta
+num/60,piper:es_MX-claude-high,sesenta
+num/70,piper:es_MX-claude-high,setenta
+num/80,piper:es_MX-claude-high,ochenta
+num/90,piper:es_MX-claude-high,noventa
+num/100,piper:es_MX-claude-high,cien
+num/ciento,piper:es_MX-claude-high,ciento
+num/200,piper:es_MX-claude-high,doscientos
+num/200_f,piper:es_MX-claude-high,doscientas
+num/300,piper:es_MX-claude-high,trescientos
+num/300_f,piper:es_MX-claude-high,trescientas
+num/400,piper:es_MX-claude-high,cuatrocientos
+num/400_f,piper:es_MX-claude-high,cuatrocientas
+num/500,piper:es_MX-claude-high,quinientos
+num/500_f,piper:es_MX-claude-high,quinientas
+num/600,piper:es_MX-claude-high,seiscientos
+num/600_f,piper:es_MX-claude-high,seiscientas
+num/700,piper:es_MX-claude-high,setecientos
+num/700_f,piper:es_MX-claude-high,setecientas
+num/800,piper:es_MX-claude-high,ochocientos
+num/800_f,piper:es_MX-claude-high,ochocientas
+num/900,piper:es_MX-claude-high,novecientos
+num/900_f,piper:es_MX-claude-high,novecientas
+num/1000,piper:es_MX-claude-high,mil
+word/y,piper:es_MX-claude-high,y
+word/mas,piper:es_MX-claude-high,más
+word/menos,piper:es_MX-claude-high,menos
+word/por,piper:es_MX-claude-high,por
+word/entre,piper:es_MX-claude-high,entre
+word/igual_a,piper:es_MX-claude-high,igual a
+word/son,piper:es_MX-claude-high,son
+ord/1,piper:es_MX-claude-high,primero
+ord/2,piper:es_MX-claude-high,segundo
+ord/3,piper:es_MX-claude-high,tercero
+ord/4,piper:es_MX-claude-high,cuarto
+ord/5,piper:es_MX-claude-high,quinto
+char/paletin,piper:es_MX-claude-high,Paletín
+char/axolotl,piper:es_MX-claude-high,el ajolote
+char/hummingbird,piper:es_MX-claude-high,el colibrí
+char/opossum,piper:es_MX-claude-high,el tlacuache
+char/rabbit,piper:es_MX-claude-high,el teporingo
+char/turtle,piper:es_MX-claude-high,la tortuga
+obj/orange,piper:es_MX-claude-high,naranja
+obj/orange_pl,piper:es_MX-claude-high,naranjas
+obj/strawberry,piper:es_MX-claude-high,fresa
+obj/strawberry_pl,piper:es_MX-claude-high,fresas
+obj/apple,piper:es_MX-claude-high,manzana
+obj/apple_pl,piper:es_MX-claude-high,manzanas
+obj/cookie,piper:es_MX-claude-high,galleta
+obj/cookie_pl,piper:es_MX-claude-high,galletas
+obj/popsicle,piper:es_MX-claude-high,paleta
+obj/popsicle_pl,piper:es_MX-claude-high,paletas
+obj/concha,piper:es_MX-claude-high,concha
+obj/concha_pl,piper:es_MX-claude-high,conchas
+obj/corn,piper:es_MX-claude-high,elote
+obj/corn_pl,piper:es_MX-claude-high,elotes
+obj/mango,piper:es_MX-claude-high,mango
+obj/mango_pl,piper:es_MX-claude-high,mangos
+obj/banana,piper:es_MX-claude-high,plátano
+obj/banana_pl,piper:es_MX-claude-high,plátanos
+obj/watermelon,piper:es_MX-claude-high,sandía
+obj/watermelon_pl,piper:es_MX-claude-high,sandías
+obj/lemon,piper:es_MX-claude-high,limón
+obj/lemon_pl,piper:es_MX-claude-high,limones
+obj/avocado,piper:es_MX-claude-high,aguacate
+obj/avocado_pl,piper:es_MX-claude-high,aguacates
+obj/carrot,piper:es_MX-claude-high,zanahoria
+obj/carrot_pl,piper:es_MX-claude-high,zanahorias
+obj/tomato,piper:es_MX-claude-high,jitomate
+obj/tomato_pl,piper:es_MX-claude-high,jitomates
+obj/flower,piper:es_MX-claude-high,flor de cempasúchil
+obj/flower_pl,piper:es_MX-claude-high,flores de cempasúchil
+obj/balloon,piper:es_MX-claude-high,globo
+obj/balloon_pl,piper:es_MX-claude-high,globos
+obj/marble,piper:es_MX-claude-high,canica
+obj/marble_pl,piper:es_MX-claude-high,canicas
+obj/ball,piper:es_MX-claude-high,pelota
+obj/ball_pl,piper:es_MX-claude-high,pelotas
+obj/pencil,piper:es_MX-claude-high,lápiz
+obj/pencil_pl,piper:es_MX-claude-high,lápices
+obj/crayon,piper:es_MX-claude-high,crayola
+obj/crayon_pl,piper:es_MX-claude-high,crayolas
+obj/book,piper:es_MX-claude-high,libro
+obj/book_pl,piper:es_MX-claude-high,libros
+obj/star,piper:es_MX-claude-high,estrella
+obj/star_pl,piper:es_MX-claude-high,estrellas
+obj/chick,piper:es_MX-claude-high,pollito
+obj/chick_pl,piper:es_MX-claude-high,pollitos
+obj/fish,piper:es_MX-claude-high,pez
+obj/fish_pl,piper:es_MX-claude-high,peces
+obj/butterfly,piper:es_MX-claude-high,mariposa
+obj/butterfly_pl,piper:es_MX-claude-high,mariposas
+obj/leaf,piper:es_MX-claude-high,hoja
+obj/leaf_pl,piper:es_MX-claude-high,hojas
+obj/egg,piper:es_MX-claude-high,huevo
+obj/egg_pl,piper:es_MX-claude-high,huevos
+obj/tortilla,piper:es_MX-claude-high,tortilla
+obj/tortilla_pl,piper:es_MX-claude-high,tortillas
+obj/tamal,piper:es_MX-claude-high,tamal
+obj/tamal_pl,piper:es_MX-claude-high,tamales
+obj/toy_car,piper:es_MX-claude-high,carrito
+obj/toy_car_pl,piper:es_MX-claude-high,carritos
+noun/peso,piper:es_MX-claude-high,peso
+noun/pesos,piper:es_MX-claude-high,pesos
+noun/grupo,piper:es_MX-claude-high,grupo
+noun/grupos,piper:es_MX-claude-high,grupos
+noun/salto,piper:es_MX-claude-high,salto
+noun/saltos,piper:es_MX-claude-high,saltos
+noun/amigo,piper:es_MX-claude-high,amigo
+noun/amigos,piper:es_MX-claude-high,amigos
+noun/decena,piper:es_MX-claude-high,decena
+noun/decenas,piper:es_MX-claude-high,decenas
+noun/centena,piper:es_MX-claude-high,centena
+noun/centenas,piper:es_MX-claude-high,centenas
+noun/unidad,piper:es_MX-claude-high,unidad
+noun/unidades,piper:es_MX-claude-high,unidades
+noun/fila,piper:es_MX-claude-high,fila
+noun/filas,piper:es_MX-claude-high,filas
+noun/vez,piper:es_MX-claude-high,vez
+noun/veces,piper:es_MX-claude-high,veces
+noun/canasta,piper:es_MX-claude-high,canasta
+noun/canastas,piper:es_MX-claude-high,canastas
+tpl/a_cada_uno,piper:es_MX-claude-high,a cada uno.
+tpl/a_cada_uno_le_tocan,piper:es_MX-claude-high,A cada uno le tocan
+tpl/ahi_hay_mas,piper:es_MX-claude-high,¡Ahí hay más!
+tpl/ahi_hay_menos,piper:es_MX-claude-high,¡Ahí hay menos!
+tpl/ahorraste,piper:es_MX-claude-high,Ahorraste
+tpl/al,piper:es_MX-claude-high,al
+tpl/antes_del,piper:es_MX-claude-high,Antes del
+tpl/cada_una,piper:es_MX-claude-high,cada una.
+tpl/cada_vez,piper:es_MX-claude-high,cada vez.
+tpl/cajas_de_100_y_bolsas_de_10,piper:es_MX-claude-high,Cajas de cien y bolsas de diez.
+tpl/con,piper:es_MX-claude-high,con
+tpl/contamos,piper:es_MX-claude-high,Contamos
+tpl/contamos_desde_la_ventanilla,piper:es_MX-claude-high,Contamos desde la ventanilla:
+tpl/contamos_todas_f,piper:es_MX-claude-high,Contamos todas:
+tpl/contamos_todas_m,piper:es_MX-claude-high,Contamos todos:
+tpl/cual_sigue,piper:es_MX-claude-high,¿Cuál sigue?
+tpl/cuantas_a_cada_uno_f,piper:es_MX-claude-high,¿Cuántas a cada uno?
+tpl/cuantas_a_cada_uno_m,piper:es_MX-claude-high,¿Cuántos a cada uno?
+tpl/cuantas_bolsitas_salen,piper:es_MX-claude-high,¿Cuántas bolsitas salen?
+tpl/cuantas_decenas_hay,piper:es_MX-claude-high,¿Cuántas decenas hay?
+tpl/cuantas_en_total_f,piper:es_MX-claude-high,¿Cuántas en total?
+tpl/cuantas_en_total_m,piper:es_MX-claude-high,¿Cuántos en total?
+tpl/cuantas_f,piper:es_MX-claude-high,¿Cuántas
+tpl/cuantas_faltan_para_iguales_f,piper:es_MX-claude-high,¿Cuántas faltan para que sean iguales?
+tpl/cuantas_faltan_para_iguales_m,piper:es_MX-claude-high,¿Cuántos faltan para que sean iguales?
+tpl/cuantas_faltan_para_tener_f,piper:es_MX-claude-high,¿Cuántas faltan para tener
+tpl/cuantas_faltan_para_tener_m,piper:es_MX-claude-high,¿Cuántos faltan para tener
+tpl/cuantas_hay_en_total_f,piper:es_MX-claude-high,¿Cuántas hay en total?
+tpl/cuantas_hay_en_total_m,piper:es_MX-claude-high,¿Cuántos hay en total?
+tpl/cuantas_hay_f,piper:es_MX-claude-high,¿Cuántas hay?
+tpl/cuantas_hay_m,piper:es_MX-claude-high,¿Cuántos hay?
+tpl/cuantas_m,piper:es_MX-claude-high,¿Cuántos
+tpl/cuantas_mas_f,piper:es_MX-claude-high,¿Cuántas más?
+tpl/cuantas_mas_hay_abajo_f,piper:es_MX-claude-high,¿Cuántas más hay abajo?
+tpl/cuantas_mas_hay_abajo_m,piper:es_MX-claude-high,¿Cuántos más hay abajo?
+tpl/cuantas_mas_m,piper:es_MX-claude-high,¿Cuántos más?
+tpl/cuantas_quedan_f,piper:es_MX-claude-high,¿Cuántas quedan?
+tpl/cuantas_quedan_m,piper:es_MX-claude-high,¿Cuántos quedan?
+tpl/cuantas_son_f,piper:es_MX-claude-high,¿Cuántas son?
+tpl/cuantas_son_m,piper:es_MX-claude-high,¿Cuántos son?
+tpl/cuanto,piper:es_MX-claude-high,cuánto
+tpl/cuanto_dinero_hay,piper:es_MX-claude-high,¿Cuánto dinero hay?
+tpl/cuanto_falta,piper:es_MX-claude-high,¿cuánto falta?
+tpl/cuanto_te_falta,piper:es_MX-claude-high,¿Cuánto te falta?
+tpl/cuanto_te_queda,piper:es_MX-claude-high,¿Cuánto te queda?
+tpl/cuanto_tienes,piper:es_MX-claude-high,¿Cuánto tienes?
+tpl/cuantos_grupos_salen,piper:es_MX-claude-high,¿Cuántos grupos salen?
+tpl/cuenta_de,piper:es_MX-claude-high,Cuenta de
+tpl/cuenta_desde,piper:es_MX-claude-high,Cuenta desde
+tpl/cuenta_las_filas_en_cada_fila_hay,piper:es_MX-claude-high,Cuenta las filas. En cada fila hay
+tpl/da_saltos_desde_el,piper:es_MX-claude-high,Da saltos desde el
+tpl/de,piper:es_MX-claude-high,de
+tpl/de_10_en_10,piper:es_MX-claude-high,De diez en diez:
+tpl/del,piper:es_MX-claude-high,Del
+tpl/desde_el,piper:es_MX-claude-high,Desde el
+tpl/despues_del,piper:es_MX-claude-high,Después del
+tpl/donde_cae,piper:es_MX-claude-high,¿Dónde cae?
+tpl/donde_hay_mas,piper:es_MX-claude-high,¿Dónde hay más
+tpl/donde_hay_mas_q,piper:es_MX-claude-high,¿Dónde hay más?
+tpl/donde_hay_menos,piper:es_MX-claude-high,¿Dónde hay menos
+tpl/el_lunes,piper:es_MX-claude-high,"El lunes,"
+tpl/el_martes,piper:es_MX-claude-high,"el martes,"
+tpl/elige_el_signo,piper:es_MX-claude-high,Elige el signo.
+tpl/elige_el_signo_entre,piper:es_MX-claude-high,Elige el signo entre
+tpl/empieza_en,piper:es_MX-claude-high,Empieza en
+tpl/empieza_en_el,piper:es_MX-claude-high,Empieza en el
+tpl/empieza_por_las_unidades,piper:es_MX-claude-high,Empieza por las unidades:
+tpl/en,piper:es_MX-claude-high,en
+tpl/en_cada_mano_hay,piper:es_MX-claude-high,En cada mano hay
+tpl/en_dos_canastas_hay,piper:es_MX-claude-high,En dos canastas hay
+tpl/en_el_huerto_hay,piper:es_MX-claude-high,En el huerto hay
+tpl/en_el_mercado_hay,piper:es_MX-claude-high,En el mercado hay
+tpl/en_el_parque_hay,piper:es_MX-claude-high,En el parque hay
+tpl/en_otra,piper:es_MX-claude-high,"en otra,"
+tpl/en_que_lugar_va,piper:es_MX-claude-high,¿En qué lugar va
+tpl/en_tu_monedero_hay_monedas,piper:es_MX-claude-high,En tu monedero hay monedas.
+tpl/en_una_caja_hay,piper:es_MX-claude-high,En una caja hay
+tpl/entre_el,piper:es_MX-claude-high,Entre el
+tpl/es_el,piper:es_MX-claude-high,Es el
+tpl/es_igual_a,piper:es_MX-claude-high,es igual a
+tpl/es_mayor_que,piper:es_MX-claude-high,es mayor que
+tpl/es_menor_que,piper:es_MX-claude-high,es menor que
+tpl/escribe,piper:es_MX-claude-high,escribe
+tpl/faltan,piper:es_MX-claude-high,Faltan
+tpl/habia,piper:es_MX-claude-high,Había
+tpl/hacemos_bolsitas_de,piper:es_MX-claude-high,Hacemos bolsitas de
+tpl/hacia_adelante,piper:es_MX-claude-high,hacia adelante:
+tpl/hacia_atras,piper:es_MX-claude-high,hacia atrás.
+tpl/hasta,piper:es_MX-claude-high,hasta
+tpl/hasta_el,piper:es_MX-claude-high,hasta el
+tpl/hay,piper:es_MX-claude-high,Hay
+tpl/hay_bolsitas_de_10,piper:es_MX-claude-high,Hay bolsitas de diez
+tpl/hay_q,piper:es_MX-claude-high,hay?
+tpl/haz_grupos_de,piper:es_MX-claude-high,Haz grupos de
+tpl/hint_after,piper:es_MX-claude-high,Cuenta uno más.
+tpl/hint_before,piper:es_MX-claude-high,Cuenta uno menos.
+tpl/hint_between,piper:es_MX-claude-high,Busca el número que está en medio.
+tpl/hint_coins,piper:es_MX-claude-high,Junta lo que vale cada moneda.
+tpl/hint_compare_digits,piper:es_MX-claude-high,Mira primero las centenas y luego las decenas.
+tpl/hint_count_all_f,piper:es_MX-claude-high,Vamos a contarlas juntos.
+tpl/hint_count_all_m,piper:es_MX-claude-high,Vamos a contarlos juntos.
+tpl/hint_count_bars,piper:es_MX-claude-high,Cuenta las barras de diez en diez.
+tpl/hint_doubles,piper:es_MX-claude-high,El doble es sumar el mismo número dos veces.
+tpl/hint_fill_ten,piper:es_MX-claude-high,Primero llena el diez.
+tpl/hint_grid,piper:es_MX-claude-high,Mira la fila y la columna.
+tpl/hint_hundreds,piper:es_MX-claude-high,Cada placa vale cien y cada barra vale diez.
+tpl/hint_ordinal,piper:es_MX-claude-high,La fila empieza junto a la ventanilla.
+tpl/hint_pairs_f,piper:es_MX-claude-high,Une cada una de arriba con una de abajo.
+tpl/hint_pairs_m,piper:es_MX-claude-high,Une cada uno de arriba con uno de abajo.
+tpl/hint_remove_f,piper:es_MX-claude-high,Quita una por una y cuenta las que quedan.
+tpl/hint_remove_m,piper:es_MX-claude-high,Quita uno por uno y cuenta los que quedan.
+tpl/hint_share_f,piper:es_MX-claude-high,"Dale una a cada uno, por turnos."
+tpl/hint_share_m,piper:es_MX-claude-high,"Dale uno a cada uno, por turnos."
+tpl/hint_share_tens,piper:es_MX-claude-high,Reparte primero las decenas y luego las unidades.
+tpl/hint_sub_place_value,piper:es_MX-claude-high,Quita primero las unidades y luego las decenas.
+tpl/hint_sub_regroup,piper:es_MX-claude-high,"Si no alcanzan las unidades, cambia una decena por diez unidades."
+tpl/hint_tens_ones,piper:es_MX-claude-high,Cada barra vale diez. Cuenta de diez en diez.
+tpl/hint_tens_then_ones,piper:es_MX-claude-high,Suma las decenas y luego las unidades.
+tpl/juntamos,piper:es_MX-claude-high,Juntamos
+tpl/juntamos_todo,piper:es_MX-claude-high,Juntamos todo:
+tpl/juntas,piper:es_MX-claude-high,Juntas
+tpl/la_casa_de_paletin_es_la,piper:es_MX-claude-high,La casa de Paletín es la
+tpl/la_fruta_cuesta,piper:es_MX-claude-high,La fruta cuesta
+tpl/la_paleta_cuesta,piper:es_MX-claude-high,La paleta cuesta
+tpl/la_paleteria_tenia,piper:es_MX-claude-high,La paletería tenía
+tpl/le_tocan,piper:es_MX-claude-high,Le tocan
+tpl/llegamos_al,piper:es_MX-claude-high,llegamos al
+tpl/llegan,piper:es_MX-claude-high,Llegan
+tpl/los_amigos_hacen_fila,piper:es_MX-claude-high,Los amigos hacen fila.
+tpl/no_alcanza,piper:es_MX-claude-high,No alcanza.
+tpl/paletin_escondio_un_numero,piper:es_MX-claude-high,Paletín escondió un número. ¿Cuál es?
+tpl/paletin_esta_en_el,piper:es_MX-claude-high,Paletín está en el
+tpl/para,piper:es_MX-claude-high,para
+tpl/para_que_sean_iguales,piper:es_MX-claude-high,para que sean iguales.
+tpl/que_numero_es,piper:es_MX-claude-high,¿Qué número es?
+tpl/que_numero_falta,piper:es_MX-claude-high,¿Qué número falta?
+tpl/que_numero_falta_en_la_tabla,piper:es_MX-claude-high,¿Qué número falta en la tabla?
+tpl/que_numero_sigue,piper:es_MX-claude-high,¿Qué número sigue?
+tpl/que_numero_va_antes_del,piper:es_MX-claude-high,¿Qué número va antes del
+tpl/que_numero_va_despues_del,piper:es_MX-claude-high,¿Qué número va después del
+tpl/que_numero_va_entre_el,piper:es_MX-claude-high,¿Qué número va entre el
+tpl/quedan,piper:es_MX-claude-high,Quedan
+tpl/quien_va,piper:es_MX-claude-high,¿Quién va
+tpl/quita_primero_las_decenas,piper:es_MX-claude-high,Quita primero las decenas:
+tpl/repartimos_una_a_una_f,piper:es_MX-claude-high,Repartimos una a una:
+tpl/repartimos_una_a_una_m,piper:es_MX-claude-high,Repartimos uno a uno:
+tpl/salen,piper:es_MX-claude-high,Salen
+tpl/se_comieron,piper:es_MX-claude-high,Se comieron
+tpl/se_fueron,piper:es_MX-claude-high,Se fueron
+tpl/separa,piper:es_MX-claude-high,Separa
+tpl/si_alcanza,piper:es_MX-claude-high,¡Sí alcanza!
+tpl/sigue_el,piper:es_MX-claude-high,sigue el
+tpl/sobran,piper:es_MX-claude-high,Sobran
+tpl/sol_pairs,piper:es_MX-claude-high,De un lado sobran: ahí hay más.
+tpl/sol_sub_place_value,piper:es_MX-claude-high,Unidades con unidades y decenas con decenas:
+tpl/sol_sub_regroup,piper:es_MX-claude-high,Cambiamos una decena por diez unidades. Ahora sí:
+tpl/sol_tens_then_ones,piper:es_MX-claude-high,Decenas con decenas y unidades con unidades:
+tpl/suma,piper:es_MX-claude-high,Suma
+tpl/sumamos,piper:es_MX-claude-high,Sumamos
+tpl/te_alcanza,piper:es_MX-claude-high,¿Te alcanza?
+tpl/te_alcanza_para_pagar,piper:es_MX-claude-high,¿Te alcanza para pagar
+tpl/tenias,piper:es_MX-claude-high,Tenías
+tpl/tienes,piper:es_MX-claude-high,Tienes
+tpl/un_puesto_tiene,piper:es_MX-claude-high,Un puesto tiene
+tpl/va,piper:es_MX-claude-high,va
+tpl/va_el,piper:es_MX-claude-high,va el
+tpl/vendio,piper:es_MX-claude-high,Vendió
+tpl/y_cuentalos,piper:es_MX-claude-high,y cuéntalos.
+tpl/y_da,piper:es_MX-claude-high,y da
+tpl/y_el,piper:es_MX-claude-high,y el
+tpl/y_gastaste,piper:es_MX-claude-high,y gastaste
+tpl/y_lleva_uno,piper:es_MX-claude-high,y lleva uno.
+tpl/y_otro,piper:es_MX-claude-high,"y otro,"
+tpl/y_quedan,piper:es_MX-claude-high,y quedan
+tpl/y_salta,piper:es_MX-claude-high,y salta
+tpl/y_sigue_contando,piper:es_MX-claude-high,y sigue contando.
+tpl/y_te_dan,piper:es_MX-claude-high,y te dan
+tpl/praise_1,piper:es_MX-claude-high,¡Eso es!
+tpl/praise_2,piper:es_MX-claude-high,¡Muy bien!
+tpl/praise_3,piper:es_MX-claude-high,¡Lo lograste!
+tpl/praise_4,piper:es_MX-claude-high,¡Excelente!
+tpl/praise_5,piper:es_MX-claude-high,¡Así se hace!
+tpl/praise_6,piper:es_MX-claude-high,¡Bien pensado!
+title/p3_numbers_01,piper:es_MX-claude-high,Contamos hasta diez
+modules/p3_numbers_01_explanation,piper:es_MX-claude-high,Contamos tocando cada fruta una sola vez. El último número dice cuántas hay.
+modules/p3_numbers_01_ex_1,piper:es_MX-claude-high,Toca cada fresa y di un número.
+modules/p3_numbers_01_ex_2,piper:es_MX-claude-high,"Uno, dos, tres, cuatro, cinco, seis."
+modules/p3_numbers_01_ex_3,piper:es_MX-claude-high,¡Son seis fresas!
+title/p3_numbers_02,piper:es_MX-claude-high,¿Dónde hay más? ¿Dónde hay menos?
+modules/p3_numbers_02_explanation,piper:es_MX-claude-high,"Para saber dónde hay más, unimos cada cosa de aquí con una de allá. Donde sobran, hay más."
+modules/p3_numbers_02_ex_1,piper:es_MX-claude-high,Aquí hay cuatro globos y allá hay seis.
+modules/p3_numbers_02_ex_2,piper:es_MX-claude-high,Unimos uno con uno.
+modules/p3_numbers_02_ex_3,piper:es_MX-claude-high,Allá sobran dos: allá hay más.
+title/p3_numbers_03,piper:es_MX-claude-high,¿Quién va primero?
+modules/p3_numbers_03_explanation,piper:es_MX-claude-high,"En una fila, el primero es el que está más cerca. Luego van el segundo y el tercero."
+modules/p3_numbers_03_ex_1,piper:es_MX-claude-high,Los amigos hacen fila en la paletería.
+modules/p3_numbers_03_ex_2,piper:es_MX-claude-high,El ajolote está junto a la ventanilla: va primero.
+modules/p3_numbers_03_ex_3,piper:es_MX-claude-high,Atrás va el colibrí: es el segundo.
+title/p3_numbers_04,piper:es_MX-claude-high,Monedas: ¿me alcanza?
+modules/p3_numbers_04_explanation,piper:es_MX-claude-high,Cada moneda vale distinto. Juntamos lo que valen para saber si nos alcanza.
+modules/p3_numbers_04_ex_1,piper:es_MX-claude-high,Tienes una moneda de cinco y una de dos.
+modules/p3_numbers_04_ex_2,piper:es_MX-claude-high,cinco y dos son siete pesos.
+modules/p3_numbers_04_ex_3,piper:es_MX-claude-high,La paleta cuesta seis: ¡sí alcanza!
+title/p3_addition_01,piper:es_MX-claude-high,Juntamos y agregamos hasta cinco
+modules/p3_addition_01_explanation,piper:es_MX-claude-high,Sumar es juntar. Juntamos todo y contamos cuántas hay.
+modules/p3_addition_01_ex_1,piper:es_MX-claude-high,Hay dos manzanas. Llega una más.
+modules/p3_addition_01_ex_2,piper:es_MX-claude-high,"Las juntamos: una, dos, tres."
+modules/p3_addition_01_ex_3,piper:es_MX-claude-high,¡Son tres manzanas!
+title/p3_addition_02,piper:es_MX-claude-high,Juntamos hasta diez
+modules/p3_addition_02_explanation,piper:es_MX-claude-high,"Para juntar, contamos las de un grupo y seguimos con las del otro."
+modules/p3_addition_02_ex_1,piper:es_MX-claude-high,Hay cinco naranjas en un plato y tres en otro.
+modules/p3_addition_02_ex_2,piper:es_MX-claude-high,"Empezamos en cinco y seguimos: seis, siete, ocho."
+modules/p3_addition_02_ex_3,piper:es_MX-claude-high,¡Son ocho naranjas!
+title/p3_addition_03,piper:es_MX-claude-high,¿Cuántos faltan para que sean iguales?
+modules/p3_addition_03_explanation,piper:es_MX-claude-high,"Para que haya lo mismo, vemos cuántas faltan en el grupo más chico."
+modules/p3_addition_03_ex_1,piper:es_MX-claude-high,Aquí hay cinco fresas y allá hay tres.
+modules/p3_addition_03_ex_2,piper:es_MX-claude-high,Unimos una con una: a las de allá les faltan dos.
+modules/p3_addition_03_ex_3,piper:es_MX-claude-high,"Con dos más, los dos grupos tienen cinco."
+title/p3_addition_04,piper:es_MX-claude-high,Problemas de juntar
+modules/p3_addition_04_explanation,piper:es_MX-claude-high,"Escuchamos la historia, imaginamos las cosas y las juntamos."
+modules/p3_addition_04_ex_1,piper:es_MX-claude-high,Ana tiene cuatro galletas y le regalan dos.
+modules/p3_addition_04_ex_2,piper:es_MX-claude-high,Juntamos: cuatro y dos más.
+modules/p3_addition_04_ex_3,piper:es_MX-claude-high,¡Ahora tiene seis galletas!
+title/p3_subtraction_01,piper:es_MX-claude-high,Quitamos hasta cinco
+modules/p3_subtraction_01_explanation,piper:es_MX-claude-high,"Cuando quitamos, algunas se van. Contamos las que quedan."
+modules/p3_subtraction_01_ex_1,piper:es_MX-claude-high,Había cinco paletas.
+modules/p3_subtraction_01_ex_2,piper:es_MX-claude-high,Se fueron dos.
+modules/p3_subtraction_01_ex_3,piper:es_MX-claude-high,Quedan tres paletas.
+title/p3_subtraction_02,piper:es_MX-claude-high,Quitamos hasta diez
+modules/p3_subtraction_02_explanation,piper:es_MX-claude-high,"Cuando quitamos, contamos las que se van y las que se quedan."
+modules/p3_subtraction_02_ex_1,piper:es_MX-claude-high,Hay ocho paletas.
+modules/p3_subtraction_02_ex_2,piper:es_MX-claude-high,Se comen tres.
+modules/p3_subtraction_02_ex_3,piper:es_MX-claude-high,Quedan cinco paletas.
+title/p3_subtraction_03,piper:es_MX-claude-high,Separamos y repartimos
+modules/p3_subtraction_03_explanation,piper:es_MX-claude-high,"Repartir es dar lo mismo a cada amigo. Damos una a cada uno, por turnos."
+modules/p3_subtraction_03_ex_1,piper:es_MX-claude-high,Hay seis galletas para dos amigos.
+modules/p3_subtraction_03_ex_2,piper:es_MX-claude-high,"Una para ti, una para mí, hasta acabar."
+modules/p3_subtraction_03_ex_3,piper:es_MX-claude-high,A cada uno le tocan tres.
+title/p3_subtraction_04,piper:es_MX-claude-high,Problemas de quitar
+modules/p3_subtraction_04_explanation,piper:es_MX-claude-high,Escuchamos la historia y quitamos las que se van.
+modules/p3_subtraction_04_ex_1,piper:es_MX-claude-high,En la paletería había siete paletas.
+modules/p3_subtraction_04_ex_2,piper:es_MX-claude-high,Vendieron dos.
+modules/p3_subtraction_04_ex_3,piper:es_MX-claude-high,Quedan cinco paletas.
+title/g1_numbers_01,piper:es_MX-claude-high,Contamos hasta veinte
+modules/g1_numbers_01_explanation,piper:es_MX-claude-high,"Para contar muchas cosas, llenamos un marco de diez y seguimos contando."
+modules/g1_numbers_01_ex_1,piper:es_MX-claude-high,Llenamos el marco: diez.
+modules/g1_numbers_01_ex_2,piper:es_MX-claude-high,"Seguimos: once, doce, trece, catorce."
+modules/g1_numbers_01_ex_3,piper:es_MX-claude-high,¡Son catorce elotes!
+title/g1_numbers_02,piper:es_MX-claude-high,Grupos de diez
+modules/g1_numbers_02_explanation,piper:es_MX-claude-high,Diez cosas juntas forman una decena. Contamos las decenas de diez en diez.
+modules/g1_numbers_02_ex_1,piper:es_MX-claude-high,Aquí hay tres bolsitas de diez canicas.
+modules/g1_numbers_02_ex_2,piper:es_MX-claude-high,"Contamos: diez, veinte, treinta."
+modules/g1_numbers_02_ex_3,piper:es_MX-claude-high,Y cuatro sueltas: son treinta y cuatro.
+title/g1_numbers_03,piper:es_MX-claude-high,Números hasta cien
+modules/g1_numbers_03_explanation,piper:es_MX-claude-high,"En la tabla del cien, cada fila sigue de uno en uno y cada columna salta de diez en diez."
+modules/g1_numbers_03_ex_1,piper:es_MX-claude-high,"Mira la fila: cuarenta y uno, cuarenta y dos, cuarenta y tres."
+modules/g1_numbers_03_ex_2,piper:es_MX-claude-high,Abajo del cuarenta y tres está el cincuenta y tres: diez más.
+modules/g1_numbers_03_ex_3,piper:es_MX-claude-high,Así encontramos cualquier número.
+title/g1_numbers_04,piper:es_MX-claude-high,"Antes, después y en medio"
+modules/g1_numbers_04_explanation,piper:es_MX-claude-high,Después va uno más. Antes va uno menos. En medio está el que queda entre los dos.
+modules/g1_numbers_04_ex_1,piper:es_MX-claude-high,Pensamos en el veinticinco.
+modules/g1_numbers_04_ex_2,piper:es_MX-claude-high,Antes va el veinticuatro y después va el veintiséis.
+modules/g1_numbers_04_ex_3,piper:es_MX-claude-high,Entre el veinticuatro y el veintiséis está el veinticinco.
+title/g1_addition_01,piper:es_MX-claude-high,El signo +
+modules/g1_addition_01_explanation,piper:es_MX-claude-high,El signo más quiere decir juntar. tres más dos es juntar tres y dos.
+modules/g1_addition_01_ex_1,piper:es_MX-claude-high,Hay tres mangos y dos mangos.
+modules/g1_addition_01_ex_2,piper:es_MX-claude-high,Lo escribimos así: tres más dos.
+modules/g1_addition_01_ex_3,piper:es_MX-claude-high,tres más dos es igual a cinco.
+title/g1_addition_02,piper:es_MX-claude-high,Sumamos hasta veinte
+modules/g1_addition_02_explanation,piper:es_MX-claude-high,Primero completamos diez y luego sumamos lo que sobra.
+modules/g1_addition_02_ex_1,piper:es_MX-claude-high,Hay siete. Faltan tres para llegar a diez.
+modules/g1_addition_02_ex_2,piper:es_MX-claude-high,Pasamos tres al marco: ya son diez.
+modules/g1_addition_02_ex_3,piper:es_MX-claude-high,diez y tres más son trece.
+title/g1_addition_03,piper:es_MX-claude-high,El número que falta
+modules/g1_addition_03_explanation,piper:es_MX-claude-high,"Para encontrar el número que falta, contamos desde el primero hasta el total."
+modules/g1_addition_03_ex_1,piper:es_MX-claude-high,ocho más cuánto es igual a doce.
+modules/g1_addition_03_ex_2,piper:es_MX-claude-high,"Desde el ocho contamos: nueve, diez, once, doce."
+modules/g1_addition_03_ex_3,piper:es_MX-claude-high,Contamos cuatro: falta el cuatro.
+title/g1_addition_04,piper:es_MX-claude-high,Sumamos decenas
+modules/g1_addition_04_explanation,piper:es_MX-claude-high,Sumar decenas es como contar de diez en diez.
+modules/g1_addition_04_ex_1,piper:es_MX-claude-high,veinte más treinta: son dos barras y tres barras.
+modules/g1_addition_04_ex_2,piper:es_MX-claude-high,"Contamos de diez en diez: diez, veinte, treinta, cuarenta, cincuenta."
+modules/g1_addition_04_ex_3,piper:es_MX-claude-high,veinte más treinta es igual a cincuenta.
+title/g1_subtraction_01,piper:es_MX-claude-high,El signo −
+modules/g1_subtraction_01_explanation,piper:es_MX-claude-high,El signo menos quiere decir quitar. cinco menos dos es quitar dos de cinco.
+modules/g1_subtraction_01_ex_1,piper:es_MX-claude-high,Hay cinco limones.
+modules/g1_subtraction_01_ex_2,piper:es_MX-claude-high,Quitamos dos: lo escribimos cinco menos dos.
+modules/g1_subtraction_01_ex_3,piper:es_MX-claude-high,cinco menos dos es igual a tres.
+title/g1_subtraction_02,piper:es_MX-claude-high,Restamos hasta veinte
+modules/g1_subtraction_02_explanation,piper:es_MX-claude-high,"Para restar, podemos quitar primero hasta llegar a diez y luego lo demás."
+modules/g1_subtraction_02_ex_1,piper:es_MX-claude-high,quince menos siete.
+modules/g1_subtraction_02_ex_2,piper:es_MX-claude-high,Quitamos cinco y llegamos a diez.
+modules/g1_subtraction_02_ex_3,piper:es_MX-claude-high,Quitamos dos más: quedan ocho.
+title/g1_subtraction_03,piper:es_MX-claude-high,¿Cuántos más hay?
+modules/g1_subtraction_03_explanation,piper:es_MX-claude-high,"Para saber cuántos más hay, unimos uno con uno y contamos los que sobran."
+modules/g1_subtraction_03_ex_1,piper:es_MX-claude-high,Arriba hay cinco globos; abajo hay siete.
+modules/g1_subtraction_03_ex_2,piper:es_MX-claude-high,Unimos uno con uno.
+modules/g1_subtraction_03_ex_3,piper:es_MX-claude-high,Abajo sobran dos: hay dos más.
+title/g1_subtraction_04,piper:es_MX-claude-high,¿Cuánto falta?
+modules/g1_subtraction_04_explanation,piper:es_MX-claude-high,"Para saber cuánto falta, damos saltos desde el número chico hasta el grande."
+modules/g1_subtraction_04_ex_1,piper:es_MX-claude-high,Tengo nueve y quiero llegar a catorce.
+modules/g1_subtraction_04_ex_2,piper:es_MX-claude-high,"Saltamos: diez, once, doce, trece, catorce."
+modules/g1_subtraction_04_ex_3,piper:es_MX-claude-high,Dimos cinco saltos: faltan cinco.
+title/g1_multiplication_01,piper:es_MX-claude-high,Grupos iguales para compartir
+modules/g1_multiplication_01_explanation,piper:es_MX-claude-high,Los grupos iguales tienen la misma cantidad. Así todos reciben lo mismo.
+modules/g1_multiplication_01_ex_1,piper:es_MX-claude-high,Hay nueve fresas para tres amigos.
+modules/g1_multiplication_01_ex_2,piper:es_MX-claude-high,"Damos una a cada uno, por turnos."
+modules/g1_multiplication_01_ex_3,piper:es_MX-claude-high,Cada uno tiene tres: son grupos iguales.
+title/g1_multiplication_02,piper:es_MX-claude-high,Sumamos lo mismo varias veces
+modules/g1_multiplication_02_explanation,piper:es_MX-claude-high,"Cuando los grupos son iguales, sumamos el mismo número varias veces."
+modules/g1_multiplication_02_ex_1,piper:es_MX-claude-high,Hay tres platos con dos tamales.
+modules/g1_multiplication_02_ex_2,piper:es_MX-claude-high,dos más dos más dos.
+modules/g1_multiplication_02_ex_3,piper:es_MX-claude-high,Son seis tamales.
+title/g1_multiplication_03,piper:es_MX-claude-high,Filas y columnas
+modules/g1_multiplication_03_explanation,piper:es_MX-claude-high,"Cuando las cosas están en filas iguales, contamos cuántas hay en una fila y cuántas filas hay."
+modules/g1_multiplication_03_ex_1,piper:es_MX-claude-high,Hay tres filas de zanahorias.
+modules/g1_multiplication_03_ex_2,piper:es_MX-claude-high,En cada fila hay cuatro.
+modules/g1_multiplication_03_ex_3,piper:es_MX-claude-high,"cuatro, ocho, doce: son doce zanahorias."
+title/g1_multiplication_04,piper:es_MX-claude-high,El signo ×
+modules/g1_multiplication_04_explanation,piper:es_MX-claude-high,El signo por quiere decir grupos iguales. tres por cuatro son tres grupos de cuatro.
+modules/g1_multiplication_04_ex_1,piper:es_MX-claude-high,tres filas de cuatro jitomates.
+modules/g1_multiplication_04_ex_2,piper:es_MX-claude-high,Lo escribimos tres por cuatro.
+modules/g1_multiplication_04_ex_3,piper:es_MX-claude-high,tres por cuatro es igual a doce.
+title/g2_numbers_01,piper:es_MX-claude-high,"Unidades, decenas y centenas"
+modules/g2_numbers_01_explanation,piper:es_MX-claude-high,Diez unidades forman una decena. Diez decenas forman una centena.
+modules/g2_numbers_01_ex_1,piper:es_MX-claude-high,"Hay una placa de cien, dos barras de diez y cuatro cubitos."
+modules/g2_numbers_01_ex_2,piper:es_MX-claude-high,"cien, veinte y cuatro."
+modules/g2_numbers_01_ex_3,piper:es_MX-claude-high,Es el ciento veinticuatro.
+title/g2_numbers_02,piper:es_MX-claude-high,Números hasta mil
+modules/g2_numbers_02_explanation,piper:es_MX-claude-high,Leemos los números grandes empezando por las centenas.
+modules/g2_numbers_02_ex_1,piper:es_MX-claude-high,Mira el número trescientos cincuenta y dos.
+modules/g2_numbers_02_ex_2,piper:es_MX-claude-high,"tres centenas, cinco decenas y dos unidades."
+modules/g2_numbers_02_ex_3,piper:es_MX-claude-high,Se lee trescientos cincuenta y dos.
+title/g2_numbers_03,piper:es_MX-claude-high,"Mayor, menor o igual"
+modules/g2_numbers_03_explanation,piper:es_MX-claude-high,"Para comparar, miramos primero las centenas. Si son iguales, miramos las decenas."
+modules/g2_numbers_03_ex_1,piper:es_MX-claude-high,Comparamos doscientos cuarenta y cinco y doscientos cincuenta y cuatro.
+modules/g2_numbers_03_ex_2,piper:es_MX-claude-high,Las centenas son iguales. cuatro decenas es menos que cinco.
+modules/g2_numbers_03_ex_3,piper:es_MX-claude-high,doscientos cuarenta y cinco es menor que doscientos cincuenta y cuatro.
+title/g2_numbers_04,piper:es_MX-claude-high,De diez en diez y de cien en cien
+modules/g2_numbers_04_explanation,piper:es_MX-claude-high,Contar de diez en diez es saltar una decena cada vez. De cien en cien saltamos una centena.
+modules/g2_numbers_04_ex_1,piper:es_MX-claude-high,Empezamos en ciento treinta.
+modules/g2_numbers_04_ex_2,piper:es_MX-claude-high,"De diez en diez: ciento cuarenta, ciento cincuenta, ciento sesenta."
+modules/g2_numbers_04_ex_3,piper:es_MX-claude-high,"De cien en cien: doscientos treinta, trescientos treinta, cuatrocientos treinta."
+title/g2_addition_01,piper:es_MX-claude-high,Sumamos en la recta numérica
+modules/g2_addition_01_explanation,piper:es_MX-claude-high,"En la recta numérica, sumar es saltar hacia adelante."
+modules/g2_addition_01_ex_1,piper:es_MX-claude-high,ocho más cinco: empezamos en el ocho.
+modules/g2_addition_01_ex_2,piper:es_MX-claude-high,Damos cinco saltos hacia adelante.
+modules/g2_addition_01_ex_3,piper:es_MX-claude-high,Llegamos al trece: ocho más cinco es igual a trece.
+title/g2_addition_02,piper:es_MX-claude-high,Sumas de dos cifras
+modules/g2_addition_02_explanation,piper:es_MX-claude-high,Sumamos decenas con decenas y unidades con unidades.
+modules/g2_addition_02_ex_1,piper:es_MX-claude-high,treinta y cuatro más veinticinco.
+modules/g2_addition_02_ex_2,piper:es_MX-claude-high,treinta y veinte son cincuenta. cuatro y cinco son nueve.
+modules/g2_addition_02_ex_3,piper:es_MX-claude-high,cincuenta y nueve son cincuenta y nueve.
+title/g2_addition_03,piper:es_MX-claude-high,Sumas con reagrupación
+modules/g2_addition_03_explanation,piper:es_MX-claude-high,"Si las unidades suman diez o más, formamos una decena y la llevamos con las decenas."
+modules/g2_addition_03_ex_1,piper:es_MX-claude-high,cuarenta y siete más treinta y cinco: empezamos por las unidades.
+modules/g2_addition_03_ex_2,piper:es_MX-claude-high,siete más cinco es igual a doce: escribimos dos y llevamos uno.
+modules/g2_addition_03_ex_3,piper:es_MX-claude-high,cuatro más tres más uno es igual a ocho. Son ochenta y dos.
+title/g2_addition_04,piper:es_MX-claude-high,Cálculo mental de sumas
+modules/g2_addition_04_explanation,piper:es_MX-claude-high,"Para sumar de memoria, separamos el número en decenas y unidades."
+modules/g2_addition_04_ex_1,piper:es_MX-claude-high,treinta y seis más veinte.
+modules/g2_addition_04_ex_2,piper:es_MX-claude-high,treinta más veinte es igual a cincuenta.
+modules/g2_addition_04_ex_3,piper:es_MX-claude-high,cincuenta más seis es igual a cincuenta y seis.
+title/g2_subtraction_01,piper:es_MX-claude-high,Restamos en la recta numérica
+modules/g2_subtraction_01_explanation,piper:es_MX-claude-high,"En la recta numérica, restar es saltar hacia atrás."
+modules/g2_subtraction_01_ex_1,piper:es_MX-claude-high,quince menos seis: empezamos en el quince.
+modules/g2_subtraction_01_ex_2,piper:es_MX-claude-high,Damos seis saltos hacia atrás.
+modules/g2_subtraction_01_ex_3,piper:es_MX-claude-high,Llegamos al nueve: quince menos seis es igual a nueve.
+title/g2_subtraction_02,piper:es_MX-claude-high,Restas de dos cifras
+modules/g2_subtraction_02_explanation,piper:es_MX-claude-high,Restamos unidades con unidades y decenas con decenas.
+modules/g2_subtraction_02_ex_1,piper:es_MX-claude-high,cincuenta y ocho menos veintitrés.
+modules/g2_subtraction_02_ex_2,piper:es_MX-claude-high,ocho menos tres es igual a cinco y cincuenta menos veinte es igual a treinta.
+modules/g2_subtraction_02_ex_3,piper:es_MX-claude-high,treinta y cinco son treinta y cinco.
+title/g2_subtraction_03,piper:es_MX-claude-high,Restas con decenas y unidades
+modules/g2_subtraction_03_explanation,piper:es_MX-claude-high,"Si no alcanzan las unidades, cambiamos una decena por diez unidades."
+modules/g2_subtraction_03_ex_1,piper:es_MX-claude-high,cuarenta y dos menos diecisiete: a dos no le podemos quitar siete.
+modules/g2_subtraction_03_ex_2,piper:es_MX-claude-high,Cambiamos una decena: ahora hay doce unidades. doce menos siete es igual a cinco.
+modules/g2_subtraction_03_ex_3,piper:es_MX-claude-high,Quedan tres decenas; les quitamos uno: son dos. Son veinticinco.
+title/g2_subtraction_04,piper:es_MX-claude-high,Cálculo mental de restas
+modules/g2_subtraction_04_explanation,piper:es_MX-claude-high,"Para restar de memoria, quitamos primero las decenas y luego las unidades."
+modules/g2_subtraction_04_ex_1,piper:es_MX-claude-high,sesenta y cinco menos veintitrés.
+modules/g2_subtraction_04_ex_2,piper:es_MX-claude-high,sesenta y cinco menos veinte es igual a cuarenta y cinco.
+modules/g2_subtraction_04_ex_3,piper:es_MX-claude-high,cuarenta y cinco menos tres es igual a cuarenta y dos.
+title/g2_multiplication_01,piper:es_MX-claude-high,Del dos y del cinco
+modules/g2_multiplication_01_explanation,piper:es_MX-claude-high,"Multiplicar por dos es contar de dos en dos. Por cinco, contamos de cinco en cinco."
+modules/g2_multiplication_01_ex_1,piper:es_MX-claude-high,cuatro por cinco: son cuatro grupos de cinco.
+modules/g2_multiplication_01_ex_2,piper:es_MX-claude-high,"Contamos de cinco en cinco: cinco, diez, quince, veinte."
+modules/g2_multiplication_01_ex_3,piper:es_MX-claude-high,cuatro por cinco es igual a veinte.
+title/g2_multiplication_02,piper:es_MX-claude-high,Del diez y del tres
+modules/g2_multiplication_02_explanation,piper:es_MX-claude-high,Por diez contamos de diez en diez. Por tres contamos de tres en tres.
+modules/g2_multiplication_02_ex_1,piper:es_MX-claude-high,seis por tres: son seis grupos de tres.
+modules/g2_multiplication_02_ex_2,piper:es_MX-claude-high,"tres, seis, nueve, doce, quince, dieciocho."
+modules/g2_multiplication_02_ex_3,piper:es_MX-claude-high,seis por tres es igual a dieciocho.
+title/g2_multiplication_03,piper:es_MX-claude-high,Dobles y cálculo mental
+modules/g2_multiplication_03_explanation,piper:es_MX-claude-high,El doble de un número es sumarlo dos veces.
+modules/g2_multiplication_03_ex_1,piper:es_MX-claude-high,¿Cuál es el doble de siete?
+modules/g2_multiplication_03_ex_2,piper:es_MX-claude-high,siete más siete.
+modules/g2_multiplication_03_ex_3,piper:es_MX-claude-high,El doble de siete es catorce.
+title/g2_multiplication_04,piper:es_MX-claude-high,Problemas de multiplicación
+modules/g2_multiplication_04_explanation,piper:es_MX-claude-high,"Si en la historia hay grupos iguales, podemos multiplicar."
+modules/g2_multiplication_04_ex_1,piper:es_MX-claude-high,Hay cuatro canastas con cinco elotes cada una.
+modules/g2_multiplication_04_ex_2,piper:es_MX-claude-high,Son cuatro grupos de cinco: cuatro por cinco.
+modules/g2_multiplication_04_ex_3,piper:es_MX-claude-high,cuatro por cinco es igual a veinte elotes.
+title/g2_division_01,piper:es_MX-claude-high,Repartimos entre dos
+modules/g2_division_01_explanation,piper:es_MX-claude-high,"Repartir es dar lo mismo a cada uno. Damos una a cada quien, por turnos."
+modules/g2_division_01_ex_1,piper:es_MX-claude-high,Hay ocho galletas para dos amigos.
+modules/g2_division_01_ex_2,piper:es_MX-claude-high,"Damos una a cada uno, por turnos."
+modules/g2_division_01_ex_3,piper:es_MX-claude-high,A cada uno le tocan cuatro.
+title/g2_division_02,piper:es_MX-claude-high,"Repartimos entre tres, cuatro y cinco"
+modules/g2_division_02_explanation,piper:es_MX-claude-high,"Repartimos por turnos hasta que se acaben, y todos reciben lo mismo."
+modules/g2_division_02_ex_1,piper:es_MX-claude-high,Hay doce galletas para cuatro amigos.
+modules/g2_division_02_ex_2,piper:es_MX-claude-high,"Damos una a cada uno, por turnos."
+modules/g2_division_02_ex_3,piper:es_MX-claude-high,A cada uno le tocan tres.
+title/g2_division_03,piper:es_MX-claude-high,Repartimos cantidades de dos cifras
+modules/g2_division_03_explanation,piper:es_MX-claude-high,"Para repartir mucho, repartimos primero las decenas y luego las unidades."
+modules/g2_division_03_ex_1,piper:es_MX-claude-high,Repartimos veintiséis entre dos.
+modules/g2_division_03_ex_2,piper:es_MX-claude-high,dos decenas: una para cada uno. seis unidades: tres para cada uno.
+modules/g2_division_03_ex_3,piper:es_MX-claude-high,A cada uno le tocan trece.
+title/g2_division_04,piper:es_MX-claude-high,¿Cuántos grupos salen?
+modules/g2_division_04_explanation,piper:es_MX-claude-high,"Para saber cuántos grupos salen, hacemos grupos iguales y los contamos."
+modules/g2_division_04_ex_1,piper:es_MX-claude-high,Hay doce naranjas y las ponemos de tres en tres.
+modules/g2_division_04_ex_2,piper:es_MX-claude-high,Hacemos grupos de tres.
+modules/g2_division_04_ex_3,piper:es_MX-claude-high,Salen cuatro grupos.
+area/numbers,piper:es_MX-claude-high,Números
+area/addition,piper:es_MX-claude-high,Sumas
+area/subtraction,piper:es_MX-claude-high,Restas
+area/multiplication,piper:es_MX-claude-high,Multiplicación
+area/division,piper:es_MX-claude-high,División
+ui/bienvenida,piper:es_MX-claude-high,"¡Hola! Soy Paletín. Vamos a aprender matemáticas paso a paso, con dibujos y un poquito cada día."
+ui/inicio,piper:es_MX-claude-high,¡Hola! ¿Aprendemos un poquito?
+ui/inicio_primera_vez,piper:es_MX-claude-high,¡Hola! Empecemos por aquí.
+ui/continuar,piper:es_MX-claude-high,Toca el botón azul para seguir aprendiendo.
+ui/elige_tema,piper:es_MX-claude-high,Elige un tema.
+ui/elige_modulo,piper:es_MX-claude-high,Elige un módulo. La estrella marca el que te recomiendo.
+ui/modulo_proximamente,piper:es_MX-claude-high,"¡Este módulo llega pronto! Mientras, puedes practicar los otros."
+ui/mis_paletas,piper:es_MX-claude-high,Estas son tus paletas. Cada una es un valor.
+ui/paleta_pendiente,piper:es_MX-claude-high,Esta paleta todavía no llega. Toca la bocina para saber cómo conseguirla.
+ui/ver_ejemplo,piper:es_MX-claude-high,Ahora veamos un ejemplo.
+ui/a_intentarlo,piper:es_MX-claude-high,¡Ahora inténtalo tú!
+ui/toca_la_respuesta,piper:es_MX-claude-high,Toca la respuesta.
+ui/toca_la_marcada,piper:es_MX-claude-high,Toca la respuesta marcada para seguir.
+ui/siguiente,piper:es_MX-claude-high,Toca «Siguiente» cuando estés listo.
+ui/pausa,piper:es_MX-claude-high,"¡Buen trabajo! Ya terminaste esta parte. Puedes descansar, estirarte o tomar agua. Tu avance quedó guardado."
+ui/parte_2,piper:es_MX-claude-high,Vamos con la segunda parte.
+ui/hasta_pronto,piper:es_MX-claude-high,¡Hasta pronto! Aquí te espero.
+ui/fin_modulo,piper:es_MX-claude-high,¡Terminaste el módulo!
+ui/avance_guardado,piper:es_MX-claude-high,Tu avance quedó guardado. ¿Seguimos con el siguiente?
+ui/paleta_nueva,piper:es_MX-claude-high,¡Paleta nueva!
+ui/repaso_sugerido,piper:es_MX-claude-high,Este tema lo repasamos juntos otra vez: así se queda en la cabeza.
+ui/repaso_inicio,piper:es_MX-claude-high,Empezamos por los ejercicios que necesitaron ayuda. ¡Tú puedes!
+ui/grado_terminado,piper:es_MX-claude-high,¡Terminaste todos los módulos de tu grado! ¿Pasamos al siguiente o repasamos?
+ui/algo_salio_mal,piper:es_MX-claude-high,Algo no salió bien. No te preocupes: tu avance está guardado. Volvamos al inicio.
+pop/kindness,piper:es_MX-claude-high,Amabilidad. Podemos tratar a los demás con cariño.
+pop/kindness_how,piper:es_MX-claude-high,Llega cuando termines tu primer módulo.
+pop/solidarity,piper:es_MX-claude-high,Solidaridad. Podemos ayudar y compartir.
+pop/solidarity_how,piper:es_MX-claude-high,Llega cuando termines un módulo de repartir.
+pop/respect,piper:es_MX-claude-high,Respeto. Escuchamos y esperamos nuestro turno.
+pop/respect_how,piper:es_MX-claude-high,Llega cuando practiques en tres temas distintos.
+pop/patience,piper:es_MX-claude-high,Paciencia. Podemos ir paso a paso.
+pop/patience_how,piper:es_MX-claude-high,Llega cuando repases un módulo que ya terminaste.
+pop/honesty,piper:es_MX-claude-high,Honestidad. Decimos la verdad.
+pop/honesty_how,piper:es_MX-claude-high,Llega cuando termines diez módulos.
+pop/responsibility,piper:es_MX-claude-high,Responsabilidad. Cuidamos nuestras cosas.
+pop/responsibility_how,piper:es_MX-claude-high,Llega cuando termines los cuatro módulos de un tema.
+modules/g1_subtraction_02_explanation,piper:es_MX-claude-high,"Para restar números más grandes, quitamos de uno en uno y contamos los que quedan."
+modules/g1_subtraction_02_ex_1,piper:es_MX-claude-high,Hay quince limones.
+modules/g1_subtraction_02_ex_2,piper:es_MX-claude-high,"Quitamos siete, uno por uno."
+modules/g1_subtraction_02_ex_3,piper:es_MX-claude-high,Quedan ocho limones.

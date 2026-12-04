@@ -1,0 +1,160 @@
+{
+  "id": "g2_addition_04",
+  "grade": "g2",
+  "area": "addition",
+  "order": 4,
+  "title": "Cálculo mental de sumas",
+  "sep_reference": "Fase 3 · Suma y resta · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Para sumar de memoria, separamos el número en decenas y unidades.",
+    "audio": "modules/g2_addition_04_explanation",
+    "visual": {
+      "layout": "plain",
+      "object": "orange",
+      "op": "+",
+      "groups": [24, 30]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "plain",
+      "object": "marble",
+      "op": "+",
+      "groups": [36, 20]
+    },
+    "steps": [
+      {
+        "text": "36 + 20.",
+        "audio": "modules/g2_addition_04_ex_1",
+        "highlight": "mental_split"
+      },
+      {
+        "text": "30 + 20 = 50.",
+        "audio": "modules/g2_addition_04_ex_2",
+        "highlight": "mental_split"
+      },
+      {
+        "text": "50 + 6 = 56.",
+        "audio": "modules/g2_addition_04_ex_3",
+        "highlight": "mental_split"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_addition_04_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [23, "+", 10],
+      "visual": {"layout": "plain", "object": "orange"},
+      "options": [30, 33, 43],
+      "answer": 33
+    },
+    {
+      "id": "g2_addition_04_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [34, "+", 20],
+      "visual": {"layout": "plain", "object": "strawberry"},
+      "options": [50, 54, 64],
+      "answer": 54
+    },
+    {
+      "id": "g2_addition_04_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [45, "+", 30],
+      "visual": {"layout": "plain", "object": "mango"},
+      "options": [70, 75, 85],
+      "answer": 75
+    },
+    {
+      "id": "g2_addition_04_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [52, "+", 40],
+      "visual": {"layout": "plain", "object": "banana"},
+      "options": [90, 92, 102],
+      "answer": 92
+    },
+    {
+      "id": "g2_addition_04_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [67, "+", 20],
+      "visual": {"layout": "plain", "object": "watermelon"},
+      "options": [80, 87, 97],
+      "answer": 87
+    },
+    {
+      "id": "g2_addition_04_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [38, "+", 50],
+      "visual": {"layout": "plain", "object": "lemon"},
+      "options": [80, 88, 98],
+      "answer": 88
+    },
+    {
+      "id": "g2_addition_04_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [64, "+", 30],
+      "visual": {"layout": "plain", "object": "avocado"},
+      "options": [90, 94, 104],
+      "answer": 94
+    },
+    {
+      "id": "g2_addition_04_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [29, "+", 60],
+      "visual": {"layout": "plain", "object": "carrot"},
+      "options": [80, 89, 99],
+      "answer": 89
+    },
+    {
+      "id": "g2_addition_04_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [47, "+", 40],
+      "visual": {"layout": "plain", "object": "corn"},
+      "options": [80, 87, 97],
+      "answer": 87,
+      "story": "market_buy_more"
+    },
+    {
+      "id": "g2_addition_04_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "operation_result",
+      "hint": "mental_split",
+      "operation": [56, "+", 30],
+      "visual": {"layout": "plain", "object": "tomato"},
+      "options": [80, 86, 96],
+      "answer": 86,
+      "story": "market_buy_more"
+    }
+  ]
+}

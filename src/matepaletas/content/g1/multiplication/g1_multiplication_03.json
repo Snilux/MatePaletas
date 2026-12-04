@@ -1,0 +1,264 @@
+{
+  "id": "g1_multiplication_03",
+  "grade": "g1",
+  "area": "multiplication",
+  "order": 3,
+  "title": "Filas y columnas",
+  "sep_reference": "Fase 3 · Multiplicación · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Cuando las cosas están en filas iguales, contamos cuántas hay en una fila y cuántas filas hay.",
+    "audio": "modules/g1_multiplication_03_explanation",
+    "visual": {
+      "layout": "rows_columns",
+      "object": "apple",
+      "groups": [
+        2,
+        3
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "rows_columns",
+      "object": "carrot",
+      "groups": [
+        3,
+        4
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay 3 filas de zanahorias.",
+        "audio": "modules/g1_multiplication_03_ex_1",
+        "highlight": "rows"
+      },
+      {
+        "text": "En cada fila hay 4.",
+        "audio": "modules/g1_multiplication_03_ex_2",
+        "highlight": "rows"
+      },
+      {
+        "text": "4, 8, 12: son 12 zanahorias.",
+        "audio": "modules/g1_multiplication_03_ex_3",
+        "highlight": "rows"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_multiplication_03_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        2,
+        3
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "orange"
+      },
+      "options": [
+        3,
+        5,
+        6
+      ],
+      "answer": 6,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        2,
+        4
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "strawberry"
+      },
+      "options": [
+        4,
+        6,
+        8
+      ],
+      "answer": 8,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        2,
+        5
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "mango"
+      },
+      "options": [
+        5,
+        7,
+        10
+      ],
+      "answer": 10,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        3,
+        4
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "banana"
+      },
+      "options": [
+        7,
+        8,
+        12
+      ],
+      "answer": 12,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        4,
+        3
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "watermelon"
+      },
+      "options": [
+        7,
+        9,
+        12
+      ],
+      "answer": 12,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        4,
+        4
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "lemon"
+      },
+      "options": [
+        8,
+        12,
+        16
+      ],
+      "answer": 16,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        3,
+        5
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "avocado"
+      },
+      "options": [
+        8,
+        10,
+        15
+      ],
+      "answer": 15,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        5,
+        3
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "tomato"
+      },
+      "options": [
+        8,
+        12,
+        15
+      ],
+      "answer": 15,
+      "hint": "rows"
+    },
+    {
+      "id": "g1_multiplication_03_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        4,
+        5
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "corn"
+      },
+      "options": [
+        9,
+        15,
+        20
+      ],
+      "answer": 20,
+      "hint": "rows",
+      "story": "garden_baskets"
+    },
+    {
+      "id": "g1_multiplication_03_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "count_objects",
+      "quantities": [
+        5,
+        4
+      ],
+      "visual": {
+        "layout": "rows_columns",
+        "object": "marble"
+      },
+      "options": [
+        9,
+        16,
+        20
+      ],
+      "answer": 20,
+      "hint": "rows",
+      "story": "garden_baskets"
+    }
+  ]
+}

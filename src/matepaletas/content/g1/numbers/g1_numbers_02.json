@@ -1,0 +1,264 @@
+{
+  "id": "g1_numbers_02",
+  "grade": "g1",
+  "area": "numbers",
+  "order": 2,
+  "title": "Grupos de 10",
+  "sep_reference": "Fase 3 · Estudio de los números · 1.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Diez cosas juntas forman una decena. Contamos las decenas de 10 en 10.",
+    "audio": "modules/g1_numbers_02_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "groups": [
+        2,
+        5
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "groups": [
+        3,
+        4
+      ]
+    },
+    "steps": [
+      {
+        "text": "Aquí hay 3 bolsitas de 10 canicas.",
+        "audio": "modules/g1_numbers_02_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "Contamos: diez, veinte, treinta.",
+        "audio": "modules/g1_numbers_02_ex_2",
+        "highlight": "tens_ones"
+      },
+      {
+        "text": "Y 4 sueltas: son 34.",
+        "audio": "modules/g1_numbers_02_ex_3",
+        "highlight": "tens_ones"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g1_numbers_02_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        2,
+        3
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "apple"
+      },
+      "options": [
+        22,
+        23,
+        32
+      ],
+      "answer": 23,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        3,
+        1
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "orange"
+      },
+      "options": [
+        13,
+        31,
+        32
+      ],
+      "answer": 31,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        4,
+        5
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "strawberry"
+      },
+      "options": [
+        45,
+        46,
+        54
+      ],
+      "answer": 45,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        5,
+        0
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "mango"
+      },
+      "options": [
+        49,
+        50,
+        51
+      ],
+      "answer": 50,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        6,
+        7
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "banana"
+      },
+      "options": [
+        67,
+        68,
+        76
+      ],
+      "answer": 67,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        7,
+        2
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "watermelon"
+      },
+      "options": [
+        27,
+        72,
+        73
+      ],
+      "answer": 72,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        8,
+        9
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "lemon"
+      },
+      "options": [
+        89,
+        90,
+        98
+      ],
+      "answer": 89,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        9,
+        4
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "avocado"
+      },
+      "options": [
+        49,
+        94,
+        95
+      ],
+      "answer": 94,
+      "hint": "tens_ones"
+    },
+    {
+      "id": "g1_numbers_02_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        6,
+        3
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "marble"
+      },
+      "options": [
+        36,
+        63,
+        64
+      ],
+      "answer": 63,
+      "hint": "tens_ones",
+      "story": "bags_of_ten"
+    },
+    {
+      "id": "g1_numbers_02_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        7,
+        8
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "chick"
+      },
+      "options": [
+        78,
+        79,
+        87
+      ],
+      "answer": 78,
+      "hint": "tens_ones",
+      "story": "bags_of_ten"
+    }
+  ]
+}

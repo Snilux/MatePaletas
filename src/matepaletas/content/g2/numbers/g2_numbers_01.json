@@ -1,0 +1,276 @@
+{
+  "id": "g2_numbers_01",
+  "grade": "g2",
+  "area": "numbers",
+  "order": 1,
+  "title": "Unidades, decenas y centenas",
+  "sep_reference": "Fase 3 · Estudio de los números · 2.º",
+  "tags": [],
+  "version": 1,
+  "explanation": {
+    "text": "Diez unidades forman una decena. Diez decenas forman una centena.",
+    "audio": "modules/g2_numbers_01_explanation",
+    "visual": {
+      "layout": "place_value",
+      "object": "cookie",
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    "mascot_pose": "pointing"
+  },
+  "guided_example": {
+    "visual": {
+      "layout": "place_value",
+      "object": "marble",
+      "groups": [
+        1,
+        2,
+        4
+      ]
+    },
+    "steps": [
+      {
+        "text": "Hay una placa de 100, 2 barras de 10 y 4 cubitos.",
+        "audio": "modules/g2_numbers_01_ex_1",
+        "highlight": "count_all"
+      },
+      {
+        "text": "100, 20 y 4.",
+        "audio": "modules/g2_numbers_01_ex_2",
+        "highlight": "hundreds_tens_ones"
+      },
+      {
+        "text": "Es el 124.",
+        "audio": "modules/g2_numbers_01_ex_3",
+        "highlight": "hundreds_tens_ones"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "g2_numbers_01_e01",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        1,
+        2,
+        3
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "apple"
+      },
+      "options": [
+        123,
+        124,
+        132
+      ],
+      "answer": 123,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e02",
+      "stage": "warmup",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        1,
+        4,
+        2
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "orange"
+      },
+      "options": [
+        124,
+        142,
+        143
+      ],
+      "answer": 142,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e03",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        2,
+        3,
+        4
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "strawberry"
+      },
+      "options": [
+        233,
+        234,
+        243
+      ],
+      "answer": 234,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e04",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        3,
+        1,
+        5
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "mango"
+      },
+      "options": [
+        315,
+        316,
+        351
+      ],
+      "answer": 315,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e05",
+      "stage": "guided",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        4,
+        5,
+        6
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "banana"
+      },
+      "options": [
+        455,
+        456,
+        465
+      ],
+      "answer": 456,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e06",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        5,
+        2,
+        7
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "watermelon"
+      },
+      "options": [
+        527,
+        528,
+        572
+      ],
+      "answer": 527,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e07",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        6,
+        4,
+        8
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "lemon"
+      },
+      "options": [
+        647,
+        648,
+        684
+      ],
+      "answer": 648,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e08",
+      "stage": "practice",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        7,
+        0,
+        9
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "avocado"
+      },
+      "options": [
+        709,
+        710,
+        790
+      ],
+      "answer": 709,
+      "hint": "hundreds_tens_ones"
+    },
+    {
+      "id": "g2_numbers_01_e09",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        8,
+        3,
+        2
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "egg"
+      },
+      "options": [
+        823,
+        831,
+        832
+      ],
+      "answer": 832,
+      "hint": "hundreds_tens_ones",
+      "story": "boxes_hundreds"
+    },
+    {
+      "id": "g2_numbers_01_e10",
+      "stage": "apply",
+      "input": "tiles",
+      "type": "place_value_read",
+      "quantities": [
+        9,
+        6,
+        1
+      ],
+      "visual": {
+        "layout": "place_value",
+        "object": "chick"
+      },
+      "options": [
+        916,
+        961,
+        962
+      ],
+      "answer": 961,
+      "hint": "hundreds_tens_ones",
+      "story": "boxes_hundreds"
+    }
+  ]
+}
